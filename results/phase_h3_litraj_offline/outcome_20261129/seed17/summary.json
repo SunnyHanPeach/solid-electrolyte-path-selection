@@ -1,0 +1,42 @@
+{
+  "seed": 17,
+  "models": {
+    "SOAP": "path3",
+    "SOAP+Activation": "path4",
+    "Replay": "replay"
+  },
+  "paths": 62,
+  "families": 42,
+  "reference_sha256": "e211dc4a88fe5739218d6b1e47404624225c5a0d787f4dcce3ef61a5574087c4",
+  "panel_sha256": "533d2ce16c7c51ccb19b5c9fa45661b4deeb421a33306899dfc496d16d551936",
+  "inference_precision": "float64",
+  "mae_meV": {
+    "SOAP": 122.04955021739609,
+    "SOAP+Activation": 122.10228705024333,
+    "Replay": 122.1240649392179
+  },
+  "gains": {
+    "SOAP+Activation versus SOAP": {
+      "mean_meV": -0.05273683284725939,
+      "interval95_meV": [
+        -0.7965104037883806,
+        0.7220605204071412
+      ]
+    },
+    "SOAP+Activation versus Replay": {
+      "mean_meV": 0.021777888974557277,
+      "interval95_meV": [
+        -1.4649817251986708,
+        1.7471099500140175
+      ]
+    },
+    "SOAP versus Replay": {
+      "mean_meV": 0.07451472182181666,
+      "interval95_meV": [
+        -1.1535266584519157,
+        1.6039108747845108
+      ]
+    }
+  },
+  "inference_scope": "Fixed archived DFT geometry. Family bootstrap conditional on this seed."
+}

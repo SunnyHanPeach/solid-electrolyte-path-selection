@@ -1,0 +1,36 @@
+{
+  "policy": "BVSE+SOAP (and BVSE+SOAP+Activation)",
+  "seed": 29,
+  "families": 42,
+  "family_macro_MAE_meV": {
+    "SOAP": 123.13168135149206,
+    "SOAP+Activation": 123.10985560612046,
+    "Replay": 123.35233791926458,
+    "BVSE+SOAP (and BVSE+SOAP+Activation)": 124.27542056717881
+  },
+  "gains": {
+    "SOAP": {
+      "gain_meV": -1.1437392156867505,
+      "interval95_meV": [
+        -2.8752671511661783,
+        0.40654489645628417
+      ]
+    },
+    "SOAP+Activation": {
+      "gain_meV": -1.1655649610583323,
+      "interval95_meV": [
+        -3.155361306098796,
+        0.6237465330372735
+      ]
+    },
+    "Replay": {
+      "gain_meV": -0.9230826479142232,
+      "interval95_meV": [
+        -1.6976098377312405,
+        -0.17685062529416665
+      ]
+    }
+  },
+  "shared_replay_schedule": true,
+  "uncertainty_scope": "Paired family resampling conditional on a single seed."
+}
