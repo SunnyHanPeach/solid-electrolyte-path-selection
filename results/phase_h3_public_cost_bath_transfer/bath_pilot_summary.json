@@ -1,0 +1,40 @@
+{
+  "bath_verified_bands": 34,
+  "bath_internal_image_logs": 306,
+  "bath_pilot_cases": 34,
+  "independent_reference_cases": 38,
+  "directory_based_endpoint_candidates": 68,
+  "bands_with_directory_based_endpoint_candidates": 34,
+  "models": [
+    {
+      "pilot_steps": 1,
+      "path_cases": 34,
+      "materials": 1,
+      "pilot_median_absolute_log_error": 0.9574418869007939,
+      "pilot_underestimate_count": 7,
+      "baseline_median_absolute_log_error": 1.9378592309284217,
+      "baseline_underestimate_count": 1,
+      "median_fraction_of_cost_used_by_pilot": 0.1826714424848496
+    },
+    {
+      "pilot_steps": 3,
+      "path_cases": 34,
+      "materials": 1,
+      "pilot_median_absolute_log_error": 0.539320902234251,
+      "pilot_underestimate_count": 14,
+      "baseline_median_absolute_log_error": 1.9378592309284217,
+      "baseline_underestimate_count": 1,
+      "median_fraction_of_cost_used_by_pilot": 0.31294215590313623
+    },
+    {
+      "pilot_steps": 5,
+      "path_cases": 34,
+      "materials": 1,
+      "pilot_median_absolute_log_error": 0.42459758377500223,
+      "pilot_underestimate_count": 16,
+      "baseline_median_absolute_log_error": 1.9378592309284217,
+      "baseline_underestimate_count": 1,
+      "median_fraction_of_cost_used_by_pilot": 0.4292400685025033
+    }
+  ]
+}
