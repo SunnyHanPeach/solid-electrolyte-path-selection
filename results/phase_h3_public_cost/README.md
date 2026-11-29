@@ -17,3 +17,7 @@ The frozen `eval-06` cell gives maximum reciprocal grid spacings of 0.289139 and
 Use the public 0.30 to 0.20 Å⁻¹ cost ratio and an isotropic cubic spacing-to-count approximation to derive a nominal grid exponent of 0.48322. Replace only the grid exponent in the existing H2 middle scenario. The local reference SCF time and all other stage assumptions are retained so the comparison isolates this one change. The 20 eligible candidates, six ranking rules and three nominal budgets are unchanged.
 
 The overlay changes **4 of 18** decisions, all at the 267.33-hour planning budget. At **133.67 hours**, all six original choices are reproduced. SOAP selects two paths, SOAP+Activation one, with no overlap. There are five unique paths across all six strategies, with shared paths physically acquired once. These are provisional combinations under the assumed costs. [Candidate cost overlay](candidate_cost_overlay.csv) · [Strategy replay](procurement_replay.csv)
+
+## First completed holdout timing
+
+At 08:00 (UTC+08:00) on 29 November, the dense A calculation had completed and passed log, XML and force checks. Its measured wall time was **17,165 s**, compared with **7,506 s** on the original mesh and **11,241 s** forecast by the public ratio. The observed multiplier was **2.28684×**, and the measured time was **52.70% above** the frozen forecast. The matched midpoint was still running at the cutoff. This is one fixed-geometry data point. The public and local timing estimates remain separate pending both anchors. [08:00 snapshot](eval06_first_observation.json)

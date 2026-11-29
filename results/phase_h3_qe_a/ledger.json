@@ -186,6 +186,24 @@
     "destination_gpu_memory_MiB_at_verification": 14307,
     "destination_ionic_convergence_at_handoff": false
   },
+  "endpoint_b_completion_and_neb_recovery": {
+    "endpoint_b_validated_utc": "2026-11-28T21:21:31Z",
+    "destination_endpoint_b_solver_wall_seconds": 60549,
+    "source_and_destination_endpoint_b_solver_wall_seconds": 68307,
+    "qe_reported_scf_cycles": 22,
+    "qe_reported_bfgs_steps": 21,
+    "endpoint_b_max_atomic_force_eV_A": 0.03139270,
+    "original_handoff_exit_utc": "2026-11-28T21:21:33Z",
+    "original_handoff_exit_status": 1,
+    "path_launch_failure": "The staged driver could not import a module in the archived run directory.",
+    "path_recovery_utc": "2026-11-29T00:15:59Z",
+    "seconds_between_failure_and_path_recovery": 10466,
+    "endpoint_receipts_reverified": true,
+    "regenerated_five_image_seed_matches": true,
+    "first_internal_qe_process_observed_utc": "2026-11-29T00:16:28Z",
+    "force_threshold_eV_A": 0.10,
+    "ordinary_neb_converged_at_observation": false
+  },
   "calibration_complete": false,
   "end_to_end_solver_wall_seconds": null,
   "instance_billed_seconds": null

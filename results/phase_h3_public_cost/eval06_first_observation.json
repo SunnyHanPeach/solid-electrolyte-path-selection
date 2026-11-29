@@ -1,0 +1,18 @@
+{
+  "cutoff": "2026-11-29T08:00:00+08:00",
+  "resource": "local CPU; 8 MPI ranks; 2 k-point pools",
+  "baseline_mesh": [3, 2, 3],
+  "dense_mesh": [4, 3, 4],
+  "anchor_a": {
+    "anchor": "A",
+    "dense_completed_utc": "2026-11-28T21:42:05Z",
+    "dense_wall_seconds": 17165,
+    "baseline_wall_seconds": 7506,
+    "predicted_ratio": 1.4976486418099584,
+    "observed_ratio": 2.2868371969091394,
+    "observed_minus_prediction_percent": 52.69517382564579,
+    "dense_xml_sha256": "6d57fb4ab382c80ee0998136223bcda430dcb61cf94ce59a7b30e5e80c78284f",
+    "dense_log_sha256": "0d01a1626d601cca0abb09904fbc4f7d89ccceda5101e8079defd835b41d945d"
+  },
+  "middle_status": "running"
+}

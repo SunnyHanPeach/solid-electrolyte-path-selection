@@ -51,14 +51,16 @@ if [[ "$mode" == check ]]; then
     exit 0
 fi
 
-[[ "$mode" == run && -s "$status/preflight.ok" ]]
+[[ "$mode" == run || "$mode" == path ]]
+test -s "$status/preflight.ok"
 exec 9>>.active.lock
 flock -n 9
+(( $(nvidia-smi --query-gpu=memory.free --format=csv,noheader,nounits | head -1) >= 23500 ))
+(( $(df -Pm "$run" | awk 'END {print $4}') >= 4096 ))
+if [[ "$mode" == run ]]; then
 test ! -e "$status/endpoint_b.log"
 test ! -e endpoint_b_receipt
 sha256sum -c --strict "$status/endpoint_b.restart.sha256"
-(( $(nvidia-smi --query-gpu=memory.free --format=csv,noheader,nounits | head -1) >= 23500 ))
-(( $(df -Pm "$run" | awk 'END {print $4}') >= 4096 ))
 trap 'rc=$?; printf "exit_status=%s\nend_utc=%s\n" "$rc" "$(date -u +%FT%TZ)" > "$status/status.txt"' EXIT
 date -u +%FT%TZ > "$status/start_utc.txt"
 (
@@ -107,12 +109,32 @@ PY
 (cd "$status/endpoint_b_receipt" && sha256sum -- pw.out data-file-schema.xml > output.sha256 && touch validated)
 mv -T -- "$status/endpoint_b_receipt" endpoint_b_receipt
 date -Is > "$status/endpoint_b.validated"
+else
+    test -s "$status/endpoint_b.validated"
+    test ! -e path5_probe
+    test ! -e "$status/path_recovery.start"
+    trap 'rc=$?; printf "exit_status=%s\nend_utc=%s\n" "$rc" "$(date -u +%FT%TZ)" > "$status/path_recovery.status"' EXIT
+    date -u +%FT%TZ > "$status/path_recovery.start"
+fi
 
+for endpoint in endpoint_a endpoint_b; do
+    (cd "${endpoint}_receipt" && test -f validated && sha256sum -c --strict output.sha256)
+done
+sha256sum -c --strict prepared_inputs.sha256 path_seed.sha256
+(cd "$baseline" && sha256sum -c --strict checksums.sha256)
 test -x "$python"
 neb_driver="$stage/run_mp1191903_ase_neb.py"
 test -s "$neb_driver"
-"$python" prepare_mp1191903_neb.py path5_seed.traj five seed.extxyz \
-    endpoint_a_receipt/data-file-schema.xml endpoint_b_receipt/data-file-schema.xml
+export PYTHONPATH="$run${PYTHONPATH:+:$PYTHONPATH}"
+"$python" "$neb_driver" --help > "$status/path5_driver_help.txt"
+if [[ -f path5_seed.traj ]]; then
+    "$python" prepare_mp1191903_neb.py "$status/path5_seed.rebuilt.traj" five seed.extxyz \
+        endpoint_a_receipt/data-file-schema.xml endpoint_b_receipt/data-file-schema.xml
+    cmp -- path5_seed.traj "$status/path5_seed.rebuilt.traj"
+else
+    "$python" prepare_mp1191903_neb.py path5_seed.traj five seed.extxyz \
+        endpoint_a_receipt/data-file-schema.xml endpoint_b_receipt/data-file-schema.xml
+fi
 args=(path5_seed.traj "$baseline/io_k222.in" "$runtime" "$baseline/pseudo" path5_probe --fmax 0.10)
 "$python" "$neb_driver" "${args[@]}" --steps 0
 if [[ ! -f path5_probe/passed ]]; then
