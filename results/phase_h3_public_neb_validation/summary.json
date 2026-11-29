@@ -1,0 +1,50 @@
+{
+  "cambridge_paths": 19,
+  "saimat_configurations": 38,
+  "saimat_fixed_cell": 0,
+  "cambridge_paths_excluded_by_framework": 0,
+  "cambridge_paths_scored": 19,
+  "cambridge_images_scored": 163,
+  "structural_families": 1,
+  "scope": {
+    "history_materials": 867,
+    "b5_parent_materials": 24,
+    "h1_review_materials": 10,
+    "d0_frames": 278,
+    "d0_scope": "canonical_first_278_training_frames",
+    "history_metadata_sha256": "28342dda89b697f6b11ecc6c4d5b0233b77be49b68658ca7e9ea79858384e1c7",
+    "parent_geometry_sha256": "3d89f921c47101bd3c9050e92829813e57f05b8178ef5bc3ce16dfb58b845c22",
+    "b5_reference_geometry_sha256": "7d593091b66365c720e14435e22b992f2eca3c5a14427e6dec6e83b2275e6769",
+    "d0_bundle_sha256": "6bfd1a816609771b8a5124b6e3000262eb5258969b6756243997b8d632126862",
+    "FP_DeErr_reference_sha256": "e211dc4a88fe5739218d6b1e47404624225c5a0d787f4dcce3ef61a5574087c4",
+    "preselected_pairs": {
+      "public_internal": 83
+    }
+  },
+  "compound_summary": {
+    "Nb12WO33": {
+      "paths": 11,
+      "forward_MAE_meV": 150.7670970502204
+    },
+    "Nb14W3O44": {
+      "paths": 8,
+      "forward_MAE_meV": 103.10786037760522
+    }
+  },
+  "path_weighted_forward_MAE_meV": 130.7000500301719,
+  "compound_macro_forward_MAE_meV": 126.93747871391281,
+  "also_reported_families_note": "Two compounds, both in the niobium-tungsten oxide shear-structure class",
+  "checkpoint_sha256": "c0ed6bed7c168f24b0c9392dd2d786c10f209072493858aa04dbcc1ab3c4e69a",
+  "scoring_seed": 17,
+  "dtype": "float64",
+  "device": "cpu",
+  "threads": 4,
+  "software": {
+    "ase": "3.29.0",
+    "pymatgen": "2026.10.24",
+    "torch": "2.12.1",
+    "mace-torch": "0.3.14"
+  },
+  "duration_seconds": 176.764,
+  "sealed_labels_read": 0
+}
