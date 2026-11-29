@@ -75,10 +75,13 @@ def policy_choices(args, budgets):
 
 
 def freeze(args):
+    pool, by_budget = policy_choices(args, (args.budget,))
+    write_trial(args, pool, by_budget[args.budget])
+
+
+def write_trial(args, pool, choices):
     if digest(args.archive) != REFERENCE_SHA256 or digest(args.base) != D0_BUNDLE_SHA256:
         raise ValueError("Wrong official dataset or training bundle")
-    pool, by_budget = policy_choices(args, (args.budget,))
-    choices = by_budget[args.budget]
     if any(len(pick) != args.budget or len({pool[key]["material_id"] for key in pick}) != args.budget
            for pick in choices.values()):
         raise ValueError("Every policy must exhaust the quota using distinct materials")
@@ -183,7 +186,7 @@ def smoke(args):
     images = read(StringIO((frame_prefix(data["training.xyz"], 278) + extras["added.xyz"]).decode()),
                   ":", format="extxyz")
     schedule = json.loads(extras["orders.json"])["17"]
-    anchor = next(r["arm"] for r in lock["assignments"] if r["method"] == "SOAP+Activation")
+    anchor = next(r["arm"] for r in lock["assignments"] if r["method"] in ("SOAP+Activation", "BVSE+SOAP+Activation"))
     orders = {anchor: schedule[anchor], "replay": schedule["replay"]}
     inserted = [i for i, batch in enumerate(orders[anchor]) if any(frame >= 278 for frame in batch)]
     examples = {}

@@ -1,0 +1,65 @@
+{
+  "base_sha256": "6bfd1a816609771b8a5124b6e3000262eb5258969b6756243997b8d632126862",
+  "archive_sha256": "b7a99d89337902e9e1da319f57547170fdb132bf15bf6ffef03a0140e2207d7f",
+  "seed": [
+    17,
+    29,
+    43
+  ],
+  "d0_steps": 710,
+  "trial_steps": 760,
+  "presentations_per_image": 5,
+  "path_budget": 2,
+  "assignments": [
+    {
+      "method": "BVSE+SOAP",
+      "path_ids": "mp-1277622_2_1_1_-1_0|mp-1285020_0_2_0_1_0",
+      "arm": "path1"
+    },
+    {
+      "method": "BVSE+SOAP+Activation",
+      "path_ids": "mp-1285020_0_2_0_1_0|mp-1277622_2_1_1_-1_0",
+      "arm": "path1"
+    }
+  ],
+  "labels": [
+    {
+      "path_id": "mp-1277622_2_1_1_-1_0",
+      "relaxed_sha256": "688a8c3c5634cadd156d1d4ef8dfb1ea52601bdef214b174c1f9bd1cc1726d41",
+      "init_sha256": "16d234d0b9d39676e893b5d575b2ab279c699bf80c4b3158db789befc5bc9dc7",
+      "atoms": 111,
+      "images": 5
+    },
+    {
+      "path_id": "mp-1285020_0_2_0_1_0",
+      "relaxed_sha256": "60286fdfad2675633d56747477271bb9b3892e1dcefa62b180e24c2558c90e0a",
+      "init_sha256": "e8c5c94c1a9cfba2c7a0c600eb6432b6b91eb5673384b7732fef56960742d52b",
+      "atoms": 111,
+      "images": 5
+    }
+  ],
+  "candidate_count": 71,
+  "training": {
+    "seeds": [
+      17,
+      29,
+      43
+    ],
+    "epochs": 5,
+    "batch_size": 2,
+    "lr": 0.0001,
+    "energy_weight": 1.0,
+    "forces_weight": 100.0,
+    "clip_norm": 10.0
+  },
+  "cost_basis": "equal-size five-image bands; no per-path DFT timing",
+  "sha256": {
+    "added.xyz": "6aa040822616209f6c53893b82e47424775ce5020ede0d1366eaed27adb9b8a2",
+    "added_frames.csv": "bc48e78514d823868e8e23c9e48e86f91b590117abf0e7ad2fe1ffb9c3bc59f4",
+    "orders.json": "693bdf7cf178d70a9a9f0417d494101cef5cc2b56a775732cbbffd5d6fdd734b"
+  },
+  "soap_features_sha256": "7514f756e36223238bc3825407e287917ec4abf18160b16e08f77e1414533880",
+  "activation_features_sha256": "3fa98a650e5f2fbeaf5be24e8f3427f3cdccec5b65cefda0c1bbe32c5080586d",
+  "primary_external_panel": "FP-DeErr fixed geometries; common screened families",
+  "sealed_labels_read": 0
+}

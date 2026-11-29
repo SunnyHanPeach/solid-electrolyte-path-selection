@@ -146,7 +146,11 @@ def panel_data(panel_path, reference_path):
 def score(args):
     _, data, lock, _ = trial_package(args.base, args.bundle, args.receipt)
     mapping = {row["method"]: row["arm"] for row in lock["assignments"]}
-    arms = {"SOAP": mapping["SOAP"], "SOAP+Activation": mapping["SOAP+Activation"], "Replay": "replay"}
+    arms = {"SOAP": mapping["SOAP"], "SOAP+Activation": mapping["SOAP+Activation"], "Replay": "replay"} if not args.hybrid else {
+        "BVSE+SOAP (and BVSE+SOAP+Activation)": mapping["BVSE+SOAP"]
+    }
+    if args.hybrid and (args.include_baselines or mapping["BVSE+SOAP"] != mapping["BVSE+SOAP+Activation"]):
+        raise ValueError("A shared hybrid arm and the original control bundle are required")
     if args.include_baselines:
         arms.update(Random=mapping["Random"], BVSE=mapping["BVSE"], Pure_D0="pure")
     weights, identities = {}, {}
@@ -159,8 +163,9 @@ def score(args):
             raise ValueError(f"Wrong completed run: {run}")
         identities[method] = ident
         weights[method] = checked(run / "model.pt", info["model_sha256"])
+    exemplar = next(iter(identities.values()))
     for name in ("hardware", "device", "threads", "dtype", "software", "trainer_sha256"):
-        if any(i[name] != identities["SOAP"][name] for i in identities.values()):
+        if any(i[name] != exemplar[name] for i in identities.values()):
             raise ValueError(f"Training protocols differ in {name}")
     panel, geometries, references = panel_data(args.panel, args.reference)
     initialize_worker(data["foundation.model"], geometries, args.threads)
@@ -185,14 +190,14 @@ def score(args):
             scored.append(dict(method=method, path_id=key, family=family, predicted_forward_eV=barrier,
                                DFT_forward_eV=references[key], absolute_error_meV=error))
     values = {method: np.array([np.mean(group[f]) for f in sorted(group)]) for method, group in family_errors.items()}
-    n = len(values["SOAP"])
-    bootstrap = np.random.default_rng(20261128).multinomial(n, np.full(n, 1/n), size=10000)
+    n = len(next(iter(values.values())))
     gains = {}
-    for comparison in (("SOAP", "SOAP+Activation"), ("Replay", "SOAP+Activation"), ("Replay", "SOAP")):
-        control, method = comparison
-        difference = values[control] - values[method]
-        interval = np.quantile(bootstrap @ difference / n, [.025, .975])
-        gains[f"{method} versus {control}"] = dict(mean_meV=float(difference.mean()), interval95_meV=interval.tolist())
+    if not args.hybrid:
+        bootstrap = np.random.default_rng(20261128).multinomial(n, np.full(n, 1/n), size=10000)
+        for control, method in (("SOAP", "SOAP+Activation"), ("Replay", "SOAP+Activation"), ("Replay", "SOAP")):
+            difference = values[control] - values[method]
+            interval = np.quantile(bootstrap @ difference / n, [.025, .975])
+            gains[f"{method} versus {control}"] = dict(mean_meV=float(difference.mean()), interval95_meV=interval.tolist())
     args.output.mkdir(parents=True)
     write(args.output / "image_predictions.csv", predictions)
     write(args.output / "path_scores.csv", scored)
@@ -219,6 +224,7 @@ def main():
     for name in ("panel", "reference", "runs", "output"):
         score_cli.add_argument(name, type=Path)
     score_cli.add_argument("--include-baselines", action="store_true")
+    score_cli.add_argument("--hybrid", action="store_true")
     args = cli.parse_args()
     {"train": train, "score": score}[args.action](args)
 
