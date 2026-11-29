@@ -1,0 +1,115 @@
+{
+  "base_sha256": "6bfd1a816609771b8a5124b6e3000262eb5258969b6756243997b8d632126862",
+  "archive_sha256": "b7a99d89337902e9e1da319f57547170fdb132bf15bf6ffef03a0140e2207d7f",
+  "seed": [
+    17,
+    29,
+    43
+  ],
+  "d0_steps": 710,
+  "trial_steps": 760,
+  "presentations_per_image": 5,
+  "path_budget": 2,
+  "assignments": [
+    {
+      "method": "Random",
+      "path_ids": "mp-1314950_2_1_0_1_0|mp-757646_9_5_1_0_0",
+      "arm": "path2"
+    },
+    {
+      "method": "BVSE",
+      "path_ids": "mp-27417_0_1_0_0_0|mp-1177267_2_3_1_0_0",
+      "arm": "path1"
+    },
+    {
+      "method": "D0 coverage",
+      "path_ids": "mp-775424_5_7_0_0_1|mp-560189_9_11_0_0_0",
+      "arm": "path3"
+    },
+    {
+      "method": "SOAP",
+      "path_ids": "mp-775424_5_7_0_0_1|mp-560189_9_11_0_0_0",
+      "arm": "path3"
+    },
+    {
+      "method": "SOAP+Activation",
+      "path_ids": "mp-775424_5_7_0_0_1|mp-768603_3_2_0_1_0",
+      "arm": "path4"
+    }
+  ],
+  "labels": [
+    {
+      "path_id": "mp-1177267_2_3_1_0_0",
+      "relaxed_sha256": "9f47e8ea125c26c666bba237d3b9ab9b15a600a4ace3cdfb7f2fcf436827e553",
+      "init_sha256": "e054fb7f3d5b27745503832c255188ff7904f3097f83c95ce5e7bdd5fec6c680",
+      "atoms": 111,
+      "images": 5
+    },
+    {
+      "path_id": "mp-1314950_2_1_0_1_0",
+      "relaxed_sha256": "2349de43dc43d2e78744c555152a75100197444249114edc817d247bcb5441de",
+      "init_sha256": "e65793c9be45ca0c0abb927fd26992a68ce6124d9ef11821aa744da679279ba4",
+      "atoms": 111,
+      "images": 5
+    },
+    {
+      "path_id": "mp-27417_0_1_0_0_0",
+      "relaxed_sha256": "2f6562c63a0077034b3e1b33fd143342398971ddf4d9708228bea58938555bbe",
+      "init_sha256": "66e4806c3c2aa05162e909cf82ad313509217a8109dda2a1a2c98c68f65082ab",
+      "atoms": 111,
+      "images": 5
+    },
+    {
+      "path_id": "mp-560189_9_11_0_0_0",
+      "relaxed_sha256": "7f8ed8a434c68e13a6bf5955a4231f77ec6540064a1cae16587d5e670a084bdd",
+      "init_sha256": "55522f2f809292576f614ceaa512b683b811ffed3265f8fb37926c1fd720c8fe",
+      "atoms": 111,
+      "images": 5
+    },
+    {
+      "path_id": "mp-757646_9_5_1_0_0",
+      "relaxed_sha256": "d9c6d46ebf0b1d1f5080f0269e027a5cd9b640affe90c7a92e59b6c89aa69b06",
+      "init_sha256": "96959568bd0ab291ad2a624f8860b14fb63acfdf7d5ab37c5fb0c38a538beb4d",
+      "atoms": 111,
+      "images": 5
+    },
+    {
+      "path_id": "mp-768603_3_2_0_1_0",
+      "relaxed_sha256": "a820df2587182538f1703e3acf5ef7c9b41d0b361b700293524bd78f8e70533b",
+      "init_sha256": "f68e0eb0568c8057005b5f162079010fecede19e93c58d26950ee043575ed194",
+      "atoms": 111,
+      "images": 5
+    },
+    {
+      "path_id": "mp-775424_5_7_0_0_1",
+      "relaxed_sha256": "5215b8ec3ce7be31c9b6118aa0f16b60184e98fd133f4f5df39b78c75e88a291",
+      "init_sha256": "ad66d57c36f9ac67aa8a3b81a16c540169b88af20667ca209d912ff67b08f921",
+      "atoms": 111,
+      "images": 5
+    }
+  ],
+  "candidate_count": 71,
+  "training": {
+    "seeds": [
+      17,
+      29,
+      43
+    ],
+    "epochs": 5,
+    "batch_size": 2,
+    "lr": 0.0001,
+    "energy_weight": 1.0,
+    "forces_weight": 100.0,
+    "clip_norm": 10.0
+  },
+  "cost_basis": "equal-size five-image bands; no per-path DFT timing",
+  "sha256": {
+    "added.xyz": "cf53504ee2fa8020063de6b085774954d371f928d7565c16f8da7f7c5656effb",
+    "added_frames.csv": "c63ee018dd286f12e2e94e1a4174a96c89a0a7df2f103117baeed2302ea9958b",
+    "orders.json": "94aceea5420c8211f9340cdcf36d748031afbdd294ec0b77b7a08a94c749a444"
+  },
+  "soap_features_sha256": "7514f756e36223238bc3825407e287917ec4abf18160b16e08f77e1414533880",
+  "activation_features_sha256": "3fa98a650e5f2fbeaf5be24e8f3427f3cdccec5b65cefda0c1bbe32c5080586d",
+  "primary_external_panel": "FP-DeErr fixed geometries; common screened families",
+  "sealed_labels_read": 0
+}

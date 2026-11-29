@@ -1,0 +1,6 @@
+method,path_id,arm
+Random,mp-1314950_2_1_0_1_0,path1
+BVSE,mp-27417_0_1_0_0_0,path2
+D0 coverage,mp-775424_5_7_0_0_1,path3
+SOAP,mp-775424_5_7_0_0_1,path3
+SOAP+Activation,mp-775424_5_7_0_0_1,path3
