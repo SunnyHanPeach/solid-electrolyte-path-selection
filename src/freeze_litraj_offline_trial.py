@@ -45,7 +45,7 @@ def feature(path, key, pool, checkpoint=None):
     return features["mean"], ids
 
 
-def policy_choices(args, budgets):
+def policy_inputs(args):
     soap, ids = feature(args.soap, "soap_full", args.pool)
     activation, activation_ids = feature(args.activation, "activation_full", args.pool, D0_SHA)
     if ids != activation_ids:
@@ -58,6 +58,12 @@ def policy_choices(args, budgets):
         raise ValueError("Frozen candidate or anchor coverage differs")
     soap_kernel, activation_kernel = soap @ soap.T, activation @ activation.T
     kernels = {"SOAP": soap_kernel, "SOAP+Activation": (soap_kernel + activation_kernel) / 2}
+    return pool, keys, candidates, refs, kernels
+
+
+def policy_choices(args, budgets):
+    pool, keys, candidates, refs, kernels = policy_inputs(args)
+    soap_kernel = kernels["SOAP"]
     methods = {
         "Random": random_order(keys, candidates, "h2-random-01"),
         "BVSE": {i: (float(pool[keys[i]]["bvse_eV"]), keys[i]) for i in candidates},

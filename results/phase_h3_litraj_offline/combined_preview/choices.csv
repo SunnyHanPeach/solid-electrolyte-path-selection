@@ -1,0 +1,8 @@
+method,first_path,second_path,common_with_SOAP,common_with_BVSE_SOAP
+Random,mp-1314950_2_1_0_1_0,mp-757646_9_5_1_0_0,0,0
+BVSE,mp-27417_0_1_0_0_0,mp-1177267_2_3_1_0_0,0,0
+D0 coverage,mp-775424_5_7_0_0_1,mp-560189_9_11_0_0_0,2,0
+SOAP,mp-775424_5_7_0_0_1,mp-560189_9_11_0_0_0,2,0
+SOAP+Activation,mp-775424_5_7_0_0_1,mp-768603_3_2_0_1_0,1,0
+BVSE+SOAP,mp-1277622_2_1_1_-1_0,mp-1285020_0_2_0_1_0,0,2
+BVSE+SOAP+Activation,mp-1285020_0_2_0_1_0,mp-1277622_2_1_1_-1_0,0,2

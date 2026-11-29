@@ -1,0 +1,22 @@
+{
+  "paths": 71,
+  "reference_anchors": 50,
+  "quota_paths": 2,
+  "one_path_per_material": true,
+  "fusion_weights": {
+    "low_BVSE_rank": 0.5,
+    "low_nearest_similarity_rank": 0.5
+  },
+  "combined_kernel_weights": {
+    "SOAP": 0.5,
+    "Activation": 0.5
+  },
+  "only_label_free_features": true,
+  "original_choices_sha256": "1f2d56dac960bdccd7fed8cfd7826ecaab6c5fd1bb0bbffd0c44608fcdb8daba",
+  "input_sha256": {
+    "pool": "b2c89d3ff0c3e41126358be5a0acc7f672d1c31374f802393882f2522484684c",
+    "soap": "7514f756e36223238bc3825407e287917ec4abf18160b16e08f77e1414533880",
+    "activation": "3fa98a650e5f2fbeaf5be24e8f3427f3cdccec5b65cefda0c1bbe32c5080586d"
+  },
+  "dft_cost_basis": "same atom and image count; no measured candidate DFT costs"
+}
