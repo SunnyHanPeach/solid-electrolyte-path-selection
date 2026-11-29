@@ -43,6 +43,23 @@ def trial_package(base, bundle, receipts):
     return plan, data, lock, extras
 
 
+def configure_torch(torch, threads):
+    torch.set_num_threads(threads)
+    torch.set_num_interop_threads(1)
+    torch.set_default_dtype(torch.float32)
+    torch.use_deterministic_algorithms(True)
+    torch.backends.cuda.matmul.allow_tf32 = False
+
+
+def training_identity(args, lock, order, torch):
+    hardware = torch.cuda.get_device_name() if args.device == "cuda" else platform.processor()
+    return dict(arm=args.arm, seed=args.seed, device=args.device, hardware=hardware, threads=args.threads,
+                    dtype="float32", steps=len(order), trial_sha256=digest(args.bundle),
+                    base_sha256=lock["base_sha256"], schedule_sha256=sha256(encoded_json(order)).hexdigest(),
+                    software={name: version(name) for name in ("torch", "mace-torch", "ase", "numpy", "matscipy")},
+                    deterministic=True, tf32=False, trainer_sha256=digest(Path(fit.__code__.co_filename)))
+
+
 def train(args):
     os.environ.setdefault("CUBLAS_WORKSPACE_CONFIG", ":4096:8")
     os.environ.setdefault("TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD", "1")
@@ -55,17 +72,8 @@ def train(args):
     order = jobs[args.arm]
     if len(order) != (710 if args.arm == "pure" else 760):
         raise ValueError("Unexpected frozen number of updates")
-    torch.set_num_threads(args.threads)
-    torch.set_num_interop_threads(1)
-    torch.set_default_dtype(torch.float32)
-    torch.use_deterministic_algorithms(True)
-    torch.backends.cuda.matmul.allow_tf32 = False
-    hardware = torch.cuda.get_device_name() if args.device == "cuda" else platform.processor()
-    identity = dict(arm=args.arm, seed=args.seed, device=args.device, hardware=hardware, threads=args.threads,
-                    dtype="float32", steps=len(order), trial_sha256=digest(args.bundle),
-                    base_sha256=lock["base_sha256"], schedule_sha256=sha256(encoded_json(order)).hexdigest(),
-                    software={name: version(name) for name in ("torch", "mace-torch", "ase", "numpy", "matscipy")},
-                    deterministic=True, tf32=False, trainer_sha256=digest(Path(fit.__code__.co_filename)))
+    configure_torch(torch, args.threads)
+    identity = training_identity(args, lock, order, torch)
     folder = args.output / f"seed{args.seed}" / args.arm
     folder.mkdir(parents=True, exist_ok=True)
     done = folder / "done.json"

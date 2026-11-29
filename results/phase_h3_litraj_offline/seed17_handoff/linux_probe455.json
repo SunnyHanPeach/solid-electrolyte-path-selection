@@ -1,0 +1,187 @@
+{
+  "common_step": 455,
+  "arms": [
+    {
+      "arm": "path3",
+      "snapshot_sha256": "a99940a480726ba531fc82c62cd4ceb33822d4c2c0b24a2721fd300da54f240a",
+      "step": 455,
+      "next_update": {
+        "step": 456,
+        "loss": 0.16236791014671326,
+        "gradient_norm": 2.08760666847229
+      },
+      "source_identity": {
+        "arm": "path3",
+        "seed": 17,
+        "device": "cpu",
+        "hardware": "Intel64 Family 6 Model 154 Stepping 3, GenuineIntel",
+        "threads": 4,
+        "dtype": "float32",
+        "steps": 760,
+        "trial_sha256": "ed9565d9fd383859e7bd2625f0bb6a04360e770d36c347e1a29059dd5693ff73",
+        "base_sha256": "6bfd1a816609771b8a5124b6e3000262eb5258969b6756243997b8d632126862",
+        "schedule_sha256": "9d294aef656e0960553538ebbca2a24e2ae6a3a7f62fe02c678f4289336dd22a",
+        "software": {
+          "torch": "2.12.1",
+          "mace-torch": "0.3.14",
+          "ase": "3.29.0",
+          "numpy": "2.3.5",
+          "matscipy": "1.2.0"
+        },
+        "deterministic": true,
+        "tf32": false,
+        "trainer_sha256": "df9198d52900d6d57d42aed11235670bb14731b5d3d9466ad2b4e128c9188800"
+      },
+      "target_identity": {
+        "arm": "path3",
+        "seed": 17,
+        "device": "cpu",
+        "hardware": "x86_64",
+        "threads": 2,
+        "dtype": "float32",
+        "steps": 760,
+        "trial_sha256": "ed9565d9fd383859e7bd2625f0bb6a04360e770d36c347e1a29059dd5693ff73",
+        "base_sha256": "6bfd1a816609771b8a5124b6e3000262eb5258969b6756243997b8d632126862",
+        "schedule_sha256": "9d294aef656e0960553538ebbca2a24e2ae6a3a7f62fe02c678f4289336dd22a",
+        "software": {
+          "torch": "2.12.1+cu130",
+          "mace-torch": "0.3.14",
+          "ase": "3.29.0",
+          "numpy": "2.4.4",
+          "matscipy": "1.2.0"
+        },
+        "deterministic": true,
+        "tf32": false,
+        "trainer_sha256": "df9198d52900d6d57d42aed11235670bb14731b5d3d9466ad2b4e128c9188800"
+      },
+      "source_next_update": {
+        "step": 456,
+        "loss": 0.16236796975135803,
+        "gradient_norm": 2.087610960006714
+      }
+    },
+    {
+      "arm": "path4",
+      "snapshot_sha256": "ab7808159a621201d0c3a264132caa13aabd210c37b43be857189a51a44d2788",
+      "step": 455,
+      "next_update": {
+        "step": 456,
+        "loss": 0.1597224622964859,
+        "gradient_norm": 2.0684075355529785
+      },
+      "source_identity": {
+        "arm": "path4",
+        "seed": 17,
+        "device": "cpu",
+        "hardware": "Intel64 Family 6 Model 154 Stepping 3, GenuineIntel",
+        "threads": 4,
+        "dtype": "float32",
+        "steps": 760,
+        "trial_sha256": "ed9565d9fd383859e7bd2625f0bb6a04360e770d36c347e1a29059dd5693ff73",
+        "base_sha256": "6bfd1a816609771b8a5124b6e3000262eb5258969b6756243997b8d632126862",
+        "schedule_sha256": "77f621a818efd743bad6ff7462bd25c10df4fdd6204d719e777b72216279a52d",
+        "software": {
+          "torch": "2.12.1",
+          "mace-torch": "0.3.14",
+          "ase": "3.29.0",
+          "numpy": "2.3.5",
+          "matscipy": "1.2.0"
+        },
+        "deterministic": true,
+        "tf32": false,
+        "trainer_sha256": "df9198d52900d6d57d42aed11235670bb14731b5d3d9466ad2b4e128c9188800"
+      },
+      "target_identity": {
+        "arm": "path4",
+        "seed": 17,
+        "device": "cpu",
+        "hardware": "x86_64",
+        "threads": 2,
+        "dtype": "float32",
+        "steps": 760,
+        "trial_sha256": "ed9565d9fd383859e7bd2625f0bb6a04360e770d36c347e1a29059dd5693ff73",
+        "base_sha256": "6bfd1a816609771b8a5124b6e3000262eb5258969b6756243997b8d632126862",
+        "schedule_sha256": "77f621a818efd743bad6ff7462bd25c10df4fdd6204d719e777b72216279a52d",
+        "software": {
+          "torch": "2.12.1+cu130",
+          "mace-torch": "0.3.14",
+          "ase": "3.29.0",
+          "numpy": "2.4.4",
+          "matscipy": "1.2.0"
+        },
+        "deterministic": true,
+        "tf32": false,
+        "trainer_sha256": "df9198d52900d6d57d42aed11235670bb14731b5d3d9466ad2b4e128c9188800"
+      },
+      "source_next_update": {
+        "step": 456,
+        "loss": 0.15972241759300232,
+        "gradient_norm": 2.0684080123901367
+      }
+    },
+    {
+      "arm": "replay",
+      "snapshot_sha256": "2557af8d3c5076ccd1d81b4a202a342bcc2ed77fd1bf386d643ffff247c13e9f",
+      "step": 455,
+      "next_update": {
+        "step": 456,
+        "loss": 0.16476929187774658,
+        "gradient_norm": 2.0327541828155518
+      },
+      "source_identity": {
+        "arm": "replay",
+        "seed": 17,
+        "device": "cpu",
+        "hardware": "Intel64 Family 6 Model 154 Stepping 3, GenuineIntel",
+        "threads": 4,
+        "dtype": "float32",
+        "steps": 760,
+        "trial_sha256": "ed9565d9fd383859e7bd2625f0bb6a04360e770d36c347e1a29059dd5693ff73",
+        "base_sha256": "6bfd1a816609771b8a5124b6e3000262eb5258969b6756243997b8d632126862",
+        "schedule_sha256": "20cee05d23fdbe0997ab86095ffb3ec33b3cfc7724e27f4b1a15642e27499195",
+        "software": {
+          "torch": "2.12.1",
+          "mace-torch": "0.3.14",
+          "ase": "3.29.0",
+          "numpy": "2.3.5",
+          "matscipy": "1.2.0"
+        },
+        "deterministic": true,
+        "tf32": false,
+        "trainer_sha256": "df9198d52900d6d57d42aed11235670bb14731b5d3d9466ad2b4e128c9188800"
+      },
+      "target_identity": {
+        "arm": "replay",
+        "seed": 17,
+        "device": "cpu",
+        "hardware": "x86_64",
+        "threads": 2,
+        "dtype": "float32",
+        "steps": 760,
+        "trial_sha256": "ed9565d9fd383859e7bd2625f0bb6a04360e770d36c347e1a29059dd5693ff73",
+        "base_sha256": "6bfd1a816609771b8a5124b6e3000262eb5258969b6756243997b8d632126862",
+        "schedule_sha256": "20cee05d23fdbe0997ab86095ffb3ec33b3cfc7724e27f4b1a15642e27499195",
+        "software": {
+          "torch": "2.12.1+cu130",
+          "mace-torch": "0.3.14",
+          "ase": "3.29.0",
+          "numpy": "2.4.4",
+          "matscipy": "1.2.0"
+        },
+        "deterministic": true,
+        "tf32": false,
+        "trainer_sha256": "df9198d52900d6d57d42aed11235670bb14731b5d3d9466ad2b4e128c9188800"
+      },
+      "source_next_update": {
+        "step": 456,
+        "loss": 0.16476929187774658,
+        "gradient_norm": 2.032752513885498
+      }
+    }
+  ],
+  "source_target_probe_passed": true,
+  "tolerance": {
+    "relative": 0.0001,
+    "absolute": 1e-06
+  }
+}

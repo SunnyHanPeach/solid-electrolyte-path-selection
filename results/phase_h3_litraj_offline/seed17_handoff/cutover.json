@@ -1,0 +1,12 @@
+{
+  "time": "2026-11-29T21:10:01.8668272+08:00",
+  "cloud_start": "2026-11-29T21:07:54+08:00",
+  "resume_step": 455,
+  "last_local_checkpoint": {
+    "path4": 490,
+    "path3": 490,
+    "replay": 490
+  },
+  "local_stopped": true,
+  "original_checkpoints_preserved": true
+}
