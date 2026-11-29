@@ -1,0 +1,11 @@
+{
+  "cell_basis": "as archived",
+  "candidate_materials": 1987,
+  "shortlisted_pairs": 2715,
+  "candidate_primitive_failures": 0,
+  "reference_primitive_failures": 0,
+  "pairs_same_host_atom_count": 106,
+  "standard_equivalent_pairs": 1,
+  "strict_equivalent_pairs": 0,
+  "strict_equivalent_candidate_materials": 0
+}

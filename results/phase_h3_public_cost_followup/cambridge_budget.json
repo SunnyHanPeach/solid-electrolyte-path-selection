@@ -1,0 +1,631 @@
+{
+  "source": "cambridge",
+  "verified_paths": 19,
+  "subsets": 524288,
+  "unique_endpoint_jobs": 23,
+  "endpoint_references": 38,
+  "cap_multipliers": [
+    0.5,
+    1,
+    1.5,
+    2,
+    3,
+    5
+  ],
+  "capacity_frontier": [
+    {
+      "paths": 0,
+      "separate_cost_core_ms": 0,
+      "separate_paths": [],
+      "shared_cost_core_ms": 0,
+      "shared_paths": []
+    },
+    {
+      "paths": 1,
+      "separate_cost_core_ms": 1345682688,
+      "separate_paths": [
+        "NEB/Nb12WO33/FprimetoG"
+      ],
+      "shared_cost_core_ms": 1345682688,
+      "shared_paths": [
+        "NEB/Nb12WO33/FprimetoG"
+      ]
+    },
+    {
+      "paths": 2,
+      "separate_cost_core_ms": 3395266752,
+      "separate_paths": [
+        "NEB/Nb12WO33/FprimetoG",
+        "NEB/Nb12WO33/HprimetoI"
+      ],
+      "shared_cost_core_ms": 3395266752,
+      "shared_paths": [
+        "NEB/Nb12WO33/FprimetoG",
+        "NEB/Nb12WO33/HprimetoI"
+      ]
+    },
+    {
+      "paths": 3,
+      "separate_cost_core_ms": 7413550112,
+      "separate_paths": [
+        "NEB/Nb12WO33/AtoB",
+        "NEB/Nb12WO33/FprimetoG",
+        "NEB/Nb12WO33/HprimetoI"
+      ],
+      "shared_cost_core_ms": 7413550112,
+      "shared_paths": [
+        "NEB/Nb12WO33/AtoB",
+        "NEB/Nb12WO33/FprimetoG",
+        "NEB/Nb12WO33/HprimetoI"
+      ]
+    },
+    {
+      "paths": 4,
+      "separate_cost_core_ms": 12442797728,
+      "separate_paths": [
+        "NEB/Nb12WO33/AtoB",
+        "NEB/Nb12WO33/EtoF",
+        "NEB/Nb12WO33/FprimetoG",
+        "NEB/Nb12WO33/HprimetoI"
+      ],
+      "shared_cost_core_ms": 12348725152,
+      "shared_paths": [
+        "NEB/Nb12WO33/AtoB",
+        "NEB/Nb12WO33/FprimetoG",
+        "NEB/Nb12WO33/HprimetoI",
+        "NEB/Nb12WO33/HtoHprime"
+      ]
+    },
+    {
+      "paths": 5,
+      "separate_cost_core_ms": 17512766880,
+      "separate_paths": [
+        "NEB/Nb12WO33/AtoB",
+        "NEB/Nb12WO33/EtoF",
+        "NEB/Nb12WO33/FprimetoG",
+        "NEB/Nb12WO33/FtoFprime",
+        "NEB/Nb12WO33/HprimetoI"
+      ],
+      "shared_cost_core_ms": 17002388704,
+      "shared_paths": [
+        "NEB/Nb12WO33/AtoB",
+        "NEB/Nb12WO33/EtoF",
+        "NEB/Nb12WO33/FprimetoG",
+        "NEB/Nb12WO33/FtoFprime",
+        "NEB/Nb12WO33/HprimetoI"
+      ]
+    },
+    {
+      "paths": 6,
+      "separate_cost_core_ms": 22665015584,
+      "separate_paths": [
+        "NEB/Nb12WO33/AtoB",
+        "NEB/Nb12WO33/EtoF",
+        "NEB/Nb12WO33/FprimetoG",
+        "NEB/Nb12WO33/FtoFprime",
+        "NEB/Nb12WO33/HprimetoI",
+        "NEB/Nb12WO33/HtoHprime"
+      ],
+      "shared_cost_core_ms": 21937563744,
+      "shared_paths": [
+        "NEB/Nb12WO33/AtoB",
+        "NEB/Nb12WO33/EtoF",
+        "NEB/Nb12WO33/FprimetoG",
+        "NEB/Nb12WO33/FtoFprime",
+        "NEB/Nb12WO33/HprimetoI",
+        "NEB/Nb12WO33/HtoHprime"
+      ]
+    },
+    {
+      "paths": 7,
+      "separate_cost_core_ms": 30315798976,
+      "separate_paths": [
+        "NEB/Nb12WO33/AtoB",
+        "NEB/Nb12WO33/BtoC",
+        "NEB/Nb12WO33/EtoF",
+        "NEB/Nb12WO33/FprimetoG",
+        "NEB/Nb12WO33/FtoFprime",
+        "NEB/Nb12WO33/HprimetoI",
+        "NEB/Nb12WO33/HtoHprime"
+      ],
+      "shared_cost_core_ms": 29260621248,
+      "shared_paths": [
+        "NEB/Nb12WO33/AtoB",
+        "NEB/Nb12WO33/BtoC",
+        "NEB/Nb12WO33/EtoF",
+        "NEB/Nb12WO33/FprimetoG",
+        "NEB/Nb12WO33/FtoFprime",
+        "NEB/Nb12WO33/HprimetoI",
+        "NEB/Nb12WO33/HtoHprime"
+      ]
+    },
+    {
+      "paths": 8,
+      "separate_cost_core_ms": 38227547240,
+      "separate_paths": [
+        "NEB/Nb12WO33/AtoB",
+        "NEB/Nb12WO33/BtoC",
+        "NEB/Nb12WO33/EtoF",
+        "NEB/Nb12WO33/FprimetoG",
+        "NEB/Nb12WO33/FtoFprime",
+        "NEB/Nb12WO33/HprimetoI",
+        "NEB/Nb12WO33/HtoHprime",
+        "NEB/Nb14W3O44/DtoDprime"
+      ],
+      "shared_cost_core_ms": 37172369512,
+      "shared_paths": [
+        "NEB/Nb12WO33/AtoB",
+        "NEB/Nb12WO33/BtoC",
+        "NEB/Nb12WO33/EtoF",
+        "NEB/Nb12WO33/FprimetoG",
+        "NEB/Nb12WO33/FtoFprime",
+        "NEB/Nb12WO33/HprimetoI",
+        "NEB/Nb12WO33/HtoHprime",
+        "NEB/Nb14W3O44/DtoDprime"
+      ]
+    },
+    {
+      "paths": 9,
+      "separate_cost_core_ms": 47071540200,
+      "separate_paths": [
+        "NEB/Nb12WO33/AtoB",
+        "NEB/Nb12WO33/BtoC",
+        "NEB/Nb12WO33/EtoF",
+        "NEB/Nb12WO33/FprimetoG",
+        "NEB/Nb12WO33/FprimetoH",
+        "NEB/Nb12WO33/FtoFprime",
+        "NEB/Nb12WO33/HprimetoI",
+        "NEB/Nb12WO33/HtoHprime",
+        "NEB/Nb14W3O44/DtoDprime"
+      ],
+      "shared_cost_core_ms": 45115691176,
+      "shared_paths": [
+        "NEB/Nb12WO33/AtoB",
+        "NEB/Nb12WO33/BtoC",
+        "NEB/Nb12WO33/EtoF",
+        "NEB/Nb12WO33/FprimetoG",
+        "NEB/Nb12WO33/FprimetoH",
+        "NEB/Nb12WO33/FtoFprime",
+        "NEB/Nb12WO33/HprimetoI",
+        "NEB/Nb12WO33/HtoHprime",
+        "NEB/Nb14W3O44/DtoDprime"
+      ]
+    },
+    {
+      "paths": 10,
+      "separate_cost_core_ms": 57685211016,
+      "separate_paths": [
+        "NEB/Nb12WO33/AtoB",
+        "NEB/Nb12WO33/BtoC",
+        "NEB/Nb12WO33/DtoDprime",
+        "NEB/Nb12WO33/EtoF",
+        "NEB/Nb12WO33/FprimetoG",
+        "NEB/Nb12WO33/FprimetoH",
+        "NEB/Nb12WO33/FtoFprime",
+        "NEB/Nb12WO33/HprimetoI",
+        "NEB/Nb12WO33/HtoHprime",
+        "NEB/Nb14W3O44/DtoDprime"
+      ],
+      "shared_cost_core_ms": 54041266912,
+      "shared_paths": [
+        "NEB/Nb12WO33/AtoB",
+        "NEB/Nb12WO33/BtoC",
+        "NEB/Nb12WO33/CtoD",
+        "NEB/Nb12WO33/EtoF",
+        "NEB/Nb12WO33/FprimetoG",
+        "NEB/Nb12WO33/FprimetoH",
+        "NEB/Nb12WO33/FtoFprime",
+        "NEB/Nb12WO33/HprimetoI",
+        "NEB/Nb12WO33/HtoHprime",
+        "NEB/Nb14W3O44/DtoDprime"
+      ]
+    },
+    {
+      "paths": 11,
+      "separate_cost_core_ms": 68387187224,
+      "separate_paths": [
+        "NEB/Nb12WO33/AtoB",
+        "NEB/Nb12WO33/BtoC",
+        "NEB/Nb12WO33/DtoDprime",
+        "NEB/Nb12WO33/EtoF",
+        "NEB/Nb12WO33/FprimetoG",
+        "NEB/Nb12WO33/FprimetoH",
+        "NEB/Nb12WO33/FtoFprime",
+        "NEB/Nb12WO33/HprimetoI",
+        "NEB/Nb12WO33/HtoHprime",
+        "NEB/Nb14W3O44/DtoDprime",
+        "NEB/Nb14W3O44/GtoH"
+      ],
+      "shared_cost_core_ms": 63624763352,
+      "shared_paths": [
+        "NEB/Nb12WO33/AtoB",
+        "NEB/Nb12WO33/BtoC",
+        "NEB/Nb12WO33/CtoD",
+        "NEB/Nb12WO33/EtoF",
+        "NEB/Nb12WO33/FprimetoG",
+        "NEB/Nb12WO33/FprimetoH",
+        "NEB/Nb12WO33/FtoFprime",
+        "NEB/Nb12WO33/HprimetoI",
+        "NEB/Nb12WO33/HtoHprime",
+        "NEB/Nb14W3O44/DtoDprime",
+        "NEB/Nb14W3O44/DtoF"
+      ]
+    },
+    {
+      "paths": 12,
+      "separate_cost_core_ms": 79488225816,
+      "separate_paths": [
+        "NEB/Nb12WO33/AtoB",
+        "NEB/Nb12WO33/BtoC",
+        "NEB/Nb12WO33/DtoDprime",
+        "NEB/Nb12WO33/DtoF",
+        "NEB/Nb12WO33/EtoF",
+        "NEB/Nb12WO33/FprimetoG",
+        "NEB/Nb12WO33/FprimetoH",
+        "NEB/Nb12WO33/FtoFprime",
+        "NEB/Nb12WO33/HprimetoI",
+        "NEB/Nb12WO33/HtoHprime",
+        "NEB/Nb14W3O44/DtoDprime",
+        "NEB/Nb14W3O44/GtoH"
+      ],
+      "shared_cost_core_ms": 73404189624,
+      "shared_paths": [
+        "NEB/Nb12WO33/AtoB",
+        "NEB/Nb12WO33/BtoC",
+        "NEB/Nb12WO33/CtoD",
+        "NEB/Nb12WO33/DtoF",
+        "NEB/Nb12WO33/EtoF",
+        "NEB/Nb12WO33/FprimetoG",
+        "NEB/Nb12WO33/FprimetoH",
+        "NEB/Nb12WO33/FtoFprime",
+        "NEB/Nb12WO33/HprimetoI",
+        "NEB/Nb12WO33/HtoHprime",
+        "NEB/Nb14W3O44/DtoDprime",
+        "NEB/Nb14W3O44/DtoF"
+      ]
+    },
+    {
+      "paths": 13,
+      "separate_cost_core_ms": 90901481040,
+      "separate_paths": [
+        "NEB/Nb12WO33/AtoB",
+        "NEB/Nb12WO33/BtoC",
+        "NEB/Nb12WO33/CtoD",
+        "NEB/Nb12WO33/DtoDprime",
+        "NEB/Nb12WO33/DtoF",
+        "NEB/Nb12WO33/EtoF",
+        "NEB/Nb12WO33/FprimetoG",
+        "NEB/Nb12WO33/FprimetoH",
+        "NEB/Nb12WO33/FtoFprime",
+        "NEB/Nb12WO33/HprimetoI",
+        "NEB/Nb12WO33/HtoHprime",
+        "NEB/Nb14W3O44/DtoDprime",
+        "NEB/Nb14W3O44/GtoH"
+      ],
+      "shared_cost_core_ms": 83298219336,
+      "shared_paths": [
+        "NEB/Nb12WO33/AtoB",
+        "NEB/Nb12WO33/BtoC",
+        "NEB/Nb12WO33/CtoD",
+        "NEB/Nb12WO33/EtoF",
+        "NEB/Nb12WO33/FprimetoG",
+        "NEB/Nb12WO33/FprimetoH",
+        "NEB/Nb12WO33/FtoFprime",
+        "NEB/Nb12WO33/HprimetoI",
+        "NEB/Nb12WO33/HtoHprime",
+        "NEB/Nb14W3O44/BtoC",
+        "NEB/Nb14W3O44/CtoD",
+        "NEB/Nb14W3O44/DtoDprime",
+        "NEB/Nb14W3O44/DtoF"
+      ]
+    },
+    {
+      "paths": 14,
+      "separate_cost_core_ms": 104632135544,
+      "separate_paths": [
+        "NEB/Nb12WO33/AtoB",
+        "NEB/Nb12WO33/BtoC",
+        "NEB/Nb12WO33/CtoD",
+        "NEB/Nb12WO33/DtoDprime",
+        "NEB/Nb12WO33/DtoF",
+        "NEB/Nb12WO33/EtoF",
+        "NEB/Nb12WO33/FprimetoG",
+        "NEB/Nb12WO33/FprimetoH",
+        "NEB/Nb12WO33/FtoFprime",
+        "NEB/Nb12WO33/HprimetoI",
+        "NEB/Nb12WO33/HtoHprime",
+        "NEB/Nb14W3O44/BtoC",
+        "NEB/Nb14W3O44/DtoDprime",
+        "NEB/Nb14W3O44/GtoH"
+      ],
+      "shared_cost_core_ms": 93077645608,
+      "shared_paths": [
+        "NEB/Nb12WO33/AtoB",
+        "NEB/Nb12WO33/BtoC",
+        "NEB/Nb12WO33/CtoD",
+        "NEB/Nb12WO33/DtoF",
+        "NEB/Nb12WO33/EtoF",
+        "NEB/Nb12WO33/FprimetoG",
+        "NEB/Nb12WO33/FprimetoH",
+        "NEB/Nb12WO33/FtoFprime",
+        "NEB/Nb12WO33/HprimetoI",
+        "NEB/Nb12WO33/HtoHprime",
+        "NEB/Nb14W3O44/BtoC",
+        "NEB/Nb14W3O44/CtoD",
+        "NEB/Nb14W3O44/DtoDprime",
+        "NEB/Nb14W3O44/DtoF"
+      ]
+    },
+    {
+      "paths": 15,
+      "separate_cost_core_ms": 118441163728,
+      "separate_paths": [
+        "NEB/Nb12WO33/AtoB",
+        "NEB/Nb12WO33/BtoC",
+        "NEB/Nb12WO33/CtoD",
+        "NEB/Nb12WO33/DtoDprime",
+        "NEB/Nb12WO33/DtoF",
+        "NEB/Nb12WO33/EtoF",
+        "NEB/Nb12WO33/FprimetoG",
+        "NEB/Nb12WO33/FprimetoH",
+        "NEB/Nb12WO33/FtoFprime",
+        "NEB/Nb12WO33/HprimetoI",
+        "NEB/Nb12WO33/HtoHprime",
+        "NEB/Nb14W3O44/BtoC",
+        "NEB/Nb14W3O44/DtoDprime",
+        "NEB/Nb14W3O44/DtoF",
+        "NEB/Nb14W3O44/GtoH"
+      ],
+      "shared_cost_core_ms": 103123502728,
+      "shared_paths": [
+        "NEB/Nb12WO33/AtoB",
+        "NEB/Nb12WO33/BtoC",
+        "NEB/Nb12WO33/CtoD",
+        "NEB/Nb12WO33/DtoF",
+        "NEB/Nb12WO33/EtoF",
+        "NEB/Nb12WO33/FprimetoG",
+        "NEB/Nb12WO33/FprimetoH",
+        "NEB/Nb12WO33/FtoFprime",
+        "NEB/Nb12WO33/HprimetoI",
+        "NEB/Nb12WO33/HtoHprime",
+        "NEB/Nb14W3O44/AtoB",
+        "NEB/Nb14W3O44/BtoC",
+        "NEB/Nb14W3O44/CtoD",
+        "NEB/Nb14W3O44/DtoDprime",
+        "NEB/Nb14W3O44/DtoF"
+      ]
+    },
+    {
+      "paths": 16,
+      "separate_cost_core_ms": 132425071888,
+      "separate_paths": [
+        "NEB/Nb12WO33/AtoB",
+        "NEB/Nb12WO33/BtoC",
+        "NEB/Nb12WO33/CtoD",
+        "NEB/Nb12WO33/DtoDprime",
+        "NEB/Nb12WO33/DtoF",
+        "NEB/Nb12WO33/EtoF",
+        "NEB/Nb12WO33/FprimetoG",
+        "NEB/Nb12WO33/FprimetoH",
+        "NEB/Nb12WO33/FtoFprime",
+        "NEB/Nb12WO33/HprimetoI",
+        "NEB/Nb12WO33/HtoHprime",
+        "NEB/Nb14W3O44/AtoB",
+        "NEB/Nb14W3O44/BtoC",
+        "NEB/Nb14W3O44/DtoDprime",
+        "NEB/Nb14W3O44/DtoF",
+        "NEB/Nb14W3O44/GtoH"
+      ],
+      "shared_cost_core_ms": 113737173544,
+      "shared_paths": [
+        "NEB/Nb12WO33/AtoB",
+        "NEB/Nb12WO33/BtoC",
+        "NEB/Nb12WO33/CtoD",
+        "NEB/Nb12WO33/DtoDprime",
+        "NEB/Nb12WO33/DtoF",
+        "NEB/Nb12WO33/EtoF",
+        "NEB/Nb12WO33/FprimetoG",
+        "NEB/Nb12WO33/FprimetoH",
+        "NEB/Nb12WO33/FtoFprime",
+        "NEB/Nb12WO33/HprimetoI",
+        "NEB/Nb12WO33/HtoHprime",
+        "NEB/Nb14W3O44/AtoB",
+        "NEB/Nb14W3O44/BtoC",
+        "NEB/Nb14W3O44/CtoD",
+        "NEB/Nb14W3O44/DtoDprime",
+        "NEB/Nb14W3O44/DtoF"
+      ]
+    },
+    {
+      "paths": 17,
+      "separate_cost_core_ms": 146709182904,
+      "separate_paths": [
+        "NEB/Nb12WO33/AtoB",
+        "NEB/Nb12WO33/BtoC",
+        "NEB/Nb12WO33/CtoD",
+        "NEB/Nb12WO33/DtoDprime",
+        "NEB/Nb12WO33/DtoF",
+        "NEB/Nb12WO33/EtoF",
+        "NEB/Nb12WO33/FprimetoG",
+        "NEB/Nb12WO33/FprimetoH",
+        "NEB/Nb12WO33/FtoFprime",
+        "NEB/Nb12WO33/HprimetoI",
+        "NEB/Nb12WO33/HtoHprime",
+        "NEB/Nb14W3O44/AtoB",
+        "NEB/Nb14W3O44/BtoC",
+        "NEB/Nb14W3O44/CtoD",
+        "NEB/Nb14W3O44/DtoDprime",
+        "NEB/Nb14W3O44/DtoF",
+        "NEB/Nb14W3O44/GtoH"
+      ],
+      "shared_cost_core_ms": 124439149752,
+      "shared_paths": [
+        "NEB/Nb12WO33/AtoB",
+        "NEB/Nb12WO33/BtoC",
+        "NEB/Nb12WO33/CtoD",
+        "NEB/Nb12WO33/DtoDprime",
+        "NEB/Nb12WO33/DtoF",
+        "NEB/Nb12WO33/EtoF",
+        "NEB/Nb12WO33/FprimetoG",
+        "NEB/Nb12WO33/FprimetoH",
+        "NEB/Nb12WO33/FtoFprime",
+        "NEB/Nb12WO33/HprimetoI",
+        "NEB/Nb12WO33/HtoHprime",
+        "NEB/Nb14W3O44/AtoB",
+        "NEB/Nb14W3O44/BtoC",
+        "NEB/Nb14W3O44/CtoD",
+        "NEB/Nb14W3O44/DtoDprime",
+        "NEB/Nb14W3O44/DtoF",
+        "NEB/Nb14W3O44/GtoH"
+      ]
+    },
+    {
+      "paths": 18,
+      "separate_cost_core_ms": 165045352896,
+      "separate_paths": [
+        "NEB/Nb12WO33/AtoB",
+        "NEB/Nb12WO33/BtoC",
+        "NEB/Nb12WO33/CtoD",
+        "NEB/Nb12WO33/DtoDprime",
+        "NEB/Nb12WO33/DtoF",
+        "NEB/Nb12WO33/EtoF",
+        "NEB/Nb12WO33/FprimetoG",
+        "NEB/Nb12WO33/FprimetoH",
+        "NEB/Nb12WO33/FtoFprime",
+        "NEB/Nb12WO33/HprimetoI",
+        "NEB/Nb12WO33/HtoHprime",
+        "NEB/Nb14W3O44/AtoB",
+        "NEB/Nb14W3O44/BtoC",
+        "NEB/Nb14W3O44/CtoD",
+        "NEB/Nb14W3O44/DtoDprime",
+        "NEB/Nb14W3O44/DtoF",
+        "NEB/Nb14W3O44/GtoDprime",
+        "NEB/Nb14W3O44/GtoH"
+      ],
+      "shared_cost_core_ms": 137046814080,
+      "shared_paths": [
+        "NEB/Nb12WO33/AtoB",
+        "NEB/Nb12WO33/BtoC",
+        "NEB/Nb12WO33/CtoD",
+        "NEB/Nb12WO33/DtoDprime",
+        "NEB/Nb12WO33/DtoF",
+        "NEB/Nb12WO33/EtoF",
+        "NEB/Nb12WO33/FprimetoG",
+        "NEB/Nb12WO33/FprimetoH",
+        "NEB/Nb12WO33/FtoFprime",
+        "NEB/Nb12WO33/HprimetoI",
+        "NEB/Nb12WO33/HtoHprime",
+        "NEB/Nb14W3O44/AtoB",
+        "NEB/Nb14W3O44/BtoC",
+        "NEB/Nb14W3O44/CtoD",
+        "NEB/Nb14W3O44/DtoDprime",
+        "NEB/Nb14W3O44/DtoF",
+        "NEB/Nb14W3O44/GtoDprime",
+        "NEB/Nb14W3O44/GtoH"
+      ]
+    },
+    {
+      "paths": 19,
+      "separate_cost_core_ms": 187094430408,
+      "separate_paths": [
+        "NEB/Nb12WO33/AtoB",
+        "NEB/Nb12WO33/BtoC",
+        "NEB/Nb12WO33/CtoD",
+        "NEB/Nb12WO33/DtoDprime",
+        "NEB/Nb12WO33/DtoF",
+        "NEB/Nb12WO33/EtoF",
+        "NEB/Nb12WO33/FprimetoG",
+        "NEB/Nb12WO33/FprimetoH",
+        "NEB/Nb12WO33/FtoFprime",
+        "NEB/Nb12WO33/HprimetoI",
+        "NEB/Nb12WO33/HtoHprime",
+        "NEB/Nb14W3O44/AtoB",
+        "NEB/Nb14W3O44/BtoC",
+        "NEB/Nb14W3O44/CtoD",
+        "NEB/Nb14W3O44/DtoDprime",
+        "NEB/Nb14W3O44/DtoF",
+        "NEB/Nb14W3O44/GprimetoG",
+        "NEB/Nb14W3O44/GtoDprime",
+        "NEB/Nb14W3O44/GtoH"
+      ],
+      "shared_cost_core_ms": 155342840808,
+      "shared_paths": [
+        "NEB/Nb12WO33/AtoB",
+        "NEB/Nb12WO33/BtoC",
+        "NEB/Nb12WO33/CtoD",
+        "NEB/Nb12WO33/DtoDprime",
+        "NEB/Nb12WO33/DtoF",
+        "NEB/Nb12WO33/EtoF",
+        "NEB/Nb12WO33/FprimetoG",
+        "NEB/Nb12WO33/FprimetoH",
+        "NEB/Nb12WO33/FtoFprime",
+        "NEB/Nb12WO33/HprimetoI",
+        "NEB/Nb12WO33/HtoHprime",
+        "NEB/Nb14W3O44/AtoB",
+        "NEB/Nb14W3O44/BtoC",
+        "NEB/Nb14W3O44/CtoD",
+        "NEB/Nb14W3O44/DtoDprime",
+        "NEB/Nb14W3O44/DtoF",
+        "NEB/Nb14W3O44/GprimetoG",
+        "NEB/Nb14W3O44/GtoDprime",
+        "NEB/Nb14W3O44/GtoH"
+      ]
+    }
+  ],
+  "budgets": [
+    {
+      "cap_core_hours": 1474.0,
+      "exact_capacity_separate": 2,
+      "exact_capacity_shared": 2,
+      "random_draws": 512,
+      "changed_bundles": 0,
+      "more_paths": 0,
+      "fewer_paths": 0
+    },
+    {
+      "cap_core_hours": 2948.0,
+      "exact_capacity_separate": 3,
+      "exact_capacity_shared": 3,
+      "random_draws": 512,
+      "changed_bundles": 0,
+      "more_paths": 0,
+      "fewer_paths": 0
+    },
+    {
+      "cap_core_hours": 4422.0,
+      "exact_capacity_separate": 4,
+      "exact_capacity_shared": 4,
+      "random_draws": 512,
+      "changed_bundles": 45,
+      "more_paths": 0,
+      "fewer_paths": 14
+    },
+    {
+      "cap_core_hours": 5896.0,
+      "exact_capacity_separate": 5,
+      "exact_capacity_shared": 5,
+      "random_draws": 512,
+      "changed_bundles": 70,
+      "more_paths": 36,
+      "fewer_paths": 9
+    },
+    {
+      "cap_core_hours": 8845.0,
+      "exact_capacity_separate": 7,
+      "exact_capacity_shared": 7,
+      "random_draws": 512,
+      "changed_bundles": 143,
+      "more_paths": 52,
+      "fewer_paths": 38
+    },
+    {
+      "cap_core_hours": 14741.0,
+      "exact_capacity_separate": 9,
+      "exact_capacity_shared": 9,
+      "random_draws": 512,
+      "changed_bundles": 357,
+      "more_paths": 178,
+      "fewer_paths": 73
+    }
+  ]
+}

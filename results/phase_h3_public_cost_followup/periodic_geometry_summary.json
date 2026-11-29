@@ -1,0 +1,12 @@
+{
+  "paths": 1220,
+  "checked_images": 6712,
+  "tolerance_A": 1e-06,
+  "passed_paths": 1220,
+  "maximum_differences": {
+    "independent_distance_max_difference_A": 7.105427357601002e-15,
+    "transformed_distance_max_difference_A": 2.3092638912203256e-14,
+    "minimum_contact_difference_A": 2.886579864025407e-15,
+    "reaction_arc_difference_A": 1.7763568394002505e-15
+  }
+}
