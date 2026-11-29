@@ -1,4 +1,4 @@
-"""Validate the completed H3 baseline and compare the first denser-grid pair."""
+"""Validate the completed H3 baseline and compare a denser-grid pair."""
 
 import argparse
 import json
@@ -23,6 +23,7 @@ def main():
         parser.add_argument(field, type=Path)
     parser.add_argument("--middle-source", type=Path)
     parser.add_argument("--dense-source", type=Path)
+    parser.add_argument("--reference-summary", type=Path)
     args = parser.parse_args()
     case = args.case
     manifest = json.loads((case / "input_manifest.json").read_bytes())
@@ -55,7 +56,11 @@ def main():
     else:
         if args.dense_source is None:
             parser.error("--dense-source is required for dense-pair")
-        old = json.loads((case / "baseline_validation/summary.json").read_bytes())["branches"]
+        reference_summary = args.reference_summary or case / "baseline_validation/summary.json"
+        if args.reference_summary is not None:
+            if digest(reference_summary) != manifest.get("reference_summary_sha256"):
+                raise ValueError("The paired reference differs from the input manifest")
+        old = json.loads(reference_summary.read_bytes())["branches"]
         a = archive_branch(args.dense_source, "k_dense_a", atoms["A"], electrons, manifest, args.output)
         middle = archive_branch(args.dense_source, "k_dense_middle", atoms["middle"],
                                 electrons, manifest, args.output)
