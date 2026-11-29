@@ -1,0 +1,67 @@
+{
+  "accepted_cases": 70,
+  "material_families": [
+    "Li3PO4",
+    "LiCoO2",
+    "LiFePO4",
+    "LiMn2O4",
+    "lithium_titanate",
+    "niobium_tungsten_oxide"
+  ],
+  "sources": [
+    "cambridge",
+    "saimat",
+    "titanate"
+  ],
+  "target": "Archived internal-band phase estimated CPU core-hours",
+  "metrics": [
+    {
+      "split": "material_family",
+      "model": "family_median_baseline",
+      "folds": 6,
+      "cases": 70,
+      "fold_macro_median_absolute_log_error": 1.6223196109696396,
+      "underestimated_by_over_25_percent": 23
+    },
+    {
+      "split": "material_family",
+      "model": "fixed_atoms2_kpoints_images_proxy",
+      "folds": 6,
+      "cases": 70,
+      "fold_macro_median_absolute_log_error": 1.0147446105249724,
+      "underestimated_by_over_25_percent": 23
+    },
+    {
+      "split": "material_family",
+      "model": "regularized_geometry_and_protocol",
+      "folds": 6,
+      "cases": 70,
+      "fold_macro_median_absolute_log_error": 1.1726574114675006,
+      "underestimated_by_over_25_percent": 21
+    },
+    {
+      "split": "source",
+      "model": "family_median_baseline",
+      "folds": 3,
+      "cases": 70,
+      "fold_macro_median_absolute_log_error": 1.8210242686597635,
+      "underestimated_by_over_25_percent": 34
+    },
+    {
+      "split": "source",
+      "model": "fixed_atoms2_kpoints_images_proxy",
+      "folds": 3,
+      "cases": 70,
+      "fold_macro_median_absolute_log_error": 0.8842530480844882,
+      "underestimated_by_over_25_percent": 28
+    },
+    {
+      "split": "source",
+      "model": "regularized_geometry_and_protocol",
+      "folds": 3,
+      "cases": 70,
+      "fold_macro_median_absolute_log_error": 1.1273639095240344,
+      "underestimated_by_over_25_percent": 28
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "source_commit": "f74e882287c64e93f6a6bb74c3645d87728d68a0",
+  "requested_logs": 384,
+  "verified_logs": 384,
+  "requested_groups": 45,
+  "parsed_groups": 45,
+  "grouped_band_costs": 40,
+  "grouped_costs_with_both_endpoints": 37,
+  "failures": []
+}

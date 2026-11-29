@@ -1,0 +1,2592 @@
+{
+  "basis": "Counterfactual mean-preserving correlated lognormal cost scenarios",
+  "development_draws": 4096,
+  "evaluation_draws": 8192,
+  "confidence": 0.95,
+  "subset_count": 8192,
+  "results": [
+    {
+      "cv": 0.2,
+      "log_cost_correlation": 0.0,
+      "budget_core_hours": 250,
+      "policy": "point_estimate",
+      "selected_paths": 1,
+      "path_ids": [
+        "neb/NEB_Li4+x/neb_hop_4"
+      ],
+      "nominal_core_hours": 125.82864379882812,
+      "development_p95_core_hours": 168.52273559570312,
+      "evaluation_overrun_count": 2,
+      "evaluation_overrun_fraction": 0.000244140625,
+      "evaluation_p95_core_hours": 168.4078369140625
+    },
+    {
+      "cv": 0.2,
+      "log_cost_correlation": 0.0,
+      "budget_core_hours": 250,
+      "policy": "reserve_10_percent_of_budget",
+      "selected_paths": 1,
+      "path_ids": [
+        "neb/NEB_Li4+x/neb_hop_4"
+      ],
+      "nominal_core_hours": 125.82864379882812,
+      "development_p95_core_hours": 168.52273559570312,
+      "evaluation_overrun_count": 2,
+      "evaluation_overrun_fraction": 0.000244140625,
+      "evaluation_p95_core_hours": 168.4078369140625
+    },
+    {
+      "cv": 0.2,
+      "log_cost_correlation": 0.0,
+      "budget_core_hours": 250,
+      "policy": "reserve_20_percent_of_budget",
+      "selected_paths": 1,
+      "path_ids": [
+        "neb/NEB_Li4+x/neb_hop_4"
+      ],
+      "nominal_core_hours": 125.82864379882812,
+      "development_p95_core_hours": 168.52273559570312,
+      "evaluation_overrun_count": 2,
+      "evaluation_overrun_fraction": 0.000244140625,
+      "evaluation_p95_core_hours": 168.4078369140625
+    },
+    {
+      "cv": 0.2,
+      "log_cost_correlation": 0.0,
+      "budget_core_hours": 250,
+      "policy": "empirical_95_percent_cost_quantile",
+      "selected_paths": 1,
+      "path_ids": [
+        "neb/NEB_Li4+x/neb_hop_4"
+      ],
+      "nominal_core_hours": 125.82864379882812,
+      "development_p95_core_hours": 168.52273559570312,
+      "evaluation_overrun_count": 2,
+      "evaluation_overrun_fraction": 0.000244140625,
+      "evaluation_p95_core_hours": 168.4078369140625
+    },
+    {
+      "cv": 0.2,
+      "log_cost_correlation": 0.0,
+      "budget_core_hours": 500,
+      "policy": "point_estimate",
+      "selected_paths": 3,
+      "path_ids": [
+        "neb/NEB_Li4+x/neb_hop_2",
+        "neb/NEB_Li4+x/neb_hop_3",
+        "neb/NEB_Li4+x/neb_hop_4"
+      ],
+      "nominal_core_hours": 438.7864685058594,
+      "development_p95_core_hours": 521.9067993164062,
+      "evaluation_overrun_count": 876,
+      "evaluation_overrun_fraction": 0.10693359375,
+      "evaluation_p95_core_hours": 523.517578125
+    },
+    {
+      "cv": 0.2,
+      "log_cost_correlation": 0.0,
+      "budget_core_hours": 500,
+      "policy": "reserve_10_percent_of_budget",
+      "selected_paths": 3,
+      "path_ids": [
+        "neb/NEB_Li4+x/neb_hop_2",
+        "neb/NEB_Li4+x/neb_hop_3",
+        "neb/NEB_Li4+x/neb_hop_4"
+      ],
+      "nominal_core_hours": 438.7864685058594,
+      "development_p95_core_hours": 521.9067993164062,
+      "evaluation_overrun_count": 876,
+      "evaluation_overrun_fraction": 0.10693359375,
+      "evaluation_p95_core_hours": 523.517578125
+    },
+    {
+      "cv": 0.2,
+      "log_cost_correlation": 0.0,
+      "budget_core_hours": 500,
+      "policy": "reserve_20_percent_of_budget",
+      "selected_paths": 2,
+      "path_ids": [
+        "neb/NEB_Li4+x/neb_hop_3",
+        "neb/NEB_Li4+x/neb_hop_4"
+      ],
+      "nominal_core_hours": 258.0543518066406,
+      "development_p95_core_hours": 317.10113525390625,
+      "evaluation_overrun_count": 0,
+      "evaluation_overrun_fraction": 0.0,
+      "evaluation_p95_core_hours": 317.34259033203125
+    },
+    {
+      "cv": 0.2,
+      "log_cost_correlation": 0.0,
+      "budget_core_hours": 500,
+      "policy": "empirical_95_percent_cost_quantile",
+      "selected_paths": 2,
+      "path_ids": [
+        "neb/NEB_Li4+x/neb_hop_3",
+        "neb/NEB_Li4+x/neb_hop_4"
+      ],
+      "nominal_core_hours": 258.0543518066406,
+      "development_p95_core_hours": 317.10113525390625,
+      "evaluation_overrun_count": 0,
+      "evaluation_overrun_fraction": 0.0,
+      "evaluation_p95_core_hours": 317.34259033203125
+    },
+    {
+      "cv": 0.2,
+      "log_cost_correlation": 0.0,
+      "budget_core_hours": 750,
+      "policy": "point_estimate",
+      "selected_paths": 4,
+      "path_ids": [
+        "neb/NEB_Li4+x/neb_hop_2",
+        "neb/NEB_Li4+x/neb_hop_3",
+        "neb/NEB_Li4+x/neb_hop_4",
+        "neb/NEB_Li5+x/neb_hop_1"
+      ],
+      "nominal_core_hours": 667.0659790039062,
+      "development_p95_core_hours": 777.2593994140625,
+      "evaluation_overrun_count": 843,
+      "evaluation_overrun_fraction": 0.1029052734375,
+      "evaluation_p95_core_hours": 776.9901123046875
+    },
+    {
+      "cv": 0.2,
+      "log_cost_correlation": 0.0,
+      "budget_core_hours": 750,
+      "policy": "reserve_10_percent_of_budget",
+      "selected_paths": 4,
+      "path_ids": [
+        "neb/NEB_Li4+x/neb_hop_2",
+        "neb/NEB_Li4+x/neb_hop_3",
+        "neb/NEB_Li4+x/neb_hop_4",
+        "neb/NEB_Li5+x/neb_hop_1"
+      ],
+      "nominal_core_hours": 667.0659790039062,
+      "development_p95_core_hours": 777.2593994140625,
+      "evaluation_overrun_count": 843,
+      "evaluation_overrun_fraction": 0.1029052734375,
+      "evaluation_p95_core_hours": 776.9901123046875
+    },
+    {
+      "cv": 0.2,
+      "log_cost_correlation": 0.0,
+      "budget_core_hours": 750,
+      "policy": "reserve_20_percent_of_budget",
+      "selected_paths": 3,
+      "path_ids": [
+        "neb/NEB_Li4+x/neb_hop_2",
+        "neb/NEB_Li4+x/neb_hop_3",
+        "neb/NEB_Li4+x/neb_hop_4"
+      ],
+      "nominal_core_hours": 438.7864685058594,
+      "development_p95_core_hours": 521.9067993164062,
+      "evaluation_overrun_count": 0,
+      "evaluation_overrun_fraction": 0.0,
+      "evaluation_p95_core_hours": 523.517578125
+    },
+    {
+      "cv": 0.2,
+      "log_cost_correlation": 0.0,
+      "budget_core_hours": 750,
+      "policy": "empirical_95_percent_cost_quantile",
+      "selected_paths": 3,
+      "path_ids": [
+        "neb/NEB_Li4+x/neb_hop_2",
+        "neb/NEB_Li4+x/neb_hop_3",
+        "neb/NEB_Li4+x/neb_hop_4"
+      ],
+      "nominal_core_hours": 438.7864685058594,
+      "development_p95_core_hours": 521.9067993164062,
+      "evaluation_overrun_count": 0,
+      "evaluation_overrun_fraction": 0.0,
+      "evaluation_p95_core_hours": 523.517578125
+    },
+    {
+      "cv": 0.2,
+      "log_cost_correlation": 0.0,
+      "budget_core_hours": 1000,
+      "policy": "point_estimate",
+      "selected_paths": 5,
+      "path_ids": [
+        "neb/NEB_Li4+x/neb_hop_2",
+        "neb/NEB_Li4+x/neb_hop_3",
+        "neb/NEB_Li4+x/neb_hop_4",
+        "neb/NEB_Li5+x/neb_hop_1",
+        "neb/NEB_Li5+x/neb_hop_5"
+      ],
+      "nominal_core_hours": 959.635498046875,
+      "development_p95_core_hours": 1103.8515625,
+      "evaluation_overrun_count": 2458,
+      "evaluation_overrun_fraction": 0.300048828125,
+      "evaluation_p95_core_hours": 1103.7763671875
+    },
+    {
+      "cv": 0.2,
+      "log_cost_correlation": 0.0,
+      "budget_core_hours": 1000,
+      "policy": "reserve_10_percent_of_budget",
+      "selected_paths": 4,
+      "path_ids": [
+        "neb/NEB_Li4+x/neb_hop_2",
+        "neb/NEB_Li4+x/neb_hop_3",
+        "neb/NEB_Li4+x/neb_hop_4",
+        "neb/NEB_Li5+x/neb_hop_1"
+      ],
+      "nominal_core_hours": 667.0659790039062,
+      "development_p95_core_hours": 777.2593994140625,
+      "evaluation_overrun_count": 0,
+      "evaluation_overrun_fraction": 0.0,
+      "evaluation_p95_core_hours": 776.9901123046875
+    },
+    {
+      "cv": 0.2,
+      "log_cost_correlation": 0.0,
+      "budget_core_hours": 1000,
+      "policy": "reserve_20_percent_of_budget",
+      "selected_paths": 4,
+      "path_ids": [
+        "neb/NEB_Li4+x/neb_hop_2",
+        "neb/NEB_Li4+x/neb_hop_3",
+        "neb/NEB_Li4+x/neb_hop_4",
+        "neb/NEB_Li5+x/neb_hop_1"
+      ],
+      "nominal_core_hours": 667.0659790039062,
+      "development_p95_core_hours": 777.2593994140625,
+      "evaluation_overrun_count": 0,
+      "evaluation_overrun_fraction": 0.0,
+      "evaluation_p95_core_hours": 776.9901123046875
+    },
+    {
+      "cv": 0.2,
+      "log_cost_correlation": 0.0,
+      "budget_core_hours": 1000,
+      "policy": "empirical_95_percent_cost_quantile",
+      "selected_paths": 4,
+      "path_ids": [
+        "neb/NEB_Li4+x/neb_hop_2",
+        "neb/NEB_Li4+x/neb_hop_3",
+        "neb/NEB_Li4+x/neb_hop_4",
+        "neb/NEB_Li5+x/neb_hop_1"
+      ],
+      "nominal_core_hours": 667.0659790039062,
+      "development_p95_core_hours": 777.2593994140625,
+      "evaluation_overrun_count": 0,
+      "evaluation_overrun_fraction": 0.0,
+      "evaluation_p95_core_hours": 776.9901123046875
+    },
+    {
+      "cv": 0.2,
+      "log_cost_correlation": 0.0,
+      "budget_core_hours": 1500,
+      "policy": "point_estimate",
+      "selected_paths": 6,
+      "path_ids": [
+        "neb/NEB_Li4+x/neb_hop_2",
+        "neb/NEB_Li4+x/neb_hop_3",
+        "neb/NEB_Li4+x/neb_hop_4",
+        "neb/NEB_Li5+x/neb_hop_1",
+        "neb/NEB_Li5+x/neb_hop_4",
+        "neb/NEB_Li5+x/neb_hop_5"
+      ],
+      "nominal_core_hours": 1296.61572265625,
+      "development_p95_core_hours": 1478.620849609375,
+      "evaluation_overrun_count": 279,
+      "evaluation_overrun_fraction": 0.0340576171875,
+      "evaluation_p95_core_hours": 1475.3970947265625
+    },
+    {
+      "cv": 0.2,
+      "log_cost_correlation": 0.0,
+      "budget_core_hours": 1500,
+      "policy": "reserve_10_percent_of_budget",
+      "selected_paths": 6,
+      "path_ids": [
+        "neb/NEB_Li4+x/neb_hop_2",
+        "neb/NEB_Li4+x/neb_hop_3",
+        "neb/NEB_Li4+x/neb_hop_4",
+        "neb/NEB_Li5+x/neb_hop_1",
+        "neb/NEB_Li5+x/neb_hop_4",
+        "neb/NEB_Li5+x/neb_hop_5"
+      ],
+      "nominal_core_hours": 1296.61572265625,
+      "development_p95_core_hours": 1478.620849609375,
+      "evaluation_overrun_count": 279,
+      "evaluation_overrun_fraction": 0.0340576171875,
+      "evaluation_p95_core_hours": 1475.3970947265625
+    },
+    {
+      "cv": 0.2,
+      "log_cost_correlation": 0.0,
+      "budget_core_hours": 1500,
+      "policy": "reserve_20_percent_of_budget",
+      "selected_paths": 5,
+      "path_ids": [
+        "neb/NEB_Li4+x/neb_hop_2",
+        "neb/NEB_Li4+x/neb_hop_3",
+        "neb/NEB_Li4+x/neb_hop_4",
+        "neb/NEB_Li5+x/neb_hop_1",
+        "neb/NEB_Li5+x/neb_hop_5"
+      ],
+      "nominal_core_hours": 959.635498046875,
+      "development_p95_core_hours": 1103.8515625,
+      "evaluation_overrun_count": 0,
+      "evaluation_overrun_fraction": 0.0,
+      "evaluation_p95_core_hours": 1103.7763671875
+    },
+    {
+      "cv": 0.2,
+      "log_cost_correlation": 0.0,
+      "budget_core_hours": 1500,
+      "policy": "empirical_95_percent_cost_quantile",
+      "selected_paths": 6,
+      "path_ids": [
+        "neb/NEB_Li4+x/neb_hop_2",
+        "neb/NEB_Li4+x/neb_hop_3",
+        "neb/NEB_Li4+x/neb_hop_4",
+        "neb/NEB_Li5+x/neb_hop_1",
+        "neb/NEB_Li5+x/neb_hop_4",
+        "neb/NEB_Li5+x/neb_hop_5"
+      ],
+      "nominal_core_hours": 1296.61572265625,
+      "development_p95_core_hours": 1478.620849609375,
+      "evaluation_overrun_count": 279,
+      "evaluation_overrun_fraction": 0.0340576171875,
+      "evaluation_p95_core_hours": 1475.3970947265625
+    },
+    {
+      "cv": 0.2,
+      "log_cost_correlation": 0.0,
+      "budget_core_hours": 2000,
+      "policy": "point_estimate",
+      "selected_paths": 8,
+      "path_ids": [
+        "neb/NEB_Li4+x/neb_hop_2",
+        "neb/NEB_Li4+x/neb_hop_3",
+        "neb/NEB_Li4+x/neb_hop_4",
+        "neb/NEB_Li5+x/neb_hop_1",
+        "neb/NEB_Li5+x/neb_hop_3",
+        "neb/NEB_Li5+x/neb_hop_4",
+        "neb/NEB_Li5+x/neb_hop_5",
+        "neb/NEB_Li5+x/neb_hop_7"
+      ],
+      "nominal_core_hours": 1967.1778564453125,
+      "development_p95_core_hours": 2195.581787109375,
+      "evaluation_overrun_count": 3160,
+      "evaluation_overrun_fraction": 0.3857421875,
+      "evaluation_p95_core_hours": 2196.99853515625
+    },
+    {
+      "cv": 0.2,
+      "log_cost_correlation": 0.0,
+      "budget_core_hours": 2000,
+      "policy": "reserve_10_percent_of_budget",
+      "selected_paths": 7,
+      "path_ids": [
+        "neb/NEB_Li4+x/neb_hop_2",
+        "neb/NEB_Li4+x/neb_hop_3",
+        "neb/NEB_Li4+x/neb_hop_4",
+        "neb/NEB_Li5+x/neb_hop_1",
+        "neb/NEB_Li5+x/neb_hop_3",
+        "neb/NEB_Li5+x/neb_hop_4",
+        "neb/NEB_Li5+x/neb_hop_5"
+      ],
+      "nominal_core_hours": 1622.93115234375,
+      "development_p95_core_hours": 1829.294677734375,
+      "evaluation_overrun_count": 28,
+      "evaluation_overrun_fraction": 0.00341796875,
+      "evaluation_p95_core_hours": 1832.7373046875
+    },
+    {
+      "cv": 0.2,
+      "log_cost_correlation": 0.0,
+      "budget_core_hours": 2000,
+      "policy": "reserve_20_percent_of_budget",
+      "selected_paths": 6,
+      "path_ids": [
+        "neb/NEB_Li4+x/neb_hop_2",
+        "neb/NEB_Li4+x/neb_hop_3",
+        "neb/NEB_Li4+x/neb_hop_4",
+        "neb/NEB_Li5+x/neb_hop_1",
+        "neb/NEB_Li5+x/neb_hop_4",
+        "neb/NEB_Li5+x/neb_hop_5"
+      ],
+      "nominal_core_hours": 1296.61572265625,
+      "development_p95_core_hours": 1478.620849609375,
+      "evaluation_overrun_count": 0,
+      "evaluation_overrun_fraction": 0.0,
+      "evaluation_p95_core_hours": 1475.3970947265625
+    },
+    {
+      "cv": 0.2,
+      "log_cost_correlation": 0.0,
+      "budget_core_hours": 2000,
+      "policy": "empirical_95_percent_cost_quantile",
+      "selected_paths": 7,
+      "path_ids": [
+        "neb/NEB_Li4+x/neb_hop_2",
+        "neb/NEB_Li4+x/neb_hop_3",
+        "neb/NEB_Li4+x/neb_hop_4",
+        "neb/NEB_Li5+x/neb_hop_1",
+        "neb/NEB_Li5+x/neb_hop_3",
+        "neb/NEB_Li5+x/neb_hop_4",
+        "neb/NEB_Li5+x/neb_hop_5"
+      ],
+      "nominal_core_hours": 1622.93115234375,
+      "development_p95_core_hours": 1829.294677734375,
+      "evaluation_overrun_count": 28,
+      "evaluation_overrun_fraction": 0.00341796875,
+      "evaluation_p95_core_hours": 1832.7373046875
+    },
+    {
+      "cv": 0.2,
+      "log_cost_correlation": 0.35,
+      "budget_core_hours": 250,
+      "policy": "point_estimate",
+      "selected_paths": 1,
+      "path_ids": [
+        "neb/NEB_Li4+x/neb_hop_4"
+      ],
+      "nominal_core_hours": 125.82864379882812,
+      "development_p95_core_hours": 169.45550537109375,
+      "evaluation_overrun_count": 3,
+      "evaluation_overrun_fraction": 0.0003662109375,
+      "evaluation_p95_core_hours": 169.98440551757812
+    },
+    {
+      "cv": 0.2,
+      "log_cost_correlation": 0.35,
+      "budget_core_hours": 250,
+      "policy": "reserve_10_percent_of_budget",
+      "selected_paths": 1,
+      "path_ids": [
+        "neb/NEB_Li4+x/neb_hop_4"
+      ],
+      "nominal_core_hours": 125.82864379882812,
+      "development_p95_core_hours": 169.45550537109375,
+      "evaluation_overrun_count": 3,
+      "evaluation_overrun_fraction": 0.0003662109375,
+      "evaluation_p95_core_hours": 169.98440551757812
+    },
+    {
+      "cv": 0.2,
+      "log_cost_correlation": 0.35,
+      "budget_core_hours": 250,
+      "policy": "reserve_20_percent_of_budget",
+      "selected_paths": 1,
+      "path_ids": [
+        "neb/NEB_Li4+x/neb_hop_4"
+      ],
+      "nominal_core_hours": 125.82864379882812,
+      "development_p95_core_hours": 169.45550537109375,
+      "evaluation_overrun_count": 3,
+      "evaluation_overrun_fraction": 0.0003662109375,
+      "evaluation_p95_core_hours": 169.98440551757812
+    },
+    {
+      "cv": 0.2,
+      "log_cost_correlation": 0.35,
+      "budget_core_hours": 250,
+      "policy": "empirical_95_percent_cost_quantile",
+      "selected_paths": 1,
+      "path_ids": [
+        "neb/NEB_Li4+x/neb_hop_4"
+      ],
+      "nominal_core_hours": 125.82864379882812,
+      "development_p95_core_hours": 169.45550537109375,
+      "evaluation_overrun_count": 3,
+      "evaluation_overrun_fraction": 0.0003662109375,
+      "evaluation_p95_core_hours": 169.98440551757812
+    },
+    {
+      "cv": 0.2,
+      "log_cost_correlation": 0.35,
+      "budget_core_hours": 500,
+      "policy": "point_estimate",
+      "selected_paths": 3,
+      "path_ids": [
+        "neb/NEB_Li4+x/neb_hop_2",
+        "neb/NEB_Li4+x/neb_hop_3",
+        "neb/NEB_Li4+x/neb_hop_4"
+      ],
+      "nominal_core_hours": 438.7864685058594,
+      "development_p95_core_hours": 556.3113403320312,
+      "evaluation_overrun_count": 1428,
+      "evaluation_overrun_fraction": 0.17431640625,
+      "evaluation_p95_core_hours": 553.1060791015625
+    },
+    {
+      "cv": 0.2,
+      "log_cost_correlation": 0.35,
+      "budget_core_hours": 500,
+      "policy": "reserve_10_percent_of_budget",
+      "selected_paths": 3,
+      "path_ids": [
+        "neb/NEB_Li4+x/neb_hop_2",
+        "neb/NEB_Li4+x/neb_hop_3",
+        "neb/NEB_Li4+x/neb_hop_4"
+      ],
+      "nominal_core_hours": 438.7864685058594,
+      "development_p95_core_hours": 556.3113403320312,
+      "evaluation_overrun_count": 1428,
+      "evaluation_overrun_fraction": 0.17431640625,
+      "evaluation_p95_core_hours": 553.1060791015625
+    },
+    {
+      "cv": 0.2,
+      "log_cost_correlation": 0.35,
+      "budget_core_hours": 500,
+      "policy": "reserve_20_percent_of_budget",
+      "selected_paths": 2,
+      "path_ids": [
+        "neb/NEB_Li4+x/neb_hop_3",
+        "neb/NEB_Li4+x/neb_hop_4"
+      ],
+      "nominal_core_hours": 258.0543518066406,
+      "development_p95_core_hours": 331.50457763671875,
+      "evaluation_overrun_count": 0,
+      "evaluation_overrun_fraction": 0.0,
+      "evaluation_p95_core_hours": 331.8611755371094
+    },
+    {
+      "cv": 0.2,
+      "log_cost_correlation": 0.35,
+      "budget_core_hours": 500,
+      "policy": "empirical_95_percent_cost_quantile",
+      "selected_paths": 2,
+      "path_ids": [
+        "neb/NEB_Li4+x/neb_hop_3",
+        "neb/NEB_Li4+x/neb_hop_4"
+      ],
+      "nominal_core_hours": 258.0543518066406,
+      "development_p95_core_hours": 331.50457763671875,
+      "evaluation_overrun_count": 0,
+      "evaluation_overrun_fraction": 0.0,
+      "evaluation_p95_core_hours": 331.8611755371094
+    },
+    {
+      "cv": 0.2,
+      "log_cost_correlation": 0.35,
+      "budget_core_hours": 750,
+      "policy": "point_estimate",
+      "selected_paths": 4,
+      "path_ids": [
+        "neb/NEB_Li4+x/neb_hop_2",
+        "neb/NEB_Li4+x/neb_hop_3",
+        "neb/NEB_Li4+x/neb_hop_4",
+        "neb/NEB_Li5+x/neb_hop_1"
+      ],
+      "nominal_core_hours": 667.0659790039062,
+      "development_p95_core_hours": 836.0694580078125,
+      "evaluation_overrun_count": 1500,
+      "evaluation_overrun_fraction": 0.18310546875,
+      "evaluation_p95_core_hours": 832.1375732421875
+    },
+    {
+      "cv": 0.2,
+      "log_cost_correlation": 0.35,
+      "budget_core_hours": 750,
+      "policy": "reserve_10_percent_of_budget",
+      "selected_paths": 4,
+      "path_ids": [
+        "neb/NEB_Li4+x/neb_hop_2",
+        "neb/NEB_Li4+x/neb_hop_3",
+        "neb/NEB_Li4+x/neb_hop_4",
+        "neb/NEB_Li5+x/neb_hop_1"
+      ],
+      "nominal_core_hours": 667.0659790039062,
+      "development_p95_core_hours": 836.0694580078125,
+      "evaluation_overrun_count": 1500,
+      "evaluation_overrun_fraction": 0.18310546875,
+      "evaluation_p95_core_hours": 832.1375732421875
+    },
+    {
+      "cv": 0.2,
+      "log_cost_correlation": 0.35,
+      "budget_core_hours": 750,
+      "policy": "reserve_20_percent_of_budget",
+      "selected_paths": 3,
+      "path_ids": [
+        "neb/NEB_Li4+x/neb_hop_2",
+        "neb/NEB_Li4+x/neb_hop_3",
+        "neb/NEB_Li4+x/neb_hop_4"
+      ],
+      "nominal_core_hours": 438.7864685058594,
+      "development_p95_core_hours": 556.3113403320312,
+      "evaluation_overrun_count": 0,
+      "evaluation_overrun_fraction": 0.0,
+      "evaluation_p95_core_hours": 553.1060791015625
+    },
+    {
+      "cv": 0.2,
+      "log_cost_correlation": 0.35,
+      "budget_core_hours": 750,
+      "policy": "empirical_95_percent_cost_quantile",
+      "selected_paths": 3,
+      "path_ids": [
+        "neb/NEB_Li4+x/neb_hop_2",
+        "neb/NEB_Li4+x/neb_hop_3",
+        "neb/NEB_Li4+x/neb_hop_4"
+      ],
+      "nominal_core_hours": 438.7864685058594,
+      "development_p95_core_hours": 556.3113403320312,
+      "evaluation_overrun_count": 0,
+      "evaluation_overrun_fraction": 0.0,
+      "evaluation_p95_core_hours": 553.1060791015625
+    },
+    {
+      "cv": 0.2,
+      "log_cost_correlation": 0.35,
+      "budget_core_hours": 1000,
+      "policy": "point_estimate",
+      "selected_paths": 5,
+      "path_ids": [
+        "neb/NEB_Li4+x/neb_hop_2",
+        "neb/NEB_Li4+x/neb_hop_3",
+        "neb/NEB_Li4+x/neb_hop_4",
+        "neb/NEB_Li5+x/neb_hop_1",
+        "neb/NEB_Li5+x/neb_hop_5"
+      ],
+      "nominal_core_hours": 959.635498046875,
+      "development_p95_core_hours": 1188.33154296875,
+      "evaluation_overrun_count": 2898,
+      "evaluation_overrun_fraction": 0.353759765625,
+      "evaluation_p95_core_hours": 1193.115966796875
+    },
+    {
+      "cv": 0.2,
+      "log_cost_correlation": 0.35,
+      "budget_core_hours": 1000,
+      "policy": "reserve_10_percent_of_budget",
+      "selected_paths": 4,
+      "path_ids": [
+        "neb/NEB_Li4+x/neb_hop_2",
+        "neb/NEB_Li4+x/neb_hop_3",
+        "neb/NEB_Li4+x/neb_hop_4",
+        "neb/NEB_Li5+x/neb_hop_1"
+      ],
+      "nominal_core_hours": 667.0659790039062,
+      "development_p95_core_hours": 836.0694580078125,
+      "evaluation_overrun_count": 12,
+      "evaluation_overrun_fraction": 0.00146484375,
+      "evaluation_p95_core_hours": 832.1375732421875
+    },
+    {
+      "cv": 0.2,
+      "log_cost_correlation": 0.35,
+      "budget_core_hours": 1000,
+      "policy": "reserve_20_percent_of_budget",
+      "selected_paths": 4,
+      "path_ids": [
+        "neb/NEB_Li4+x/neb_hop_2",
+        "neb/NEB_Li4+x/neb_hop_3",
+        "neb/NEB_Li4+x/neb_hop_4",
+        "neb/NEB_Li5+x/neb_hop_1"
+      ],
+      "nominal_core_hours": 667.0659790039062,
+      "development_p95_core_hours": 836.0694580078125,
+      "evaluation_overrun_count": 12,
+      "evaluation_overrun_fraction": 0.00146484375,
+      "evaluation_p95_core_hours": 832.1375732421875
+    },
+    {
+      "cv": 0.2,
+      "log_cost_correlation": 0.35,
+      "budget_core_hours": 1000,
+      "policy": "empirical_95_percent_cost_quantile",
+      "selected_paths": 4,
+      "path_ids": [
+        "neb/NEB_Li4+x/neb_hop_2",
+        "neb/NEB_Li4+x/neb_hop_3",
+        "neb/NEB_Li4+x/neb_hop_4",
+        "neb/NEB_Li5+x/neb_hop_1"
+      ],
+      "nominal_core_hours": 667.0659790039062,
+      "development_p95_core_hours": 836.0694580078125,
+      "evaluation_overrun_count": 12,
+      "evaluation_overrun_fraction": 0.00146484375,
+      "evaluation_p95_core_hours": 832.1375732421875
+    },
+    {
+      "cv": 0.2,
+      "log_cost_correlation": 0.35,
+      "budget_core_hours": 1500,
+      "policy": "point_estimate",
+      "selected_paths": 6,
+      "path_ids": [
+        "neb/NEB_Li4+x/neb_hop_2",
+        "neb/NEB_Li4+x/neb_hop_3",
+        "neb/NEB_Li4+x/neb_hop_4",
+        "neb/NEB_Li5+x/neb_hop_1",
+        "neb/NEB_Li5+x/neb_hop_4",
+        "neb/NEB_Li5+x/neb_hop_5"
+      ],
+      "nominal_core_hours": 1296.61572265625,
+      "development_p95_core_hours": 1607.3436279296875,
+      "evaluation_overrun_count": 1065,
+      "evaluation_overrun_fraction": 0.1300048828125,
+      "evaluation_p95_core_hours": 1608.3944091796875
+    },
+    {
+      "cv": 0.2,
+      "log_cost_correlation": 0.35,
+      "budget_core_hours": 1500,
+      "policy": "reserve_10_percent_of_budget",
+      "selected_paths": 6,
+      "path_ids": [
+        "neb/NEB_Li4+x/neb_hop_2",
+        "neb/NEB_Li4+x/neb_hop_3",
+        "neb/NEB_Li4+x/neb_hop_4",
+        "neb/NEB_Li5+x/neb_hop_1",
+        "neb/NEB_Li5+x/neb_hop_4",
+        "neb/NEB_Li5+x/neb_hop_5"
+      ],
+      "nominal_core_hours": 1296.61572265625,
+      "development_p95_core_hours": 1607.3436279296875,
+      "evaluation_overrun_count": 1065,
+      "evaluation_overrun_fraction": 0.1300048828125,
+      "evaluation_p95_core_hours": 1608.3944091796875
+    },
+    {
+      "cv": 0.2,
+      "log_cost_correlation": 0.35,
+      "budget_core_hours": 1500,
+      "policy": "reserve_20_percent_of_budget",
+      "selected_paths": 5,
+      "path_ids": [
+        "neb/NEB_Li4+x/neb_hop_2",
+        "neb/NEB_Li4+x/neb_hop_3",
+        "neb/NEB_Li4+x/neb_hop_4",
+        "neb/NEB_Li5+x/neb_hop_1",
+        "neb/NEB_Li5+x/neb_hop_5"
+      ],
+      "nominal_core_hours": 959.635498046875,
+      "development_p95_core_hours": 1188.33154296875,
+      "evaluation_overrun_count": 1,
+      "evaluation_overrun_fraction": 0.0001220703125,
+      "evaluation_p95_core_hours": 1193.115966796875
+    },
+    {
+      "cv": 0.2,
+      "log_cost_correlation": 0.35,
+      "budget_core_hours": 1500,
+      "policy": "empirical_95_percent_cost_quantile",
+      "selected_paths": 5,
+      "path_ids": [
+        "neb/NEB_Li4+x/neb_hop_2",
+        "neb/NEB_Li4+x/neb_hop_3",
+        "neb/NEB_Li4+x/neb_hop_4",
+        "neb/NEB_Li5+x/neb_hop_1",
+        "neb/NEB_Li5+x/neb_hop_5"
+      ],
+      "nominal_core_hours": 959.635498046875,
+      "development_p95_core_hours": 1188.33154296875,
+      "evaluation_overrun_count": 1,
+      "evaluation_overrun_fraction": 0.0001220703125,
+      "evaluation_p95_core_hours": 1193.115966796875
+    },
+    {
+      "cv": 0.2,
+      "log_cost_correlation": 0.35,
+      "budget_core_hours": 2000,
+      "policy": "point_estimate",
+      "selected_paths": 8,
+      "path_ids": [
+        "neb/NEB_Li4+x/neb_hop_2",
+        "neb/NEB_Li4+x/neb_hop_3",
+        "neb/NEB_Li4+x/neb_hop_4",
+        "neb/NEB_Li5+x/neb_hop_1",
+        "neb/NEB_Li5+x/neb_hop_3",
+        "neb/NEB_Li5+x/neb_hop_4",
+        "neb/NEB_Li5+x/neb_hop_5",
+        "neb/NEB_Li5+x/neb_hop_7"
+      ],
+      "nominal_core_hours": 1967.1778564453125,
+      "development_p95_core_hours": 2425.463134765625,
+      "evaluation_overrun_count": 3453,
+      "evaluation_overrun_fraction": 0.4215087890625,
+      "evaluation_p95_core_hours": 2417.28076171875
+    },
+    {
+      "cv": 0.2,
+      "log_cost_correlation": 0.35,
+      "budget_core_hours": 2000,
+      "policy": "reserve_10_percent_of_budget",
+      "selected_paths": 7,
+      "path_ids": [
+        "neb/NEB_Li4+x/neb_hop_2",
+        "neb/NEB_Li4+x/neb_hop_3",
+        "neb/NEB_Li4+x/neb_hop_4",
+        "neb/NEB_Li5+x/neb_hop_1",
+        "neb/NEB_Li5+x/neb_hop_3",
+        "neb/NEB_Li5+x/neb_hop_4",
+        "neb/NEB_Li5+x/neb_hop_5"
+      ],
+      "nominal_core_hours": 1622.93115234375,
+      "development_p95_core_hours": 2003.6768798828125,
+      "evaluation_overrun_count": 419,
+      "evaluation_overrun_fraction": 0.0511474609375,
+      "evaluation_p95_core_hours": 2003.7183837890625
+    },
+    {
+      "cv": 0.2,
+      "log_cost_correlation": 0.35,
+      "budget_core_hours": 2000,
+      "policy": "reserve_20_percent_of_budget",
+      "selected_paths": 6,
+      "path_ids": [
+        "neb/NEB_Li4+x/neb_hop_2",
+        "neb/NEB_Li4+x/neb_hop_3",
+        "neb/NEB_Li4+x/neb_hop_4",
+        "neb/NEB_Li5+x/neb_hop_1",
+        "neb/NEB_Li5+x/neb_hop_4",
+        "neb/NEB_Li5+x/neb_hop_5"
+      ],
+      "nominal_core_hours": 1296.61572265625,
+      "development_p95_core_hours": 1607.3436279296875,
+      "evaluation_overrun_count": 1,
+      "evaluation_overrun_fraction": 0.0001220703125,
+      "evaluation_p95_core_hours": 1608.3944091796875
+    },
+    {
+      "cv": 0.2,
+      "log_cost_correlation": 0.35,
+      "budget_core_hours": 2000,
+      "policy": "empirical_95_percent_cost_quantile",
+      "selected_paths": 6,
+      "path_ids": [
+        "neb/NEB_Li4+x/neb_hop_2",
+        "neb/NEB_Li4+x/neb_hop_3",
+        "neb/NEB_Li4+x/neb_hop_4",
+        "neb/NEB_Li5+x/neb_hop_1",
+        "neb/NEB_Li5+x/neb_hop_4",
+        "neb/NEB_Li5+x/neb_hop_5"
+      ],
+      "nominal_core_hours": 1296.61572265625,
+      "development_p95_core_hours": 1607.3436279296875,
+      "evaluation_overrun_count": 1,
+      "evaluation_overrun_fraction": 0.0001220703125,
+      "evaluation_p95_core_hours": 1608.3944091796875
+    },
+    {
+      "cv": 0.2,
+      "log_cost_correlation": 0.65,
+      "budget_core_hours": 250,
+      "policy": "point_estimate",
+      "selected_paths": 1,
+      "path_ids": [
+        "neb/NEB_Li4+x/neb_hop_4"
+      ],
+      "nominal_core_hours": 125.82864379882812,
+      "development_p95_core_hours": 170.2114715576172,
+      "evaluation_overrun_count": 0,
+      "evaluation_overrun_fraction": 0.0,
+      "evaluation_p95_core_hours": 169.9484405517578
+    },
+    {
+      "cv": 0.2,
+      "log_cost_correlation": 0.65,
+      "budget_core_hours": 250,
+      "policy": "reserve_10_percent_of_budget",
+      "selected_paths": 1,
+      "path_ids": [
+        "neb/NEB_Li4+x/neb_hop_4"
+      ],
+      "nominal_core_hours": 125.82864379882812,
+      "development_p95_core_hours": 170.2114715576172,
+      "evaluation_overrun_count": 0,
+      "evaluation_overrun_fraction": 0.0,
+      "evaluation_p95_core_hours": 169.9484405517578
+    },
+    {
+      "cv": 0.2,
+      "log_cost_correlation": 0.65,
+      "budget_core_hours": 250,
+      "policy": "reserve_20_percent_of_budget",
+      "selected_paths": 1,
+      "path_ids": [
+        "neb/NEB_Li4+x/neb_hop_4"
+      ],
+      "nominal_core_hours": 125.82864379882812,
+      "development_p95_core_hours": 170.2114715576172,
+      "evaluation_overrun_count": 0,
+      "evaluation_overrun_fraction": 0.0,
+      "evaluation_p95_core_hours": 169.9484405517578
+    },
+    {
+      "cv": 0.2,
+      "log_cost_correlation": 0.65,
+      "budget_core_hours": 250,
+      "policy": "empirical_95_percent_cost_quantile",
+      "selected_paths": 1,
+      "path_ids": [
+        "neb/NEB_Li4+x/neb_hop_4"
+      ],
+      "nominal_core_hours": 125.82864379882812,
+      "development_p95_core_hours": 170.2114715576172,
+      "evaluation_overrun_count": 0,
+      "evaluation_overrun_fraction": 0.0,
+      "evaluation_p95_core_hours": 169.9484405517578
+    },
+    {
+      "cv": 0.2,
+      "log_cost_correlation": 0.65,
+      "budget_core_hours": 500,
+      "policy": "point_estimate",
+      "selected_paths": 3,
+      "path_ids": [
+        "neb/NEB_Li4+x/neb_hop_2",
+        "neb/NEB_Li4+x/neb_hop_3",
+        "neb/NEB_Li4+x/neb_hop_4"
+      ],
+      "nominal_core_hours": 438.7864685058594,
+      "development_p95_core_hours": 577.0972900390625,
+      "evaluation_overrun_count": 1655,
+      "evaluation_overrun_fraction": 0.2020263671875,
+      "evaluation_p95_core_hours": 573.528076171875
+    },
+    {
+      "cv": 0.2,
+      "log_cost_correlation": 0.65,
+      "budget_core_hours": 500,
+      "policy": "reserve_10_percent_of_budget",
+      "selected_paths": 3,
+      "path_ids": [
+        "neb/NEB_Li4+x/neb_hop_2",
+        "neb/NEB_Li4+x/neb_hop_3",
+        "neb/NEB_Li4+x/neb_hop_4"
+      ],
+      "nominal_core_hours": 438.7864685058594,
+      "development_p95_core_hours": 577.0972900390625,
+      "evaluation_overrun_count": 1655,
+      "evaluation_overrun_fraction": 0.2020263671875,
+      "evaluation_p95_core_hours": 573.528076171875
+    },
+    {
+      "cv": 0.2,
+      "log_cost_correlation": 0.65,
+      "budget_core_hours": 500,
+      "policy": "reserve_20_percent_of_budget",
+      "selected_paths": 2,
+      "path_ids": [
+        "neb/NEB_Li4+x/neb_hop_3",
+        "neb/NEB_Li4+x/neb_hop_4"
+      ],
+      "nominal_core_hours": 258.0543518066406,
+      "development_p95_core_hours": 338.2049560546875,
+      "evaluation_overrun_count": 0,
+      "evaluation_overrun_fraction": 0.0,
+      "evaluation_p95_core_hours": 338.3517761230469
+    },
+    {
+      "cv": 0.2,
+      "log_cost_correlation": 0.65,
+      "budget_core_hours": 500,
+      "policy": "empirical_95_percent_cost_quantile",
+      "selected_paths": 2,
+      "path_ids": [
+        "neb/NEB_Li4+x/neb_hop_3",
+        "neb/NEB_Li4+x/neb_hop_4"
+      ],
+      "nominal_core_hours": 258.0543518066406,
+      "development_p95_core_hours": 338.2049560546875,
+      "evaluation_overrun_count": 0,
+      "evaluation_overrun_fraction": 0.0,
+      "evaluation_p95_core_hours": 338.3517761230469
+    },
+    {
+      "cv": 0.2,
+      "log_cost_correlation": 0.65,
+      "budget_core_hours": 750,
+      "policy": "point_estimate",
+      "selected_paths": 4,
+      "path_ids": [
+        "neb/NEB_Li4+x/neb_hop_2",
+        "neb/NEB_Li4+x/neb_hop_3",
+        "neb/NEB_Li4+x/neb_hop_4",
+        "neb/NEB_Li5+x/neb_hop_1"
+      ],
+      "nominal_core_hours": 667.0659790039062,
+      "development_p95_core_hours": 871.979248046875,
+      "evaluation_overrun_count": 1787,
+      "evaluation_overrun_fraction": 0.2181396484375,
+      "evaluation_p95_core_hours": 865.6738891601562
+    },
+    {
+      "cv": 0.2,
+      "log_cost_correlation": 0.65,
+      "budget_core_hours": 750,
+      "policy": "reserve_10_percent_of_budget",
+      "selected_paths": 4,
+      "path_ids": [
+        "neb/NEB_Li4+x/neb_hop_2",
+        "neb/NEB_Li4+x/neb_hop_3",
+        "neb/NEB_Li4+x/neb_hop_4",
+        "neb/NEB_Li5+x/neb_hop_1"
+      ],
+      "nominal_core_hours": 667.0659790039062,
+      "development_p95_core_hours": 871.979248046875,
+      "evaluation_overrun_count": 1787,
+      "evaluation_overrun_fraction": 0.2181396484375,
+      "evaluation_p95_core_hours": 865.6738891601562
+    },
+    {
+      "cv": 0.2,
+      "log_cost_correlation": 0.65,
+      "budget_core_hours": 750,
+      "policy": "reserve_20_percent_of_budget",
+      "selected_paths": 3,
+      "path_ids": [
+        "neb/NEB_Li4+x/neb_hop_2",
+        "neb/NEB_Li4+x/neb_hop_3",
+        "neb/NEB_Li4+x/neb_hop_4"
+      ],
+      "nominal_core_hours": 438.7864685058594,
+      "development_p95_core_hours": 577.0972900390625,
+      "evaluation_overrun_count": 3,
+      "evaluation_overrun_fraction": 0.0003662109375,
+      "evaluation_p95_core_hours": 573.528076171875
+    },
+    {
+      "cv": 0.2,
+      "log_cost_correlation": 0.65,
+      "budget_core_hours": 750,
+      "policy": "empirical_95_percent_cost_quantile",
+      "selected_paths": 3,
+      "path_ids": [
+        "neb/NEB_Li4+x/neb_hop_2",
+        "neb/NEB_Li4+x/neb_hop_3",
+        "neb/NEB_Li4+x/neb_hop_4"
+      ],
+      "nominal_core_hours": 438.7864685058594,
+      "development_p95_core_hours": 577.0972900390625,
+      "evaluation_overrun_count": 3,
+      "evaluation_overrun_fraction": 0.0003662109375,
+      "evaluation_p95_core_hours": 573.528076171875
+    },
+    {
+      "cv": 0.2,
+      "log_cost_correlation": 0.65,
+      "budget_core_hours": 1000,
+      "policy": "point_estimate",
+      "selected_paths": 5,
+      "path_ids": [
+        "neb/NEB_Li4+x/neb_hop_2",
+        "neb/NEB_Li4+x/neb_hop_3",
+        "neb/NEB_Li4+x/neb_hop_4",
+        "neb/NEB_Li5+x/neb_hop_1",
+        "neb/NEB_Li5+x/neb_hop_5"
+      ],
+      "nominal_core_hours": 959.635498046875,
+      "development_p95_core_hours": 1250.6046142578125,
+      "evaluation_overrun_count": 3121,
+      "evaluation_overrun_fraction": 0.3809814453125,
+      "evaluation_p95_core_hours": 1240.087158203125
+    },
+    {
+      "cv": 0.2,
+      "log_cost_correlation": 0.65,
+      "budget_core_hours": 1000,
+      "policy": "reserve_10_percent_of_budget",
+      "selected_paths": 4,
+      "path_ids": [
+        "neb/NEB_Li4+x/neb_hop_2",
+        "neb/NEB_Li4+x/neb_hop_3",
+        "neb/NEB_Li4+x/neb_hop_4",
+        "neb/NEB_Li5+x/neb_hop_1"
+      ],
+      "nominal_core_hours": 667.0659790039062,
+      "development_p95_core_hours": 871.979248046875,
+      "evaluation_overrun_count": 42,
+      "evaluation_overrun_fraction": 0.005126953125,
+      "evaluation_p95_core_hours": 865.6738891601562
+    },
+    {
+      "cv": 0.2,
+      "log_cost_correlation": 0.65,
+      "budget_core_hours": 1000,
+      "policy": "reserve_20_percent_of_budget",
+      "selected_paths": 4,
+      "path_ids": [
+        "neb/NEB_Li4+x/neb_hop_2",
+        "neb/NEB_Li4+x/neb_hop_3",
+        "neb/NEB_Li4+x/neb_hop_4",
+        "neb/NEB_Li5+x/neb_hop_1"
+      ],
+      "nominal_core_hours": 667.0659790039062,
+      "development_p95_core_hours": 871.979248046875,
+      "evaluation_overrun_count": 42,
+      "evaluation_overrun_fraction": 0.005126953125,
+      "evaluation_p95_core_hours": 865.6738891601562
+    },
+    {
+      "cv": 0.2,
+      "log_cost_correlation": 0.65,
+      "budget_core_hours": 1000,
+      "policy": "empirical_95_percent_cost_quantile",
+      "selected_paths": 4,
+      "path_ids": [
+        "neb/NEB_Li4+x/neb_hop_2",
+        "neb/NEB_Li4+x/neb_hop_3",
+        "neb/NEB_Li4+x/neb_hop_4",
+        "neb/NEB_Li5+x/neb_hop_1"
+      ],
+      "nominal_core_hours": 667.0659790039062,
+      "development_p95_core_hours": 871.979248046875,
+      "evaluation_overrun_count": 42,
+      "evaluation_overrun_fraction": 0.005126953125,
+      "evaluation_p95_core_hours": 865.6738891601562
+    },
+    {
+      "cv": 0.2,
+      "log_cost_correlation": 0.65,
+      "budget_core_hours": 1500,
+      "policy": "point_estimate",
+      "selected_paths": 6,
+      "path_ids": [
+        "neb/NEB_Li4+x/neb_hop_2",
+        "neb/NEB_Li4+x/neb_hop_3",
+        "neb/NEB_Li4+x/neb_hop_4",
+        "neb/NEB_Li5+x/neb_hop_1",
+        "neb/NEB_Li5+x/neb_hop_4",
+        "neb/NEB_Li5+x/neb_hop_5"
+      ],
+      "nominal_core_hours": 1296.61572265625,
+      "development_p95_core_hours": 1680.6226806640625,
+      "evaluation_overrun_count": 1364,
+      "evaluation_overrun_fraction": 0.16650390625,
+      "evaluation_p95_core_hours": 1676.91845703125
+    },
+    {
+      "cv": 0.2,
+      "log_cost_correlation": 0.65,
+      "budget_core_hours": 1500,
+      "policy": "reserve_10_percent_of_budget",
+      "selected_paths": 6,
+      "path_ids": [
+        "neb/NEB_Li4+x/neb_hop_2",
+        "neb/NEB_Li4+x/neb_hop_3",
+        "neb/NEB_Li4+x/neb_hop_4",
+        "neb/NEB_Li5+x/neb_hop_1",
+        "neb/NEB_Li5+x/neb_hop_4",
+        "neb/NEB_Li5+x/neb_hop_5"
+      ],
+      "nominal_core_hours": 1296.61572265625,
+      "development_p95_core_hours": 1680.6226806640625,
+      "evaluation_overrun_count": 1364,
+      "evaluation_overrun_fraction": 0.16650390625,
+      "evaluation_p95_core_hours": 1676.91845703125
+    },
+    {
+      "cv": 0.2,
+      "log_cost_correlation": 0.65,
+      "budget_core_hours": 1500,
+      "policy": "reserve_20_percent_of_budget",
+      "selected_paths": 5,
+      "path_ids": [
+        "neb/NEB_Li4+x/neb_hop_2",
+        "neb/NEB_Li4+x/neb_hop_3",
+        "neb/NEB_Li4+x/neb_hop_4",
+        "neb/NEB_Li5+x/neb_hop_1",
+        "neb/NEB_Li5+x/neb_hop_5"
+      ],
+      "nominal_core_hours": 959.635498046875,
+      "development_p95_core_hours": 1250.6046142578125,
+      "evaluation_overrun_count": 21,
+      "evaluation_overrun_fraction": 0.0025634765625,
+      "evaluation_p95_core_hours": 1240.087158203125
+    },
+    {
+      "cv": 0.2,
+      "log_cost_correlation": 0.65,
+      "budget_core_hours": 1500,
+      "policy": "empirical_95_percent_cost_quantile",
+      "selected_paths": 5,
+      "path_ids": [
+        "neb/NEB_Li4+x/neb_hop_2",
+        "neb/NEB_Li4+x/neb_hop_3",
+        "neb/NEB_Li4+x/neb_hop_4",
+        "neb/NEB_Li5+x/neb_hop_1",
+        "neb/NEB_Li5+x/neb_hop_5"
+      ],
+      "nominal_core_hours": 959.635498046875,
+      "development_p95_core_hours": 1250.6046142578125,
+      "evaluation_overrun_count": 21,
+      "evaluation_overrun_fraction": 0.0025634765625,
+      "evaluation_p95_core_hours": 1240.087158203125
+    },
+    {
+      "cv": 0.2,
+      "log_cost_correlation": 0.65,
+      "budget_core_hours": 2000,
+      "policy": "point_estimate",
+      "selected_paths": 8,
+      "path_ids": [
+        "neb/NEB_Li4+x/neb_hop_2",
+        "neb/NEB_Li4+x/neb_hop_3",
+        "neb/NEB_Li4+x/neb_hop_4",
+        "neb/NEB_Li5+x/neb_hop_1",
+        "neb/NEB_Li5+x/neb_hop_3",
+        "neb/NEB_Li5+x/neb_hop_4",
+        "neb/NEB_Li5+x/neb_hop_5",
+        "neb/NEB_Li5+x/neb_hop_7"
+      ],
+      "nominal_core_hours": 1967.1778564453125,
+      "development_p95_core_hours": 2549.5029296875,
+      "evaluation_overrun_count": 3528,
+      "evaluation_overrun_fraction": 0.4306640625,
+      "evaluation_p95_core_hours": 2534.08349609375
+    },
+    {
+      "cv": 0.2,
+      "log_cost_correlation": 0.65,
+      "budget_core_hours": 2000,
+      "policy": "reserve_10_percent_of_budget",
+      "selected_paths": 7,
+      "path_ids": [
+        "neb/NEB_Li4+x/neb_hop_2",
+        "neb/NEB_Li4+x/neb_hop_3",
+        "neb/NEB_Li4+x/neb_hop_4",
+        "neb/NEB_Li5+x/neb_hop_1",
+        "neb/NEB_Li5+x/neb_hop_3",
+        "neb/NEB_Li5+x/neb_hop_4",
+        "neb/NEB_Li5+x/neb_hop_5"
+      ],
+      "nominal_core_hours": 1622.93115234375,
+      "development_p95_core_hours": 2100.983154296875,
+      "evaluation_overrun_count": 724,
+      "evaluation_overrun_fraction": 0.08837890625,
+      "evaluation_p95_core_hours": 2099.481201171875
+    },
+    {
+      "cv": 0.2,
+      "log_cost_correlation": 0.65,
+      "budget_core_hours": 2000,
+      "policy": "reserve_20_percent_of_budget",
+      "selected_paths": 6,
+      "path_ids": [
+        "neb/NEB_Li4+x/neb_hop_2",
+        "neb/NEB_Li4+x/neb_hop_3",
+        "neb/NEB_Li4+x/neb_hop_4",
+        "neb/NEB_Li5+x/neb_hop_1",
+        "neb/NEB_Li5+x/neb_hop_4",
+        "neb/NEB_Li5+x/neb_hop_5"
+      ],
+      "nominal_core_hours": 1296.61572265625,
+      "development_p95_core_hours": 1680.6226806640625,
+      "evaluation_overrun_count": 25,
+      "evaluation_overrun_fraction": 0.0030517578125,
+      "evaluation_p95_core_hours": 1676.91845703125
+    },
+    {
+      "cv": 0.2,
+      "log_cost_correlation": 0.65,
+      "budget_core_hours": 2000,
+      "policy": "empirical_95_percent_cost_quantile",
+      "selected_paths": 6,
+      "path_ids": [
+        "neb/NEB_Li4+x/neb_hop_2",
+        "neb/NEB_Li4+x/neb_hop_3",
+        "neb/NEB_Li4+x/neb_hop_4",
+        "neb/NEB_Li5+x/neb_hop_1",
+        "neb/NEB_Li5+x/neb_hop_4",
+        "neb/NEB_Li5+x/neb_hop_5"
+      ],
+      "nominal_core_hours": 1296.61572265625,
+      "development_p95_core_hours": 1680.6226806640625,
+      "evaluation_overrun_count": 25,
+      "evaluation_overrun_fraction": 0.0030517578125,
+      "evaluation_p95_core_hours": 1676.91845703125
+    },
+    {
+      "cv": 0.3,
+      "log_cost_correlation": 0.0,
+      "budget_core_hours": 250,
+      "policy": "point_estimate",
+      "selected_paths": 1,
+      "path_ids": [
+        "neb/NEB_Li4+x/neb_hop_4"
+      ],
+      "nominal_core_hours": 125.82864379882812,
+      "development_p95_core_hours": 189.9358673095703,
+      "evaluation_overrun_count": 41,
+      "evaluation_overrun_fraction": 0.0050048828125,
+      "evaluation_p95_core_hours": 191.54473876953125
+    },
+    {
+      "cv": 0.3,
+      "log_cost_correlation": 0.0,
+      "budget_core_hours": 250,
+      "policy": "reserve_10_percent_of_budget",
+      "selected_paths": 1,
+      "path_ids": [
+        "neb/NEB_Li4+x/neb_hop_4"
+      ],
+      "nominal_core_hours": 125.82864379882812,
+      "development_p95_core_hours": 189.9358673095703,
+      "evaluation_overrun_count": 41,
+      "evaluation_overrun_fraction": 0.0050048828125,
+      "evaluation_p95_core_hours": 191.54473876953125
+    },
+    {
+      "cv": 0.3,
+      "log_cost_correlation": 0.0,
+      "budget_core_hours": 250,
+      "policy": "reserve_20_percent_of_budget",
+      "selected_paths": 1,
+      "path_ids": [
+        "neb/NEB_Li4+x/neb_hop_4"
+      ],
+      "nominal_core_hours": 125.82864379882812,
+      "development_p95_core_hours": 189.9358673095703,
+      "evaluation_overrun_count": 41,
+      "evaluation_overrun_fraction": 0.0050048828125,
+      "evaluation_p95_core_hours": 191.54473876953125
+    },
+    {
+      "cv": 0.3,
+      "log_cost_correlation": 0.0,
+      "budget_core_hours": 250,
+      "policy": "empirical_95_percent_cost_quantile",
+      "selected_paths": 1,
+      "path_ids": [
+        "neb/NEB_Li4+x/neb_hop_4"
+      ],
+      "nominal_core_hours": 125.82864379882812,
+      "development_p95_core_hours": 189.9358673095703,
+      "evaluation_overrun_count": 41,
+      "evaluation_overrun_fraction": 0.0050048828125,
+      "evaluation_p95_core_hours": 191.54473876953125
+    },
+    {
+      "cv": 0.3,
+      "log_cost_correlation": 0.0,
+      "budget_core_hours": 500,
+      "policy": "point_estimate",
+      "selected_paths": 3,
+      "path_ids": [
+        "neb/NEB_Li4+x/neb_hop_2",
+        "neb/NEB_Li4+x/neb_hop_3",
+        "neb/NEB_Li4+x/neb_hop_4"
+      ],
+      "nominal_core_hours": 438.7864685058594,
+      "development_p95_core_hours": 575.9771118164062,
+      "evaluation_overrun_count": 1531,
+      "evaluation_overrun_fraction": 0.1868896484375,
+      "evaluation_p95_core_hours": 569.52197265625
+    },
+    {
+      "cv": 0.3,
+      "log_cost_correlation": 0.0,
+      "budget_core_hours": 500,
+      "policy": "reserve_10_percent_of_budget",
+      "selected_paths": 3,
+      "path_ids": [
+        "neb/NEB_Li4+x/neb_hop_2",
+        "neb/NEB_Li4+x/neb_hop_3",
+        "neb/NEB_Li4+x/neb_hop_4"
+      ],
+      "nominal_core_hours": 438.7864685058594,
+      "development_p95_core_hours": 575.9771118164062,
+      "evaluation_overrun_count": 1531,
+      "evaluation_overrun_fraction": 0.1868896484375,
+      "evaluation_p95_core_hours": 569.52197265625
+    },
+    {
+      "cv": 0.3,
+      "log_cost_correlation": 0.0,
+      "budget_core_hours": 500,
+      "policy": "reserve_20_percent_of_budget",
+      "selected_paths": 2,
+      "path_ids": [
+        "neb/NEB_Li4+x/neb_hop_3",
+        "neb/NEB_Li4+x/neb_hop_4"
+      ],
+      "nominal_core_hours": 258.0543518066406,
+      "development_p95_core_hours": 347.8480224609375,
+      "evaluation_overrun_count": 2,
+      "evaluation_overrun_fraction": 0.000244140625,
+      "evaluation_p95_core_hours": 349.2511291503906
+    },
+    {
+      "cv": 0.3,
+      "log_cost_correlation": 0.0,
+      "budget_core_hours": 500,
+      "policy": "empirical_95_percent_cost_quantile",
+      "selected_paths": 2,
+      "path_ids": [
+        "neb/NEB_Li4+x/neb_hop_3",
+        "neb/NEB_Li4+x/neb_hop_4"
+      ],
+      "nominal_core_hours": 258.0543518066406,
+      "development_p95_core_hours": 347.8480224609375,
+      "evaluation_overrun_count": 2,
+      "evaluation_overrun_fraction": 0.000244140625,
+      "evaluation_p95_core_hours": 349.2511291503906
+    },
+    {
+      "cv": 0.3,
+      "log_cost_correlation": 0.0,
+      "budget_core_hours": 750,
+      "policy": "point_estimate",
+      "selected_paths": 4,
+      "path_ids": [
+        "neb/NEB_Li4+x/neb_hop_2",
+        "neb/NEB_Li4+x/neb_hop_3",
+        "neb/NEB_Li4+x/neb_hop_4",
+        "neb/NEB_Li5+x/neb_hop_1"
+      ],
+      "nominal_core_hours": 667.0659790039062,
+      "development_p95_core_hours": 841.79443359375,
+      "evaluation_overrun_count": 1520,
+      "evaluation_overrun_fraction": 0.185546875,
+      "evaluation_p95_core_hours": 838.1961669921875
+    },
+    {
+      "cv": 0.3,
+      "log_cost_correlation": 0.0,
+      "budget_core_hours": 750,
+      "policy": "reserve_10_percent_of_budget",
+      "selected_paths": 4,
+      "path_ids": [
+        "neb/NEB_Li4+x/neb_hop_2",
+        "neb/NEB_Li4+x/neb_hop_3",
+        "neb/NEB_Li4+x/neb_hop_4",
+        "neb/NEB_Li5+x/neb_hop_1"
+      ],
+      "nominal_core_hours": 667.0659790039062,
+      "development_p95_core_hours": 841.79443359375,
+      "evaluation_overrun_count": 1520,
+      "evaluation_overrun_fraction": 0.185546875,
+      "evaluation_p95_core_hours": 838.1961669921875
+    },
+    {
+      "cv": 0.3,
+      "log_cost_correlation": 0.0,
+      "budget_core_hours": 750,
+      "policy": "reserve_20_percent_of_budget",
+      "selected_paths": 3,
+      "path_ids": [
+        "neb/NEB_Li4+x/neb_hop_2",
+        "neb/NEB_Li4+x/neb_hop_3",
+        "neb/NEB_Li4+x/neb_hop_4"
+      ],
+      "nominal_core_hours": 438.7864685058594,
+      "development_p95_core_hours": 575.9771118164062,
+      "evaluation_overrun_count": 9,
+      "evaluation_overrun_fraction": 0.0010986328125,
+      "evaluation_p95_core_hours": 569.52197265625
+    },
+    {
+      "cv": 0.3,
+      "log_cost_correlation": 0.0,
+      "budget_core_hours": 750,
+      "policy": "empirical_95_percent_cost_quantile",
+      "selected_paths": 3,
+      "path_ids": [
+        "neb/NEB_Li4+x/neb_hop_2",
+        "neb/NEB_Li4+x/neb_hop_3",
+        "neb/NEB_Li4+x/neb_hop_4"
+      ],
+      "nominal_core_hours": 438.7864685058594,
+      "development_p95_core_hours": 575.9771118164062,
+      "evaluation_overrun_count": 9,
+      "evaluation_overrun_fraction": 0.0010986328125,
+      "evaluation_p95_core_hours": 569.52197265625
+    },
+    {
+      "cv": 0.3,
+      "log_cost_correlation": 0.0,
+      "budget_core_hours": 1000,
+      "policy": "point_estimate",
+      "selected_paths": 5,
+      "path_ids": [
+        "neb/NEB_Li4+x/neb_hop_2",
+        "neb/NEB_Li4+x/neb_hop_3",
+        "neb/NEB_Li4+x/neb_hop_4",
+        "neb/NEB_Li5+x/neb_hop_1",
+        "neb/NEB_Li5+x/neb_hop_5"
+      ],
+      "nominal_core_hours": 959.635498046875,
+      "development_p95_core_hours": 1182.0631103515625,
+      "evaluation_overrun_count": 2781,
+      "evaluation_overrun_fraction": 0.3394775390625,
+      "evaluation_p95_core_hours": 1187.3955078125
+    },
+    {
+      "cv": 0.3,
+      "log_cost_correlation": 0.0,
+      "budget_core_hours": 1000,
+      "policy": "reserve_10_percent_of_budget",
+      "selected_paths": 4,
+      "path_ids": [
+        "neb/NEB_Li4+x/neb_hop_2",
+        "neb/NEB_Li4+x/neb_hop_3",
+        "neb/NEB_Li4+x/neb_hop_4",
+        "neb/NEB_Li5+x/neb_hop_1"
+      ],
+      "nominal_core_hours": 667.0659790039062,
+      "development_p95_core_hours": 841.79443359375,
+      "evaluation_overrun_count": 25,
+      "evaluation_overrun_fraction": 0.0030517578125,
+      "evaluation_p95_core_hours": 838.1961669921875
+    },
+    {
+      "cv": 0.3,
+      "log_cost_correlation": 0.0,
+      "budget_core_hours": 1000,
+      "policy": "reserve_20_percent_of_budget",
+      "selected_paths": 4,
+      "path_ids": [
+        "neb/NEB_Li4+x/neb_hop_2",
+        "neb/NEB_Li4+x/neb_hop_3",
+        "neb/NEB_Li4+x/neb_hop_4",
+        "neb/NEB_Li5+x/neb_hop_1"
+      ],
+      "nominal_core_hours": 667.0659790039062,
+      "development_p95_core_hours": 841.79443359375,
+      "evaluation_overrun_count": 25,
+      "evaluation_overrun_fraction": 0.0030517578125,
+      "evaluation_p95_core_hours": 838.1961669921875
+    },
+    {
+      "cv": 0.3,
+      "log_cost_correlation": 0.0,
+      "budget_core_hours": 1000,
+      "policy": "empirical_95_percent_cost_quantile",
+      "selected_paths": 4,
+      "path_ids": [
+        "neb/NEB_Li4+x/neb_hop_2",
+        "neb/NEB_Li4+x/neb_hop_3",
+        "neb/NEB_Li4+x/neb_hop_4",
+        "neb/NEB_Li5+x/neb_hop_1"
+      ],
+      "nominal_core_hours": 667.0659790039062,
+      "development_p95_core_hours": 841.79443359375,
+      "evaluation_overrun_count": 25,
+      "evaluation_overrun_fraction": 0.0030517578125,
+      "evaluation_p95_core_hours": 838.1961669921875
+    },
+    {
+      "cv": 0.3,
+      "log_cost_correlation": 0.0,
+      "budget_core_hours": 1500,
+      "policy": "point_estimate",
+      "selected_paths": 6,
+      "path_ids": [
+        "neb/NEB_Li4+x/neb_hop_2",
+        "neb/NEB_Li4+x/neb_hop_3",
+        "neb/NEB_Li4+x/neb_hop_4",
+        "neb/NEB_Li5+x/neb_hop_1",
+        "neb/NEB_Li5+x/neb_hop_4",
+        "neb/NEB_Li5+x/neb_hop_5"
+      ],
+      "nominal_core_hours": 1296.61572265625,
+      "development_p95_core_hours": 1574.7386474609375,
+      "evaluation_overrun_count": 868,
+      "evaluation_overrun_fraction": 0.10595703125,
+      "evaluation_p95_core_hours": 1579.931884765625
+    },
+    {
+      "cv": 0.3,
+      "log_cost_correlation": 0.0,
+      "budget_core_hours": 1500,
+      "policy": "reserve_10_percent_of_budget",
+      "selected_paths": 6,
+      "path_ids": [
+        "neb/NEB_Li4+x/neb_hop_2",
+        "neb/NEB_Li4+x/neb_hop_3",
+        "neb/NEB_Li4+x/neb_hop_4",
+        "neb/NEB_Li5+x/neb_hop_1",
+        "neb/NEB_Li5+x/neb_hop_4",
+        "neb/NEB_Li5+x/neb_hop_5"
+      ],
+      "nominal_core_hours": 1296.61572265625,
+      "development_p95_core_hours": 1574.7386474609375,
+      "evaluation_overrun_count": 868,
+      "evaluation_overrun_fraction": 0.10595703125,
+      "evaluation_p95_core_hours": 1579.931884765625
+    },
+    {
+      "cv": 0.3,
+      "log_cost_correlation": 0.0,
+      "budget_core_hours": 1500,
+      "policy": "reserve_20_percent_of_budget",
+      "selected_paths": 5,
+      "path_ids": [
+        "neb/NEB_Li4+x/neb_hop_2",
+        "neb/NEB_Li4+x/neb_hop_3",
+        "neb/NEB_Li4+x/neb_hop_4",
+        "neb/NEB_Li5+x/neb_hop_1",
+        "neb/NEB_Li5+x/neb_hop_5"
+      ],
+      "nominal_core_hours": 959.635498046875,
+      "development_p95_core_hours": 1182.0631103515625,
+      "evaluation_overrun_count": 2,
+      "evaluation_overrun_fraction": 0.000244140625,
+      "evaluation_p95_core_hours": 1187.3955078125
+    },
+    {
+      "cv": 0.3,
+      "log_cost_correlation": 0.0,
+      "budget_core_hours": 1500,
+      "policy": "empirical_95_percent_cost_quantile",
+      "selected_paths": 5,
+      "path_ids": [
+        "neb/NEB_Li4+x/neb_hop_2",
+        "neb/NEB_Li4+x/neb_hop_3",
+        "neb/NEB_Li4+x/neb_hop_4",
+        "neb/NEB_Li5+x/neb_hop_1",
+        "neb/NEB_Li5+x/neb_hop_5"
+      ],
+      "nominal_core_hours": 959.635498046875,
+      "development_p95_core_hours": 1182.0631103515625,
+      "evaluation_overrun_count": 2,
+      "evaluation_overrun_fraction": 0.000244140625,
+      "evaluation_p95_core_hours": 1187.3955078125
+    },
+    {
+      "cv": 0.3,
+      "log_cost_correlation": 0.0,
+      "budget_core_hours": 2000,
+      "policy": "point_estimate",
+      "selected_paths": 8,
+      "path_ids": [
+        "neb/NEB_Li4+x/neb_hop_2",
+        "neb/NEB_Li4+x/neb_hop_3",
+        "neb/NEB_Li4+x/neb_hop_4",
+        "neb/NEB_Li5+x/neb_hop_1",
+        "neb/NEB_Li5+x/neb_hop_3",
+        "neb/NEB_Li5+x/neb_hop_4",
+        "neb/NEB_Li5+x/neb_hop_5",
+        "neb/NEB_Li5+x/neb_hop_7"
+      ],
+      "nominal_core_hours": 1967.1778564453125,
+      "development_p95_core_hours": 2316.332763671875,
+      "evaluation_overrun_count": 3331,
+      "evaluation_overrun_fraction": 0.4066162109375,
+      "evaluation_p95_core_hours": 2327.12255859375
+    },
+    {
+      "cv": 0.3,
+      "log_cost_correlation": 0.0,
+      "budget_core_hours": 2000,
+      "policy": "reserve_10_percent_of_budget",
+      "selected_paths": 7,
+      "path_ids": [
+        "neb/NEB_Li4+x/neb_hop_2",
+        "neb/NEB_Li4+x/neb_hop_3",
+        "neb/NEB_Li4+x/neb_hop_4",
+        "neb/NEB_Li5+x/neb_hop_1",
+        "neb/NEB_Li5+x/neb_hop_3",
+        "neb/NEB_Li5+x/neb_hop_4",
+        "neb/NEB_Li5+x/neb_hop_5"
+      ],
+      "nominal_core_hours": 1622.93115234375,
+      "development_p95_core_hours": 1942.7769775390625,
+      "evaluation_overrun_count": 243,
+      "evaluation_overrun_fraction": 0.0296630859375,
+      "evaluation_p95_core_hours": 1947.8582763671875
+    },
+    {
+      "cv": 0.3,
+      "log_cost_correlation": 0.0,
+      "budget_core_hours": 2000,
+      "policy": "reserve_20_percent_of_budget",
+      "selected_paths": 6,
+      "path_ids": [
+        "neb/NEB_Li4+x/neb_hop_2",
+        "neb/NEB_Li4+x/neb_hop_3",
+        "neb/NEB_Li4+x/neb_hop_4",
+        "neb/NEB_Li5+x/neb_hop_1",
+        "neb/NEB_Li5+x/neb_hop_4",
+        "neb/NEB_Li5+x/neb_hop_5"
+      ],
+      "nominal_core_hours": 1296.61572265625,
+      "development_p95_core_hours": 1574.7386474609375,
+      "evaluation_overrun_count": 6,
+      "evaluation_overrun_fraction": 0.000732421875,
+      "evaluation_p95_core_hours": 1579.931884765625
+    },
+    {
+      "cv": 0.3,
+      "log_cost_correlation": 0.0,
+      "budget_core_hours": 2000,
+      "policy": "empirical_95_percent_cost_quantile",
+      "selected_paths": 7,
+      "path_ids": [
+        "neb/NEB_Li4+x/neb_hop_2",
+        "neb/NEB_Li4+x/neb_hop_3",
+        "neb/NEB_Li4+x/neb_hop_4",
+        "neb/NEB_Li5+x/neb_hop_1",
+        "neb/NEB_Li5+x/neb_hop_3",
+        "neb/NEB_Li5+x/neb_hop_4",
+        "neb/NEB_Li5+x/neb_hop_5"
+      ],
+      "nominal_core_hours": 1622.93115234375,
+      "development_p95_core_hours": 1942.7769775390625,
+      "evaluation_overrun_count": 243,
+      "evaluation_overrun_fraction": 0.0296630859375,
+      "evaluation_p95_core_hours": 1947.8582763671875
+    },
+    {
+      "cv": 0.3,
+      "log_cost_correlation": 0.35,
+      "budget_core_hours": 250,
+      "policy": "point_estimate",
+      "selected_paths": 1,
+      "path_ids": [
+        "neb/NEB_Li4+x/neb_hop_4"
+      ],
+      "nominal_core_hours": 125.82864379882812,
+      "development_p95_core_hours": 193.02297973632812,
+      "evaluation_overrun_count": 45,
+      "evaluation_overrun_fraction": 0.0054931640625,
+      "evaluation_p95_core_hours": 193.85450744628906
+    },
+    {
+      "cv": 0.3,
+      "log_cost_correlation": 0.35,
+      "budget_core_hours": 250,
+      "policy": "reserve_10_percent_of_budget",
+      "selected_paths": 1,
+      "path_ids": [
+        "neb/NEB_Li4+x/neb_hop_4"
+      ],
+      "nominal_core_hours": 125.82864379882812,
+      "development_p95_core_hours": 193.02297973632812,
+      "evaluation_overrun_count": 45,
+      "evaluation_overrun_fraction": 0.0054931640625,
+      "evaluation_p95_core_hours": 193.85450744628906
+    },
+    {
+      "cv": 0.3,
+      "log_cost_correlation": 0.35,
+      "budget_core_hours": 250,
+      "policy": "reserve_20_percent_of_budget",
+      "selected_paths": 1,
+      "path_ids": [
+        "neb/NEB_Li4+x/neb_hop_4"
+      ],
+      "nominal_core_hours": 125.82864379882812,
+      "development_p95_core_hours": 193.02297973632812,
+      "evaluation_overrun_count": 45,
+      "evaluation_overrun_fraction": 0.0054931640625,
+      "evaluation_p95_core_hours": 193.85450744628906
+    },
+    {
+      "cv": 0.3,
+      "log_cost_correlation": 0.35,
+      "budget_core_hours": 250,
+      "policy": "empirical_95_percent_cost_quantile",
+      "selected_paths": 1,
+      "path_ids": [
+        "neb/NEB_Li4+x/neb_hop_4"
+      ],
+      "nominal_core_hours": 125.82864379882812,
+      "development_p95_core_hours": 193.02297973632812,
+      "evaluation_overrun_count": 45,
+      "evaluation_overrun_fraction": 0.0054931640625,
+      "evaluation_p95_core_hours": 193.85450744628906
+    },
+    {
+      "cv": 0.3,
+      "log_cost_correlation": 0.35,
+      "budget_core_hours": 500,
+      "policy": "point_estimate",
+      "selected_paths": 3,
+      "path_ids": [
+        "neb/NEB_Li4+x/neb_hop_2",
+        "neb/NEB_Li4+x/neb_hop_3",
+        "neb/NEB_Li4+x/neb_hop_4"
+      ],
+      "nominal_core_hours": 438.7864685058594,
+      "development_p95_core_hours": 614.373046875,
+      "evaluation_overrun_count": 2004,
+      "evaluation_overrun_fraction": 0.24462890625,
+      "evaluation_p95_core_hours": 612.4776611328125
+    },
+    {
+      "cv": 0.3,
+      "log_cost_correlation": 0.35,
+      "budget_core_hours": 500,
+      "policy": "reserve_10_percent_of_budget",
+      "selected_paths": 3,
+      "path_ids": [
+        "neb/NEB_Li4+x/neb_hop_2",
+        "neb/NEB_Li4+x/neb_hop_3",
+        "neb/NEB_Li4+x/neb_hop_4"
+      ],
+      "nominal_core_hours": 438.7864685058594,
+      "development_p95_core_hours": 614.373046875,
+      "evaluation_overrun_count": 2004,
+      "evaluation_overrun_fraction": 0.24462890625,
+      "evaluation_p95_core_hours": 612.4776611328125
+    },
+    {
+      "cv": 0.3,
+      "log_cost_correlation": 0.35,
+      "budget_core_hours": 500,
+      "policy": "reserve_20_percent_of_budget",
+      "selected_paths": 2,
+      "path_ids": [
+        "neb/NEB_Li4+x/neb_hop_3",
+        "neb/NEB_Li4+x/neb_hop_4"
+      ],
+      "nominal_core_hours": 258.0543518066406,
+      "development_p95_core_hours": 371.757568359375,
+      "evaluation_overrun_count": 16,
+      "evaluation_overrun_fraction": 0.001953125,
+      "evaluation_p95_core_hours": 368.09393310546875
+    },
+    {
+      "cv": 0.3,
+      "log_cost_correlation": 0.35,
+      "budget_core_hours": 500,
+      "policy": "empirical_95_percent_cost_quantile",
+      "selected_paths": 2,
+      "path_ids": [
+        "neb/NEB_Li4+x/neb_hop_3",
+        "neb/NEB_Li4+x/neb_hop_4"
+      ],
+      "nominal_core_hours": 258.0543518066406,
+      "development_p95_core_hours": 371.757568359375,
+      "evaluation_overrun_count": 16,
+      "evaluation_overrun_fraction": 0.001953125,
+      "evaluation_p95_core_hours": 368.09393310546875
+    },
+    {
+      "cv": 0.3,
+      "log_cost_correlation": 0.35,
+      "budget_core_hours": 750,
+      "policy": "point_estimate",
+      "selected_paths": 4,
+      "path_ids": [
+        "neb/NEB_Li4+x/neb_hop_2",
+        "neb/NEB_Li4+x/neb_hop_3",
+        "neb/NEB_Li4+x/neb_hop_4",
+        "neb/NEB_Li5+x/neb_hop_1"
+      ],
+      "nominal_core_hours": 667.0659790039062,
+      "development_p95_core_hours": 918.7205200195312,
+      "evaluation_overrun_count": 2092,
+      "evaluation_overrun_fraction": 0.25537109375,
+      "evaluation_p95_core_hours": 916.6664428710938
+    },
+    {
+      "cv": 0.3,
+      "log_cost_correlation": 0.35,
+      "budget_core_hours": 750,
+      "policy": "reserve_10_percent_of_budget",
+      "selected_paths": 4,
+      "path_ids": [
+        "neb/NEB_Li4+x/neb_hop_2",
+        "neb/NEB_Li4+x/neb_hop_3",
+        "neb/NEB_Li4+x/neb_hop_4",
+        "neb/NEB_Li5+x/neb_hop_1"
+      ],
+      "nominal_core_hours": 667.0659790039062,
+      "development_p95_core_hours": 918.7205200195312,
+      "evaluation_overrun_count": 2092,
+      "evaluation_overrun_fraction": 0.25537109375,
+      "evaluation_p95_core_hours": 916.6664428710938
+    },
+    {
+      "cv": 0.3,
+      "log_cost_correlation": 0.35,
+      "budget_core_hours": 750,
+      "policy": "reserve_20_percent_of_budget",
+      "selected_paths": 3,
+      "path_ids": [
+        "neb/NEB_Li4+x/neb_hop_2",
+        "neb/NEB_Li4+x/neb_hop_3",
+        "neb/NEB_Li4+x/neb_hop_4"
+      ],
+      "nominal_core_hours": 438.7864685058594,
+      "development_p95_core_hours": 614.373046875,
+      "evaluation_overrun_count": 45,
+      "evaluation_overrun_fraction": 0.0054931640625,
+      "evaluation_p95_core_hours": 612.4776611328125
+    },
+    {
+      "cv": 0.3,
+      "log_cost_correlation": 0.35,
+      "budget_core_hours": 750,
+      "policy": "empirical_95_percent_cost_quantile",
+      "selected_paths": 3,
+      "path_ids": [
+        "neb/NEB_Li4+x/neb_hop_2",
+        "neb/NEB_Li4+x/neb_hop_3",
+        "neb/NEB_Li4+x/neb_hop_4"
+      ],
+      "nominal_core_hours": 438.7864685058594,
+      "development_p95_core_hours": 614.373046875,
+      "evaluation_overrun_count": 45,
+      "evaluation_overrun_fraction": 0.0054931640625,
+      "evaluation_p95_core_hours": 612.4776611328125
+    },
+    {
+      "cv": 0.3,
+      "log_cost_correlation": 0.35,
+      "budget_core_hours": 1000,
+      "policy": "point_estimate",
+      "selected_paths": 5,
+      "path_ids": [
+        "neb/NEB_Li4+x/neb_hop_2",
+        "neb/NEB_Li4+x/neb_hop_3",
+        "neb/NEB_Li4+x/neb_hop_4",
+        "neb/NEB_Li5+x/neb_hop_1",
+        "neb/NEB_Li5+x/neb_hop_5"
+      ],
+      "nominal_core_hours": 959.635498046875,
+      "development_p95_core_hours": 1312.2486572265625,
+      "evaluation_overrun_count": 3151,
+      "evaluation_overrun_fraction": 0.3846435546875,
+      "evaluation_p95_core_hours": 1313.901611328125
+    },
+    {
+      "cv": 0.3,
+      "log_cost_correlation": 0.35,
+      "budget_core_hours": 1000,
+      "policy": "reserve_10_percent_of_budget",
+      "selected_paths": 4,
+      "path_ids": [
+        "neb/NEB_Li4+x/neb_hop_2",
+        "neb/NEB_Li4+x/neb_hop_3",
+        "neb/NEB_Li4+x/neb_hop_4",
+        "neb/NEB_Li5+x/neb_hop_1"
+      ],
+      "nominal_core_hours": 667.0659790039062,
+      "development_p95_core_hours": 918.7205200195312,
+      "evaluation_overrun_count": 183,
+      "evaluation_overrun_fraction": 0.0223388671875,
+      "evaluation_p95_core_hours": 916.6664428710938
+    },
+    {
+      "cv": 0.3,
+      "log_cost_correlation": 0.35,
+      "budget_core_hours": 1000,
+      "policy": "reserve_20_percent_of_budget",
+      "selected_paths": 4,
+      "path_ids": [
+        "neb/NEB_Li4+x/neb_hop_2",
+        "neb/NEB_Li4+x/neb_hop_3",
+        "neb/NEB_Li4+x/neb_hop_4",
+        "neb/NEB_Li5+x/neb_hop_1"
+      ],
+      "nominal_core_hours": 667.0659790039062,
+      "development_p95_core_hours": 918.7205200195312,
+      "evaluation_overrun_count": 183,
+      "evaluation_overrun_fraction": 0.0223388671875,
+      "evaluation_p95_core_hours": 916.6664428710938
+    },
+    {
+      "cv": 0.3,
+      "log_cost_correlation": 0.35,
+      "budget_core_hours": 1000,
+      "policy": "empirical_95_percent_cost_quantile",
+      "selected_paths": 4,
+      "path_ids": [
+        "neb/NEB_Li4+x/neb_hop_2",
+        "neb/NEB_Li4+x/neb_hop_3",
+        "neb/NEB_Li4+x/neb_hop_4",
+        "neb/NEB_Li5+x/neb_hop_1"
+      ],
+      "nominal_core_hours": 667.0659790039062,
+      "development_p95_core_hours": 918.7205200195312,
+      "evaluation_overrun_count": 183,
+      "evaluation_overrun_fraction": 0.0223388671875,
+      "evaluation_p95_core_hours": 916.6664428710938
+    },
+    {
+      "cv": 0.3,
+      "log_cost_correlation": 0.35,
+      "budget_core_hours": 1500,
+      "policy": "point_estimate",
+      "selected_paths": 6,
+      "path_ids": [
+        "neb/NEB_Li4+x/neb_hop_2",
+        "neb/NEB_Li4+x/neb_hop_3",
+        "neb/NEB_Li4+x/neb_hop_4",
+        "neb/NEB_Li5+x/neb_hop_1",
+        "neb/NEB_Li5+x/neb_hop_4",
+        "neb/NEB_Li5+x/neb_hop_5"
+      ],
+      "nominal_core_hours": 1296.61572265625,
+      "development_p95_core_hours": 1768.405517578125,
+      "evaluation_overrun_count": 1654,
+      "evaluation_overrun_fraction": 0.201904296875,
+      "evaluation_p95_core_hours": 1766.636962890625
+    },
+    {
+      "cv": 0.3,
+      "log_cost_correlation": 0.35,
+      "budget_core_hours": 1500,
+      "policy": "reserve_10_percent_of_budget",
+      "selected_paths": 6,
+      "path_ids": [
+        "neb/NEB_Li4+x/neb_hop_2",
+        "neb/NEB_Li4+x/neb_hop_3",
+        "neb/NEB_Li4+x/neb_hop_4",
+        "neb/NEB_Li5+x/neb_hop_1",
+        "neb/NEB_Li5+x/neb_hop_4",
+        "neb/NEB_Li5+x/neb_hop_5"
+      ],
+      "nominal_core_hours": 1296.61572265625,
+      "development_p95_core_hours": 1768.405517578125,
+      "evaluation_overrun_count": 1654,
+      "evaluation_overrun_fraction": 0.201904296875,
+      "evaluation_p95_core_hours": 1766.636962890625
+    },
+    {
+      "cv": 0.3,
+      "log_cost_correlation": 0.35,
+      "budget_core_hours": 1500,
+      "policy": "reserve_20_percent_of_budget",
+      "selected_paths": 5,
+      "path_ids": [
+        "neb/NEB_Li4+x/neb_hop_2",
+        "neb/NEB_Li4+x/neb_hop_3",
+        "neb/NEB_Li4+x/neb_hop_4",
+        "neb/NEB_Li5+x/neb_hop_1",
+        "neb/NEB_Li5+x/neb_hop_5"
+      ],
+      "nominal_core_hours": 959.635498046875,
+      "development_p95_core_hours": 1312.2486572265625,
+      "evaluation_overrun_count": 90,
+      "evaluation_overrun_fraction": 0.010986328125,
+      "evaluation_p95_core_hours": 1313.901611328125
+    },
+    {
+      "cv": 0.3,
+      "log_cost_correlation": 0.35,
+      "budget_core_hours": 1500,
+      "policy": "empirical_95_percent_cost_quantile",
+      "selected_paths": 5,
+      "path_ids": [
+        "neb/NEB_Li4+x/neb_hop_2",
+        "neb/NEB_Li4+x/neb_hop_3",
+        "neb/NEB_Li4+x/neb_hop_4",
+        "neb/NEB_Li5+x/neb_hop_1",
+        "neb/NEB_Li5+x/neb_hop_5"
+      ],
+      "nominal_core_hours": 959.635498046875,
+      "development_p95_core_hours": 1312.2486572265625,
+      "evaluation_overrun_count": 90,
+      "evaluation_overrun_fraction": 0.010986328125,
+      "evaluation_p95_core_hours": 1313.901611328125
+    },
+    {
+      "cv": 0.3,
+      "log_cost_correlation": 0.35,
+      "budget_core_hours": 2000,
+      "policy": "point_estimate",
+      "selected_paths": 8,
+      "path_ids": [
+        "neb/NEB_Li4+x/neb_hop_2",
+        "neb/NEB_Li4+x/neb_hop_3",
+        "neb/NEB_Li4+x/neb_hop_4",
+        "neb/NEB_Li5+x/neb_hop_1",
+        "neb/NEB_Li5+x/neb_hop_3",
+        "neb/NEB_Li5+x/neb_hop_4",
+        "neb/NEB_Li5+x/neb_hop_5",
+        "neb/NEB_Li5+x/neb_hop_7"
+      ],
+      "nominal_core_hours": 1967.1778564453125,
+      "development_p95_core_hours": 2664.64892578125,
+      "evaluation_overrun_count": 3519,
+      "evaluation_overrun_fraction": 0.4295654296875,
+      "evaluation_p95_core_hours": 2658.685546875
+    },
+    {
+      "cv": 0.3,
+      "log_cost_correlation": 0.35,
+      "budget_core_hours": 2000,
+      "policy": "reserve_10_percent_of_budget",
+      "selected_paths": 7,
+      "path_ids": [
+        "neb/NEB_Li4+x/neb_hop_2",
+        "neb/NEB_Li4+x/neb_hop_3",
+        "neb/NEB_Li4+x/neb_hop_4",
+        "neb/NEB_Li5+x/neb_hop_1",
+        "neb/NEB_Li5+x/neb_hop_3",
+        "neb/NEB_Li5+x/neb_hop_4",
+        "neb/NEB_Li5+x/neb_hop_5"
+      ],
+      "nominal_core_hours": 1622.93115234375,
+      "development_p95_core_hours": 2191.919677734375,
+      "evaluation_overrun_count": 1025,
+      "evaluation_overrun_fraction": 0.1251220703125,
+      "evaluation_p95_core_hours": 2203.016357421875
+    },
+    {
+      "cv": 0.3,
+      "log_cost_correlation": 0.35,
+      "budget_core_hours": 2000,
+      "policy": "reserve_20_percent_of_budget",
+      "selected_paths": 6,
+      "path_ids": [
+        "neb/NEB_Li4+x/neb_hop_2",
+        "neb/NEB_Li4+x/neb_hop_3",
+        "neb/NEB_Li4+x/neb_hop_4",
+        "neb/NEB_Li5+x/neb_hop_1",
+        "neb/NEB_Li5+x/neb_hop_4",
+        "neb/NEB_Li5+x/neb_hop_5"
+      ],
+      "nominal_core_hours": 1296.61572265625,
+      "development_p95_core_hours": 1768.405517578125,
+      "evaluation_overrun_count": 101,
+      "evaluation_overrun_fraction": 0.0123291015625,
+      "evaluation_p95_core_hours": 1766.636962890625
+    },
+    {
+      "cv": 0.3,
+      "log_cost_correlation": 0.35,
+      "budget_core_hours": 2000,
+      "policy": "empirical_95_percent_cost_quantile",
+      "selected_paths": 6,
+      "path_ids": [
+        "neb/NEB_Li4+x/neb_hop_2",
+        "neb/NEB_Li4+x/neb_hop_3",
+        "neb/NEB_Li4+x/neb_hop_4",
+        "neb/NEB_Li5+x/neb_hop_1",
+        "neb/NEB_Li5+x/neb_hop_4",
+        "neb/NEB_Li5+x/neb_hop_5"
+      ],
+      "nominal_core_hours": 1296.61572265625,
+      "development_p95_core_hours": 1768.405517578125,
+      "evaluation_overrun_count": 101,
+      "evaluation_overrun_fraction": 0.0123291015625,
+      "evaluation_p95_core_hours": 1766.636962890625
+    },
+    {
+      "cv": 0.3,
+      "log_cost_correlation": 0.65,
+      "budget_core_hours": 250,
+      "policy": "point_estimate",
+      "selected_paths": 1,
+      "path_ids": [
+        "neb/NEB_Li4+x/neb_hop_4"
+      ],
+      "nominal_core_hours": 125.82864379882812,
+      "development_p95_core_hours": 195.7771453857422,
+      "evaluation_overrun_count": 51,
+      "evaluation_overrun_fraction": 0.0062255859375,
+      "evaluation_p95_core_hours": 194.38662719726562
+    },
+    {
+      "cv": 0.3,
+      "log_cost_correlation": 0.65,
+      "budget_core_hours": 250,
+      "policy": "reserve_10_percent_of_budget",
+      "selected_paths": 1,
+      "path_ids": [
+        "neb/NEB_Li4+x/neb_hop_4"
+      ],
+      "nominal_core_hours": 125.82864379882812,
+      "development_p95_core_hours": 195.7771453857422,
+      "evaluation_overrun_count": 51,
+      "evaluation_overrun_fraction": 0.0062255859375,
+      "evaluation_p95_core_hours": 194.38662719726562
+    },
+    {
+      "cv": 0.3,
+      "log_cost_correlation": 0.65,
+      "budget_core_hours": 250,
+      "policy": "reserve_20_percent_of_budget",
+      "selected_paths": 1,
+      "path_ids": [
+        "neb/NEB_Li4+x/neb_hop_4"
+      ],
+      "nominal_core_hours": 125.82864379882812,
+      "development_p95_core_hours": 195.7771453857422,
+      "evaluation_overrun_count": 51,
+      "evaluation_overrun_fraction": 0.0062255859375,
+      "evaluation_p95_core_hours": 194.38662719726562
+    },
+    {
+      "cv": 0.3,
+      "log_cost_correlation": 0.65,
+      "budget_core_hours": 250,
+      "policy": "empirical_95_percent_cost_quantile",
+      "selected_paths": 1,
+      "path_ids": [
+        "neb/NEB_Li4+x/neb_hop_4"
+      ],
+      "nominal_core_hours": 125.82864379882812,
+      "development_p95_core_hours": 195.7771453857422,
+      "evaluation_overrun_count": 51,
+      "evaluation_overrun_fraction": 0.0062255859375,
+      "evaluation_p95_core_hours": 194.38662719726562
+    },
+    {
+      "cv": 0.3,
+      "log_cost_correlation": 0.65,
+      "budget_core_hours": 500,
+      "policy": "point_estimate",
+      "selected_paths": 3,
+      "path_ids": [
+        "neb/NEB_Li4+x/neb_hop_2",
+        "neb/NEB_Li4+x/neb_hop_3",
+        "neb/NEB_Li4+x/neb_hop_4"
+      ],
+      "nominal_core_hours": 438.7864685058594,
+      "development_p95_core_hours": 648.9185791015625,
+      "evaluation_overrun_count": 2103,
+      "evaluation_overrun_fraction": 0.2567138671875,
+      "evaluation_p95_core_hours": 644.8671875
+    },
+    {
+      "cv": 0.3,
+      "log_cost_correlation": 0.65,
+      "budget_core_hours": 500,
+      "policy": "reserve_10_percent_of_budget",
+      "selected_paths": 3,
+      "path_ids": [
+        "neb/NEB_Li4+x/neb_hop_2",
+        "neb/NEB_Li4+x/neb_hop_3",
+        "neb/NEB_Li4+x/neb_hop_4"
+      ],
+      "nominal_core_hours": 438.7864685058594,
+      "development_p95_core_hours": 648.9185791015625,
+      "evaluation_overrun_count": 2103,
+      "evaluation_overrun_fraction": 0.2567138671875,
+      "evaluation_p95_core_hours": 644.8671875
+    },
+    {
+      "cv": 0.3,
+      "log_cost_correlation": 0.65,
+      "budget_core_hours": 500,
+      "policy": "reserve_20_percent_of_budget",
+      "selected_paths": 2,
+      "path_ids": [
+        "neb/NEB_Li4+x/neb_hop_3",
+        "neb/NEB_Li4+x/neb_hop_4"
+      ],
+      "nominal_core_hours": 258.0543518066406,
+      "development_p95_core_hours": 385.530517578125,
+      "evaluation_overrun_count": 41,
+      "evaluation_overrun_fraction": 0.0050048828125,
+      "evaluation_p95_core_hours": 382.2698669433594
+    },
+    {
+      "cv": 0.3,
+      "log_cost_correlation": 0.65,
+      "budget_core_hours": 500,
+      "policy": "empirical_95_percent_cost_quantile",
+      "selected_paths": 2,
+      "path_ids": [
+        "neb/NEB_Li4+x/neb_hop_3",
+        "neb/NEB_Li4+x/neb_hop_4"
+      ],
+      "nominal_core_hours": 258.0543518066406,
+      "development_p95_core_hours": 385.530517578125,
+      "evaluation_overrun_count": 41,
+      "evaluation_overrun_fraction": 0.0050048828125,
+      "evaluation_p95_core_hours": 382.2698669433594
+    },
+    {
+      "cv": 0.3,
+      "log_cost_correlation": 0.65,
+      "budget_core_hours": 750,
+      "policy": "point_estimate",
+      "selected_paths": 4,
+      "path_ids": [
+        "neb/NEB_Li4+x/neb_hop_2",
+        "neb/NEB_Li4+x/neb_hop_3",
+        "neb/NEB_Li4+x/neb_hop_4",
+        "neb/NEB_Li5+x/neb_hop_1"
+      ],
+      "nominal_core_hours": 667.0659790039062,
+      "development_p95_core_hours": 978.7960205078125,
+      "evaluation_overrun_count": 2216,
+      "evaluation_overrun_fraction": 0.2705078125,
+      "evaluation_p95_core_hours": 981.56005859375
+    },
+    {
+      "cv": 0.3,
+      "log_cost_correlation": 0.65,
+      "budget_core_hours": 750,
+      "policy": "reserve_10_percent_of_budget",
+      "selected_paths": 4,
+      "path_ids": [
+        "neb/NEB_Li4+x/neb_hop_2",
+        "neb/NEB_Li4+x/neb_hop_3",
+        "neb/NEB_Li4+x/neb_hop_4",
+        "neb/NEB_Li5+x/neb_hop_1"
+      ],
+      "nominal_core_hours": 667.0659790039062,
+      "development_p95_core_hours": 978.7960205078125,
+      "evaluation_overrun_count": 2216,
+      "evaluation_overrun_fraction": 0.2705078125,
+      "evaluation_p95_core_hours": 981.56005859375
+    },
+    {
+      "cv": 0.3,
+      "log_cost_correlation": 0.65,
+      "budget_core_hours": 750,
+      "policy": "reserve_20_percent_of_budget",
+      "selected_paths": 3,
+      "path_ids": [
+        "neb/NEB_Li4+x/neb_hop_2",
+        "neb/NEB_Li4+x/neb_hop_3",
+        "neb/NEB_Li4+x/neb_hop_4"
+      ],
+      "nominal_core_hours": 438.7864685058594,
+      "development_p95_core_hours": 648.9185791015625,
+      "evaluation_overrun_count": 100,
+      "evaluation_overrun_fraction": 0.01220703125,
+      "evaluation_p95_core_hours": 644.8671875
+    },
+    {
+      "cv": 0.3,
+      "log_cost_correlation": 0.65,
+      "budget_core_hours": 750,
+      "policy": "empirical_95_percent_cost_quantile",
+      "selected_paths": 3,
+      "path_ids": [
+        "neb/NEB_Li4+x/neb_hop_2",
+        "neb/NEB_Li4+x/neb_hop_3",
+        "neb/NEB_Li4+x/neb_hop_4"
+      ],
+      "nominal_core_hours": 438.7864685058594,
+      "development_p95_core_hours": 648.9185791015625,
+      "evaluation_overrun_count": 100,
+      "evaluation_overrun_fraction": 0.01220703125,
+      "evaluation_p95_core_hours": 644.8671875
+    },
+    {
+      "cv": 0.3,
+      "log_cost_correlation": 0.65,
+      "budget_core_hours": 1000,
+      "policy": "point_estimate",
+      "selected_paths": 5,
+      "path_ids": [
+        "neb/NEB_Li4+x/neb_hop_2",
+        "neb/NEB_Li4+x/neb_hop_3",
+        "neb/NEB_Li4+x/neb_hop_4",
+        "neb/NEB_Li5+x/neb_hop_1",
+        "neb/NEB_Li5+x/neb_hop_5"
+      ],
+      "nominal_core_hours": 959.635498046875,
+      "development_p95_core_hours": 1419.0152587890625,
+      "evaluation_overrun_count": 3091,
+      "evaluation_overrun_fraction": 0.3773193359375,
+      "evaluation_p95_core_hours": 1404.421630859375
+    },
+    {
+      "cv": 0.3,
+      "log_cost_correlation": 0.65,
+      "budget_core_hours": 1000,
+      "policy": "reserve_10_percent_of_budget",
+      "selected_paths": 4,
+      "path_ids": [
+        "neb/NEB_Li4+x/neb_hop_2",
+        "neb/NEB_Li4+x/neb_hop_3",
+        "neb/NEB_Li4+x/neb_hop_4",
+        "neb/NEB_Li5+x/neb_hop_1"
+      ],
+      "nominal_core_hours": 667.0659790039062,
+      "development_p95_core_hours": 978.7960205078125,
+      "evaluation_overrun_count": 340,
+      "evaluation_overrun_fraction": 0.04150390625,
+      "evaluation_p95_core_hours": 981.56005859375
+    },
+    {
+      "cv": 0.3,
+      "log_cost_correlation": 0.65,
+      "budget_core_hours": 1000,
+      "policy": "reserve_20_percent_of_budget",
+      "selected_paths": 4,
+      "path_ids": [
+        "neb/NEB_Li4+x/neb_hop_2",
+        "neb/NEB_Li4+x/neb_hop_3",
+        "neb/NEB_Li4+x/neb_hop_4",
+        "neb/NEB_Li5+x/neb_hop_1"
+      ],
+      "nominal_core_hours": 667.0659790039062,
+      "development_p95_core_hours": 978.7960205078125,
+      "evaluation_overrun_count": 340,
+      "evaluation_overrun_fraction": 0.04150390625,
+      "evaluation_p95_core_hours": 981.56005859375
+    },
+    {
+      "cv": 0.3,
+      "log_cost_correlation": 0.65,
+      "budget_core_hours": 1000,
+      "policy": "empirical_95_percent_cost_quantile",
+      "selected_paths": 4,
+      "path_ids": [
+        "neb/NEB_Li4+x/neb_hop_2",
+        "neb/NEB_Li4+x/neb_hop_3",
+        "neb/NEB_Li4+x/neb_hop_4",
+        "neb/NEB_Li5+x/neb_hop_1"
+      ],
+      "nominal_core_hours": 667.0659790039062,
+      "development_p95_core_hours": 978.7960205078125,
+      "evaluation_overrun_count": 340,
+      "evaluation_overrun_fraction": 0.04150390625,
+      "evaluation_p95_core_hours": 981.56005859375
+    },
+    {
+      "cv": 0.3,
+      "log_cost_correlation": 0.65,
+      "budget_core_hours": 1500,
+      "policy": "point_estimate",
+      "selected_paths": 6,
+      "path_ids": [
+        "neb/NEB_Li4+x/neb_hop_2",
+        "neb/NEB_Li4+x/neb_hop_3",
+        "neb/NEB_Li4+x/neb_hop_4",
+        "neb/NEB_Li5+x/neb_hop_1",
+        "neb/NEB_Li5+x/neb_hop_4",
+        "neb/NEB_Li5+x/neb_hop_5"
+      ],
+      "nominal_core_hours": 1296.61572265625,
+      "development_p95_core_hours": 1904.4422607421875,
+      "evaluation_overrun_count": 1852,
+      "evaluation_overrun_fraction": 0.22607421875,
+      "evaluation_p95_core_hours": 1889.229736328125
+    },
+    {
+      "cv": 0.3,
+      "log_cost_correlation": 0.65,
+      "budget_core_hours": 1500,
+      "policy": "reserve_10_percent_of_budget",
+      "selected_paths": 6,
+      "path_ids": [
+        "neb/NEB_Li4+x/neb_hop_2",
+        "neb/NEB_Li4+x/neb_hop_3",
+        "neb/NEB_Li4+x/neb_hop_4",
+        "neb/NEB_Li5+x/neb_hop_1",
+        "neb/NEB_Li5+x/neb_hop_4",
+        "neb/NEB_Li5+x/neb_hop_5"
+      ],
+      "nominal_core_hours": 1296.61572265625,
+      "development_p95_core_hours": 1904.4422607421875,
+      "evaluation_overrun_count": 1852,
+      "evaluation_overrun_fraction": 0.22607421875,
+      "evaluation_p95_core_hours": 1889.229736328125
+    },
+    {
+      "cv": 0.3,
+      "log_cost_correlation": 0.65,
+      "budget_core_hours": 1500,
+      "policy": "reserve_20_percent_of_budget",
+      "selected_paths": 5,
+      "path_ids": [
+        "neb/NEB_Li4+x/neb_hop_2",
+        "neb/NEB_Li4+x/neb_hop_3",
+        "neb/NEB_Li4+x/neb_hop_4",
+        "neb/NEB_Li5+x/neb_hop_1",
+        "neb/NEB_Li5+x/neb_hop_5"
+      ],
+      "nominal_core_hours": 959.635498046875,
+      "development_p95_core_hours": 1419.0152587890625,
+      "evaluation_overrun_count": 219,
+      "evaluation_overrun_fraction": 0.0267333984375,
+      "evaluation_p95_core_hours": 1404.421630859375
+    },
+    {
+      "cv": 0.3,
+      "log_cost_correlation": 0.65,
+      "budget_core_hours": 1500,
+      "policy": "empirical_95_percent_cost_quantile",
+      "selected_paths": 5,
+      "path_ids": [
+        "neb/NEB_Li4+x/neb_hop_2",
+        "neb/NEB_Li4+x/neb_hop_3",
+        "neb/NEB_Li4+x/neb_hop_4",
+        "neb/NEB_Li5+x/neb_hop_1",
+        "neb/NEB_Li5+x/neb_hop_5"
+      ],
+      "nominal_core_hours": 959.635498046875,
+      "development_p95_core_hours": 1419.0152587890625,
+      "evaluation_overrun_count": 219,
+      "evaluation_overrun_fraction": 0.0267333984375,
+      "evaluation_p95_core_hours": 1404.421630859375
+    },
+    {
+      "cv": 0.3,
+      "log_cost_correlation": 0.65,
+      "budget_core_hours": 2000,
+      "policy": "point_estimate",
+      "selected_paths": 8,
+      "path_ids": [
+        "neb/NEB_Li4+x/neb_hop_2",
+        "neb/NEB_Li4+x/neb_hop_3",
+        "neb/NEB_Li4+x/neb_hop_4",
+        "neb/NEB_Li5+x/neb_hop_1",
+        "neb/NEB_Li5+x/neb_hop_3",
+        "neb/NEB_Li5+x/neb_hop_4",
+        "neb/NEB_Li5+x/neb_hop_5",
+        "neb/NEB_Li5+x/neb_hop_7"
+      ],
+      "nominal_core_hours": 1967.1778564453125,
+      "development_p95_core_hours": 2866.0029296875,
+      "evaluation_overrun_count": 3390,
+      "evaluation_overrun_fraction": 0.413818359375,
+      "evaluation_p95_core_hours": 2849.298828125
+    },
+    {
+      "cv": 0.3,
+      "log_cost_correlation": 0.65,
+      "budget_core_hours": 2000,
+      "policy": "reserve_10_percent_of_budget",
+      "selected_paths": 7,
+      "path_ids": [
+        "neb/NEB_Li4+x/neb_hop_2",
+        "neb/NEB_Li4+x/neb_hop_3",
+        "neb/NEB_Li4+x/neb_hop_4",
+        "neb/NEB_Li5+x/neb_hop_1",
+        "neb/NEB_Li5+x/neb_hop_3",
+        "neb/NEB_Li5+x/neb_hop_4",
+        "neb/NEB_Li5+x/neb_hop_5"
+      ],
+      "nominal_core_hours": 1622.93115234375,
+      "development_p95_core_hours": 2375.927490234375,
+      "evaluation_overrun_count": 1280,
+      "evaluation_overrun_fraction": 0.15625,
+      "evaluation_p95_core_hours": 2351.66455078125
+    },
+    {
+      "cv": 0.3,
+      "log_cost_correlation": 0.65,
+      "budget_core_hours": 2000,
+      "policy": "reserve_20_percent_of_budget",
+      "selected_paths": 6,
+      "path_ids": [
+        "neb/NEB_Li4+x/neb_hop_2",
+        "neb/NEB_Li4+x/neb_hop_3",
+        "neb/NEB_Li4+x/neb_hop_4",
+        "neb/NEB_Li5+x/neb_hop_1",
+        "neb/NEB_Li5+x/neb_hop_4",
+        "neb/NEB_Li5+x/neb_hop_5"
+      ],
+      "nominal_core_hours": 1296.61572265625,
+      "development_p95_core_hours": 1904.4422607421875,
+      "evaluation_overrun_count": 244,
+      "evaluation_overrun_fraction": 0.02978515625,
+      "evaluation_p95_core_hours": 1889.229736328125
+    },
+    {
+      "cv": 0.3,
+      "log_cost_correlation": 0.65,
+      "budget_core_hours": 2000,
+      "policy": "empirical_95_percent_cost_quantile",
+      "selected_paths": 6,
+      "path_ids": [
+        "neb/NEB_Li4+x/neb_hop_2",
+        "neb/NEB_Li4+x/neb_hop_3",
+        "neb/NEB_Li4+x/neb_hop_4",
+        "neb/NEB_Li5+x/neb_hop_1",
+        "neb/NEB_Li5+x/neb_hop_4",
+        "neb/NEB_Li5+x/neb_hop_5"
+      ],
+      "nominal_core_hours": 1296.61572265625,
+      "development_p95_core_hours": 1904.4422607421875,
+      "evaluation_overrun_count": 244,
+      "evaluation_overrun_fraction": 0.02978515625,
+      "evaluation_p95_core_hours": 1889.229736328125
+    }
+  ]
+}

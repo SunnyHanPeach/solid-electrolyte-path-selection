@@ -1,0 +1,36 @@
+{
+  "accepted_bands": 38,
+  "candidate_image_logs": 266,
+  "models": [
+    {
+      "pilot_steps": 1,
+      "path_cases": 38,
+      "materials": 4,
+      "pilot_median_absolute_log_error": 1.1093295787296003,
+      "pilot_underestimate_count": 2,
+      "baseline_median_absolute_log_error": 0.9096887874589727,
+      "baseline_underestimate_count": 21,
+      "median_fraction_of_cost_used_by_pilot": 0.15978368859170217
+    },
+    {
+      "pilot_steps": 3,
+      "path_cases": 35,
+      "materials": 4,
+      "pilot_median_absolute_log_error": 0.5083742443561933,
+      "pilot_underestimate_count": 10,
+      "baseline_median_absolute_log_error": 0.9550858418816894,
+      "baseline_underestimate_count": 21,
+      "median_fraction_of_cost_used_by_pilot": 0.21503077778974186
+    },
+    {
+      "pilot_steps": 5,
+      "path_cases": 33,
+      "materials": 4,
+      "pilot_median_absolute_log_error": 0.3732337097368647,
+      "pilot_underestimate_count": 14,
+      "baseline_median_absolute_log_error": 1.0220949671460393,
+      "baseline_underestimate_count": 20,
+      "median_fraction_of_cost_used_by_pilot": 0.30562129858942605
+    }
+  ]
+}

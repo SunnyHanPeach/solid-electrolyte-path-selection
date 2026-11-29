@@ -1,0 +1,22 @@
+{
+  "train_reference_materials": 607,
+  "candidate_materials": 2534,
+  "candidate_materials_with_matching_anonymous_ratio": 1987,
+  "distance_sensitivity": [
+    {
+      "radius": 2.0,
+      "same_nearest_as_2_5": 1537,
+      "median_distance": 0.29242310130095145
+    },
+    {
+      "radius": 2.5,
+      "same_nearest_as_2_5": 1987,
+      "median_distance": 0.2512306696946984
+    },
+    {
+      "radius": 3.0,
+      "same_nearest_as_2_5": 1659,
+      "median_distance": 0.2264807880598142
+    }
+  ]
+}

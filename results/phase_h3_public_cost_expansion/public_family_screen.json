@@ -1,0 +1,47 @@
+{
+  "number_of_paths": 1220,
+  "number_of_materials": 607,
+  "number_of_initial_images": 6712,
+  "exact_host_formula_candidates_only": {
+    "titanate": {
+      "paths": 0,
+      "material_ids": 0
+    },
+    "Li3PO4": {
+      "paths": 2,
+      "material_ids": 2
+    },
+    "LiCoO2": {
+      "paths": 1,
+      "material_ids": 1
+    },
+    "LiFePO4": {
+      "paths": 0,
+      "material_ids": 0
+    },
+    "LiMn2O4": {
+      "paths": 0,
+      "material_ids": 0
+    }
+  },
+  "candidates": {
+    "mp-13725_0_4_1_0_0": {
+      "family": "Li3PO4",
+      "host_composition": "O:4|P:1",
+      "atoms": 127,
+      "images": 5
+    },
+    "mp-2878_1_10_0_0_0": {
+      "family": "Li3PO4",
+      "host_composition": "O:4|P:1",
+      "atoms": 127,
+      "images": 5
+    },
+    "mp-1306886_1_0_1_1_0": {
+      "family": "LiCoO2",
+      "host_composition": "Co:1|O:2",
+      "atoms": 103,
+      "images": 7
+    }
+  }
+}

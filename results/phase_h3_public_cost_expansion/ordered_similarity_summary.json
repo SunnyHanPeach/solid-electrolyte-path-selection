@@ -1,0 +1,44 @@
+[
+  {
+    "screen": "other_material",
+    "radius_A": "2.8",
+    "queried_paths": 1220,
+    "same_neighbor_as_radius_3": 212,
+    "median_distance": 0.2653326625419855
+  },
+  {
+    "screen": "other_material",
+    "radius_A": "3.0",
+    "queried_paths": 1220,
+    "same_neighbor_as_radius_3": 1220,
+    "median_distance": 0.21303360987727396
+  },
+  {
+    "screen": "other_material",
+    "radius_A": "3.2",
+    "queried_paths": 1220,
+    "same_neighbor_as_radius_3": 214,
+    "median_distance": 0.17933432676116742
+  },
+  {
+    "screen": "shared_host_formula_other_material",
+    "radius_A": "2.8",
+    "queried_paths": 397,
+    "same_neighbor_as_radius_3": 301,
+    "median_distance": 0.40134854223493993
+  },
+  {
+    "screen": "shared_host_formula_other_material",
+    "radius_A": "3.0",
+    "queried_paths": 397,
+    "same_neighbor_as_radius_3": 397,
+    "median_distance": 0.3091334795943814
+  },
+  {
+    "screen": "shared_host_formula_other_material",
+    "radius_A": "3.2",
+    "queried_paths": 397,
+    "same_neighbor_as_radius_3": 298,
+    "median_distance": 0.2824332378189281
+  }
+]
