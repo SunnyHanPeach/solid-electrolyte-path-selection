@@ -79,7 +79,8 @@ def check_energy_gradient(model, batch, energy, loss, energy_weight):
         torch.testing.assert_close(fast_grad, expected_grad, rtol=1e-5, atol=1e-8)
 
 
-def fit(foundation, graphs, indices, order, config, seed, device, smoke, after_step=None):
+def fit(foundation, graphs, indices, order, config, seed, device, smoke, after_step=None,
+        resume=None, save_progress=None):
     import torch
     from mace.modules.loss import WeightedEnergyForcesLoss, weighted_mean_squared_error_energy
 
@@ -98,8 +99,18 @@ def fit(foundation, graphs, indices, order, config, seed, device, smoke, after_s
     force_gradient_max = None
     energy_gradient_check = None
     trace = []
+    if resume is not None:
+        if smoke or not 0 < len(resume["trace"]) < len(order):
+            raise ValueError("Invalid training continuation")
+        model.load_state_dict(resume["model"])
+        optimizer.load_state_dict(resume["optimizer"])
+        torch.set_rng_state(resume["rng_cpu"])
+        if device == "cuda":
+            torch.cuda.set_rng_state(resume["rng_cuda"])
+        trace = list(resume["trace"])
+        first_energy = resume["first_energy"]
     start = time.monotonic()
-    for step, slots in enumerate(order, 1):
+    for step, slots in enumerate(order[len(trace):], len(trace) + 1):
         frame_ids = [indices[slot] for slot in slots]
         batch = build_batch(graphs, frame_ids, device)
         optimizer.zero_grad(set_to_none=True)
@@ -125,6 +136,8 @@ def fit(foundation, graphs, indices, order, config, seed, device, smoke, after_s
             raise ValueError(f"Invalid E/F loss or gradient at step {step}")
         trace.append(dict(step=step, loss=value, gradient_norm=gradient))
         optimizer.step()
+        if save_progress is not None and step % 35 == 0 and step < len(order):
+            save_progress(model, optimizer, trace, first_energy)
         if after_step is not None:
             after_step(step, model)
         if step % 70 == 0:
