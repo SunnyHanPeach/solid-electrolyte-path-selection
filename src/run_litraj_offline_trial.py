@@ -157,10 +157,13 @@ def score(args):
     arms = {"SOAP": mapping["SOAP"], "SOAP+Activation": mapping["SOAP+Activation"], "Replay": "replay"} if not args.hybrid else {
         "BVSE+SOAP (and BVSE+SOAP+Activation)": mapping["BVSE+SOAP"]
     }
-    if args.hybrid and (args.include_baselines or mapping["BVSE+SOAP"] != mapping["BVSE+SOAP+Activation"]):
+    if args.hybrid and (args.include_baselines or args.pure_control
+                        or mapping["BVSE+SOAP"] != mapping["BVSE+SOAP+Activation"]):
         raise ValueError("A shared hybrid arm and the original control bundle are required")
     if args.include_baselines:
         arms.update(Random=mapping["Random"], BVSE=mapping["BVSE"], Pure_D0="pure")
+    if args.pure_control:
+        arms["Pure_D0"] = "pure"
     weights, identities = {}, {}
     for method, arm in arms.items():
         run = args.runs / f"seed{args.seed}" / arm
@@ -202,7 +205,10 @@ def score(args):
     gains = {}
     if not args.hybrid:
         bootstrap = np.random.default_rng(20261128).multinomial(n, np.full(n, 1/n), size=10000)
-        for control, method in (("SOAP", "SOAP+Activation"), ("Replay", "SOAP+Activation"), ("Replay", "SOAP")):
+        comparisons = [("SOAP", "SOAP+Activation"), ("Replay", "SOAP+Activation"), ("Replay", "SOAP")]
+        if "Pure_D0" in values:
+            comparisons.extend(("Pure_D0", method) for method in ("SOAP", "SOAP+Activation", "Replay"))
+        for control, method in comparisons:
             difference = values[control] - values[method]
             interval = np.quantile(bootstrap @ difference / n, [.025, .975])
             gains[f"{method} versus {control}"] = dict(mean_meV=float(difference.mean()), interval95_meV=interval.tolist())
@@ -232,6 +238,7 @@ def main():
     for name in ("panel", "reference", "runs", "output"):
         score_cli.add_argument(name, type=Path)
     score_cli.add_argument("--include-baselines", action="store_true")
+    score_cli.add_argument("--pure-control", action="store_true")
     score_cli.add_argument("--hybrid", action="store_true")
     args = cli.parse_args()
     {"train": train, "score": score}[args.action](args)
