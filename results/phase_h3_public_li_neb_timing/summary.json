@@ -1,0 +1,57 @@
+{
+  "sources": {
+    "saimat": {
+      "url": "https://github.com/sai-mat-group/migration-barriers-project-public",
+      "hash_type": "sha256",
+      "digest": "a3ca5f60576f67dc65de5aaf563eb8c37b088e3425d1b4e820c7b5eac285fc52"
+    },
+    "titanate": {
+      "url": "https://archive.materialscloud.org/records/1etna-5se79",
+      "hash_type": "md5",
+      "digest": "674e7fa7c3b2c5d718e20ececd511719"
+    }
+  },
+  "upstream_verification": {
+    "saimat": {
+      "upstream_commit": "f74e882287c64e93f6a6bb74c3645d87728d68a0",
+      "verified_git_blobs": 62,
+      "inventoried_lithium_outcars": 384,
+      "inventoried_lithium_log_groups": 45,
+      "inventoried_lithium_outcar_bytes": 457407903
+    }
+  },
+  "outcar_records": 205,
+  "archived_band_groups": 23,
+  "numeric_cost_bands": 19,
+  "numeric_cost_and_energy_profile": 19,
+  "source_coverage": {
+    "saimat": {
+      "logs": 54,
+      "bands": 8,
+      "timed": 6
+    },
+    "titanate": {
+      "logs": 151,
+      "bands": 15,
+      "timed": 13
+    }
+  },
+  "shared_endpoint_cost": {
+    "saimat": {
+      "bands_with_both_endpoint_jobs": 5,
+      "endpoint_job_references": 10,
+      "distinct_endpoint_jobs": 10,
+      "estimated_core_hours_per_path_sum": 7500.765937777777,
+      "estimated_core_hours_after_exact_endpoint_reuse": 7500.765937777778,
+      "estimated_duplicate_endpoint_core_hours": 0.0
+    },
+    "titanate": {
+      "bands_with_both_endpoint_jobs": 13,
+      "endpoint_job_references": 26,
+      "distinct_endpoint_jobs": 16,
+      "estimated_core_hours_per_path_sum": 5147.9472000000005,
+      "estimated_core_hours_after_exact_endpoint_reuse": 5050.030839999999,
+      "estimated_duplicate_endpoint_core_hours": 97.91636
+    }
+  }
+}
