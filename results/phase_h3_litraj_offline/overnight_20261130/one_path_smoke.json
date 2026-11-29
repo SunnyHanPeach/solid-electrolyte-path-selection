@@ -1,0 +1,56 @@
+{
+  "state": "CPU smoke only",
+  "seed": 17,
+  "torch": "2.12.1+cpu",
+  "threads": 4,
+  "arms": [
+    {
+      "arm": "path2",
+      "steps": 3,
+      "optimizer_trace": [
+        {
+          "step": 1,
+          "loss": 19.813013076782227,
+          "gradient_norm": 82.12445831298828
+        },
+        {
+          "step": 2,
+          "loss": 25.967979431152344,
+          "gradient_norm": 91.73485565185547
+        },
+        {
+          "step": 3,
+          "loss": 17.511831283569336,
+          "gradient_norm": 81.47491455078125
+        }
+      ],
+      "force_gradient_max": 0.09900116920471191,
+      "seconds": 38.09320320002735
+    },
+    {
+      "arm": "replay",
+      "steps": 3,
+      "optimizer_trace": [
+        {
+          "step": 1,
+          "loss": 3.8170182704925537,
+          "gradient_norm": 28.0427303314209
+        },
+        {
+          "step": 2,
+          "loss": 12.86092472076416,
+          "gradient_norm": 60.0976448059082
+        },
+        {
+          "step": 3,
+          "loss": 4.975564956665039,
+          "gradient_norm": 39.64786148071289
+        }
+      ],
+      "force_gradient_max": 0.027988508343696594,
+      "seconds": 28.744114900007844
+    }
+  ],
+  "total_seconds": 68.44434100016952,
+  "bundle_sha256": "9afb4698bad2a5efbc03b51d939682dcdfee6e8e405c5f423b7c4e1cabf67e0d"
+}

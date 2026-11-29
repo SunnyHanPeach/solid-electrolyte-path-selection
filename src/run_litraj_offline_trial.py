@@ -31,13 +31,13 @@ from score_public_neb_pair import initialize_worker, score_seed
 def trial_package(base, bundle, receipts):
     smoke = json.loads(receipts.read_bytes())
     if digest(bundle) != smoke["bundle_sha256"]:
-        raise ValueError("Two-path trial bundle differs from its smoke-tested hash")
+        raise ValueError("Trial bundle differs from its smoke-tested hash")
     plan, data = load_bundle(base)
     with ZipFile(bundle) as archive:
         lock = json.loads(archive.read("plan.json"))
         extras = {name: archive.read(name) for name in lock["sha256"]}
     if (plan["training"] != lock["training"] or digest(base) != lock["base_sha256"]
-            or lock["trial_steps"] != 760 or lock["path_budget"] != 2
+            or lock["path_budget"] not in (1, 2) or lock["trial_steps"] != 710 + 25 * lock["path_budget"]
             or any(sha256(raw).hexdigest() != lock["sha256"][name] for name, raw in extras.items())):
         raise ValueError("Frozen LiTraj inputs changed")
     return plan, data, lock, extras
@@ -70,7 +70,7 @@ def train(args):
     plan, data, lock, extras = trial_package(args.base, args.bundle, args.receipt)
     jobs = json.loads(extras["orders.json"])[str(args.seed)]
     order = jobs[args.arm]
-    if len(order) != (710 if args.arm == "pure" else 760):
+    if len(order) != (710 if args.arm == "pure" else lock["trial_steps"]):
         raise ValueError("Unexpected frozen number of updates")
     configure_torch(torch, args.threads)
     identity = training_identity(args, lock, order, torch)
@@ -170,7 +170,7 @@ def score(args):
         info = json.loads((run / "done.json").read_bytes())
         ident = info["identity"]
         if (ident["trial_sha256"], ident["seed"], ident["arm"], ident["steps"]) != (
-                digest(args.bundle), args.seed, arm, 710 if arm == "pure" else 760):
+                digest(args.bundle), args.seed, arm, 710 if arm == "pure" else lock["trial_steps"]):
             raise ValueError(f"Wrong completed run: {run}")
         identities[method] = ident
         weights[method] = checked(run / "model.pt", info["model_sha256"])
