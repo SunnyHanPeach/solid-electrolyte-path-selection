@@ -1,0 +1,35 @@
+{
+  "seed": 43,
+  "frame": 1,
+  "companion": 143,
+  "replay_frame": 163,
+  "adam_steps": {
+    "late": 735,
+    "early": 35
+  },
+  "cells": {
+    "early_model_early_adam": {
+      "model_stage": "early",
+      "adam_stage": "early",
+      "reused_g2": true
+    },
+    "early_model_late_adam": {
+      "model_stage": "early",
+      "adam_stage": "late",
+      "reused_g2": false
+    },
+    "late_model_early_adam": {
+      "model_stage": "late",
+      "adam_stage": "early",
+      "reused_g2": false
+    },
+    "late_model_late_adam": {
+      "model_stage": "late",
+      "adam_stage": "late",
+      "reused_g2": true
+    }
+  },
+  "early_replay_trace_max_abs_difference": 4.57763671875e-05,
+  "g2_scores_sha256": "951dc9178e82e43510b78f72ba699dc01a99791afa2a7f88dcb10601f150368a",
+  "g2_protocol_sha256": "eeee78271e25d6d14d401a6a95afb343f8e051d32776cbc6dcc81a278843004a"
+}
