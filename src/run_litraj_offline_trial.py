@@ -209,18 +209,18 @@ def panel_data(panel_path, reference_path):
 def score(args, *, arm_override=None):
     _, data, lock, _ = trial_package(args.base, args.bundle, args.receipt)
     mapping = {row["method"]: row["arm"] for row in lock["assignments"]}
-    arms = {"SOAP": mapping["SOAP"], "SOAP+Activation": mapping["SOAP+Activation"], "Replay": "replay"} if not args.hybrid else {
-        "BVSE+SOAP (and BVSE+SOAP+Activation)": mapping["BVSE+SOAP"]
-    }
-    if args.hybrid and (args.include_baselines or args.pure_control
-                        or mapping["BVSE+SOAP"] != mapping["BVSE+SOAP+Activation"]):
-        raise ValueError("A shared hybrid arm and the original control bundle are required")
-    if args.include_baselines:
-        arms.update(Random=mapping["Random"], BVSE=mapping["BVSE"], Pure_D0="pure")
-    if args.pure_control:
-        arms["Pure_D0"] = "pure"
     if arm_override is not None:
         arms = arm_override
+    elif args.hybrid:
+        if args.include_baselines or args.pure_control or mapping["BVSE+SOAP"] != mapping["BVSE+SOAP+Activation"]:
+            raise ValueError("A shared hybrid arm and the original control bundle are required")
+        arms = {"BVSE+SOAP (and BVSE+SOAP+Activation)": mapping["BVSE+SOAP"]}
+    else:
+        arms = {"SOAP": mapping["SOAP"], "SOAP+Activation": mapping["SOAP+Activation"], "Replay": "replay"}
+        if args.include_baselines:
+            arms.update(Random=mapping["Random"], BVSE=mapping["BVSE"], Pure_D0="pure")
+        if args.pure_control:
+            arms["Pure_D0"] = "pure"
     weights, identities = {}, {}
     for method, arm in arms.items():
         run = args.runs / f"seed{args.seed}" / arm

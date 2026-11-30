@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 set -euo pipefail
 
-mode=${1:?usage: queue_litraj_h4.sh preflight|run}
+mode=${1:?usage: queue_litraj_h4.sh preflight|run|score}
 here=$(cd -- "$(dirname -- "$0")/.." && pwd)
 root=$(dirname -- "$here")
 prior="$root/litraj-offline-seed29-20261129"
@@ -38,10 +38,31 @@ job() {
             --matched-done "$matched" > "$destination/preflight.log" 2>&1
         return
     fi
+    if [[ "$mode" == score ]]; then
+        nice -n 8 "$python" -u "$driver" score "${inputs[@]}" "$destination/score" "${identity[@]}" \
+            --threads 4 --runs "$destination/fits" --panel "$prior/results/public_neb_panel/panel_paths.csv" \
+            --reference "$prior/fp_reference.json.gz" > "$destination/score.log" 2>&1
+        printf 'scored %s %s %s\n' "$budget" "$seed" "$method" >> "$here/progress.log"
+        return
+    fi
     printf 'running %s %s %s\n' "$budget" "$seed" "$method" >> "$here/progress.log"
     nice -n 8 "$python" -u "$driver" train "${inputs[@]}" "$destination/fits" "${identity[@]}" \
         --matched-done "$matched" > "$destination/training.log" 2>&1
     printf 'trained %s %s %s\n' "$budget" "$seed" "$method" >> "$here/progress.log"
+}
+
+score_all() {
+    mode=score
+    for spec in "1 D0-Continuation" "2 D0-Continuation" "2 Path-Energy" "2 Path-Downweight"; do
+        read -r budget method <<< "$spec"
+        job "$budget" 29 "$method" & p1=$!
+        job "$budget" 43 "$method" & p2=$!
+        failed=0
+        wait "$p1" || failed=1
+        wait "$p2" || failed=1
+        test "$failed" -eq 0
+    done
+    "$python" "$driver" summarize "$overnight/results/path_scores.csv" "$here"
 }
 
 case "$mode" in
@@ -54,13 +75,14 @@ preflight)
     done
     date -u +%FT%TZ > "$here/preflight.passed"
     ;;
-run)
+run|score)
     test -s "$here/preflight.passed"
     # Run one independent seed per queue. Each wave uses at most four two-thread workers.
     exec 9>"$here/queue.lock"
     flock -n 9
     trap 'rc=$?; printf "%s %s\n" "$(date -u +%FT%TZ)" "$rc" > "$here/final.status"; exit "$rc"' EXIT
-    for seed in 29 43; do
+    if [[ "$mode" == run ]]; then
+      for seed in 29 43; do
         job 1 "$seed" D0-Continuation & p1=$!
         job 2 "$seed" D0-Continuation & p2=$!
         job 2 "$seed" Path-Energy & p3=$!
@@ -70,30 +92,9 @@ run)
             wait "$pid" || failed=1
         done
         test "$failed" -eq 0
-    done
-    for seed in 29 43; do
-        for budget in 1 2; do
-            for method in D0-Continuation Path-Energy Path-Downweight; do
-                if [[ "$budget" == 1 && "$method" != D0-Continuation ]]; then continue; fi
-                destination="$here/budget$budget/seed$seed/$method"
-                bundle="$prior/combined_budget2/trial_bundle.zip"
-                receipt="$prior/combined_budget2/smoke.json"
-                if [[ "$method" == D0-Continuation && "$budget" == 1 ]]; then
-                    bundle="$overnight/one_path/trial_bundle.zip"
-                    receipt="$overnight/one_path/smoke.json"
-                elif [[ "$method" == D0-Continuation ]]; then
-                    bundle="$prior/trial.zip"
-                    receipt="$prior/smoke.json"
-                fi
-                nice -n 8 "$python" -u "$driver" score "$protocol" "$prior/base.zip" "$bundle" "$receipt" \
-                    "$destination/score" --budget "$budget" --seed "$seed" --method "$method" --threads 4 \
-                    --runs "$destination/fits" --panel "$prior/results/public_neb_panel/panel_paths.csv" \
-                    --reference "$prior/fp_reference.json.gz" > "$destination/score.log" 2>&1
-                printf 'scored %s %s %s\n' "$budget" "$seed" "$method" >> "$here/progress.log"
-            done
-        done
-    done
-    "$python" "$driver" summarize "$overnight/results/path_scores.csv" "$here"
+      done
+    fi
+    score_all
     ;;
 *)
     exit 2
