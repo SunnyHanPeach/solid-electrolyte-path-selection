@@ -1,0 +1,13 @@
+{
+  "relative_image_max_meV_by_arm": {
+    "Base": 0.0,
+    "Replay-Full": 1.907096702780109e-07,
+    "Replay-Energy": 3.2150637707673013e-07,
+    "Path-5-Full": 1.5904788597254083e-07,
+    "Path-5-Energy": 7.651124178664759e-08
+  },
+  "local_interaction_meV": 0.011113756670511066,
+  "cloud_interaction_meV": 0.011113645996374544,
+  "interaction_difference_meV": 1.106741365219932e-07,
+  "tolerance_meV": 0.01
+}

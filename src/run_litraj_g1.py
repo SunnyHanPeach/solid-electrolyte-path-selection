@@ -26,7 +26,7 @@ PATH_IDS = {1: ("mp-27417_0_1_0_0_0",),
             2: ("mp-1277622_2_1_1_-1_0", "mp-1285020_0_2_0_1_0")}
 
 
-def load_case(args, torch):
+def load_case(args, torch, *, portable_cpu=False):
     plan, data, lock, extra = trial_package(args.base, args.path_bundle, args.path_smoke)
     _, _, replay_lock, replay_extra = trial_package(args.base, args.replay_bundle, args.replay_smoke)
     frozen = json.loads(extra["orders.json"])[str(args.seed)]
@@ -69,7 +69,13 @@ def load_case(args, torch):
     old = torch.load(args.restart, map_location="cpu", weights_only=True)
     identity = training_identity(SimpleNamespace(seed=args.seed, threads=args.threads, arm="replay",
                               bundle=args.replay_bundle, device="cpu"), replay_lock, replay, torch)
-    if old["identity"] != identity or set(old) != {"identity", "model", "optimizer", "trace", "first_energy", "rng_cpu"}:
+    if set(old) != {"identity", "model", "optimizer", "trace", "first_energy", "rng_cpu"}:
+        raise ValueError("Archived Replay checkpoint does not match current training configuration")
+    if portable_cpu:
+        from handoff_litraj_cpu_trial import inspect
+
+        inspect(old, identity, torch)
+    elif old["identity"] != identity:
         raise ValueError("Archived Replay checkpoint does not match current training configuration")
     trace = rows(args.trace)
     if digest(args.trace) != json.loads(args.trace.with_name("done.json").read_bytes())["trace_sha256"]:
@@ -78,7 +84,7 @@ def load_case(args, torch):
     return plan["training"], data, extra, replay, path, inserts, region, old, trace
 
 
-def verify_trace(fresh, saved):
+def verify_trace(fresh, saved, *, atol=1e-7, rtol=1e-7):
     if len(fresh) > len(saved):
         raise ValueError("Historical trace is shorter than the reconstructed trace")
     largest = 0.0
@@ -86,7 +92,7 @@ def verify_trace(fresh, saved):
         if int(actual["step"]) != int(expected["step"]):
             raise ValueError("Step identity differs from the archived history")
         a, b = ([float(row[key]) for key in ("loss", "gradient_norm")] for row in (actual, expected))
-        np.testing.assert_allclose(a, b, atol=1e-7, rtol=1e-7)
+        np.testing.assert_allclose(a, b, atol=atol, rtol=rtol)
         largest = max(largest, max(abs(x-y) for x, y in zip(a, b, strict=True)))
     return largest
 

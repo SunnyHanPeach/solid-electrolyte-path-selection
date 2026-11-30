@@ -4,9 +4,11 @@ import argparse
 from collections import defaultdict
 from copy import deepcopy
 from io import BytesIO, StringIO
+from importlib.metadata import version
 import json
 import os
 from pathlib import Path
+import platform
 
 from ase.io import read
 import numpy as np
@@ -29,7 +31,8 @@ def prepare(args):
         protocol["frozen_path_bundle_sha256"], entry["replay_checkpoint_sha256"], entry["replay_trace_sha256"]
     ):
         raise ValueError("G2 training or checkpoint input changed after freezing")
-    config, data, extra, replay, path, inserts, region, late, history = load_case(args, torch)
+    config, data, extra, replay, path, inserts, region, late, history = load_case(
+        args, torch, portable_cpu=args.portable_cpu)
     fixed = entry["g1_late"]
     companion, replay_frame = fixed["companion"], fixed["replay_frame"]
     slot = fixed["source_step"]
@@ -62,7 +65,8 @@ def prepare(args):
     if not args.smoke:
         _, recreated, *_ = fit(model, graphs, range(len(records)), replay[:early+1], config, args.seed, "cpu",
                                 False, save_progress=capture)
-        replay_difference = verify_trace(recreated, history)
+        tolerance = dict(atol=1e-6, rtol=1e-4) if args.portable_cpu else {}
+        replay_difference = verify_trace(recreated, history, **tolerance)
     args.output.mkdir(parents=True, exist_ok=True)
     updates = []
     model_index = {}
@@ -99,7 +103,10 @@ def prepare(args):
     write(args.output / "updates.csv", updates)
     (args.output / "prepared.json").write_bytes(encoded_json(dict(
         seed=args.seed, model_index=model_index, checkpoint_sha256=entry["replay_checkpoint_sha256"],
-        max_abs_replayed_trace_difference=replay_difference, protocol_sha256=digest(args.protocol))))
+        max_abs_replayed_trace_difference=replay_difference, protocol_sha256=digest(args.protocol),
+        source_environment=late["identity"]["software"], portable_cpu=args.portable_cpu,
+        target_environment={name: version(name) for name in ("torch", "mace-torch", "ase", "numpy", "matscipy")},
+        target_platform=platform.platform(), threads=args.threads)))
 
 
 def evaluate(args):
@@ -183,5 +190,6 @@ if __name__ == "__main__":
     parser.set_defaults(budget=2)
     parser.add_argument("--threads", default=2, type=int)
     parser.add_argument("--smoke", action="store_true")
+    parser.add_argument("--portable-cpu", action="store_true")
     args = parser.parse_args()
     {"probe": prepare, "score": evaluate}[args.action](args)
