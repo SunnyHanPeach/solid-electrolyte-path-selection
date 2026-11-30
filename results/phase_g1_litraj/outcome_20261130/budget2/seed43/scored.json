@@ -1,0 +1,13 @@
+{
+  "models": 15,
+  "paths": 62,
+  "families": 42,
+  "output_sha256": {
+    "gradients": "afa279dbb2a8c894a75b86d9d99d49bc5740180543278134b6dc665afbb0ba44",
+    "updates": "8d19a960a9ff5aab7f1ebeb5bf02893d38f3dfc4030771ebccdd634bad557bb9",
+    "slots": "9d497092d915755e8a0c9e734541970209768b39fc6d9ef64481821dbc0cd1b2",
+    "image_predictions": "8cedb5cfffb1428cb1b6f4a8138940339adc4daa55e99da2e84003aaacc0b3f3",
+    "path_scores": "2c41803b547d58f2f074413d2c95e78006bd56ffa54adfa81fe2907d0ea46413",
+    "contrasts": "71a488f328992d3d4ddd06067f2965b7bf78b91dfe6789f2ed9cec8d26d83613"
+  }
+}

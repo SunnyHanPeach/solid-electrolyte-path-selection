@@ -1,0 +1,381 @@
+{
+  "completed_utc": "2026-11-30T11:58:43Z",
+  "cases": 4,
+  "image_predictions_rebuilt": 26040,
+  "path_scores_rebuilt": 3720,
+  "contrasts_rebuilt": 84,
+  "receipts": [
+    {
+      "budget": 1,
+      "seed": 29,
+      "probe": {
+        "seed": 29,
+        "budget": 1,
+        "smoke": false,
+        "anchors": {
+          "early": 35,
+          "middle": 350,
+          "late": 700
+        },
+        "source_replay_sha256": "781c1dabbacaaaf0d8cce6d2f2ebd9529de3a818f8b3920121b8d0de6ba6114e",
+        "archived_training_trace_sha256": "71eae37d512c919a22d52b4af57b166e4858ec60f06a82cc93397364826ee86b",
+        "prefix_rows_recreated": 351,
+        "max_abs_replay_trace_difference": 0.0,
+        "parameter_groups": {
+          "network": [
+            "node_embedding.linear.weight",
+            "interactions.0.linear_up.weight",
+            "interactions.0.conv_tp_weights.layer0.weight",
+            "interactions.0.conv_tp_weights.layer1.weight",
+            "interactions.0.conv_tp_weights.layer2.weight",
+            "interactions.0.conv_tp_weights.layer3.weight",
+            "interactions.0.linear.weight",
+            "interactions.0.skip_tp.weight",
+            "interactions.1.linear_up.weight",
+            "interactions.1.conv_tp_weights.layer0.weight",
+            "interactions.1.conv_tp_weights.layer1.weight",
+            "interactions.1.conv_tp_weights.layer2.weight",
+            "interactions.1.conv_tp_weights.layer3.weight",
+            "interactions.1.linear.weight",
+            "interactions.1.skip_tp.weight",
+            "products.0.symmetric_contractions.contractions.0.weights_max",
+            "products.0.symmetric_contractions.contractions.0.weights.0",
+            "products.0.symmetric_contractions.contractions.0.weights.1",
+            "products.0.linear.weight",
+            "products.1.symmetric_contractions.contractions.0.weights_max",
+            "products.1.symmetric_contractions.contractions.0.weights.0",
+            "products.1.symmetric_contractions.contractions.0.weights.1",
+            "products.1.linear.weight",
+            "readouts.0.linear.weight",
+            "readouts.1.linear_1.weight",
+            "readouts.1.linear_2.weight"
+          ],
+          "embedding": [
+            "node_embedding.linear.weight"
+          ],
+          "interaction": [
+            "interactions.0.linear_up.weight",
+            "interactions.0.conv_tp_weights.layer0.weight",
+            "interactions.0.conv_tp_weights.layer1.weight",
+            "interactions.0.conv_tp_weights.layer2.weight",
+            "interactions.0.conv_tp_weights.layer3.weight",
+            "interactions.0.linear.weight",
+            "interactions.0.skip_tp.weight",
+            "interactions.1.linear_up.weight",
+            "interactions.1.conv_tp_weights.layer0.weight",
+            "interactions.1.conv_tp_weights.layer1.weight",
+            "interactions.1.conv_tp_weights.layer2.weight",
+            "interactions.1.conv_tp_weights.layer3.weight",
+            "interactions.1.linear.weight",
+            "interactions.1.skip_tp.weight",
+            "products.0.symmetric_contractions.contractions.0.weights_max",
+            "products.0.symmetric_contractions.contractions.0.weights.0",
+            "products.0.symmetric_contractions.contractions.0.weights.1",
+            "products.0.linear.weight",
+            "products.1.symmetric_contractions.contractions.0.weights_max",
+            "products.1.symmetric_contractions.contractions.0.weights.0",
+            "products.1.symmetric_contractions.contractions.0.weights.1",
+            "products.1.linear.weight"
+          ],
+          "readout": [
+            "readouts.0.linear.weight",
+            "readouts.1.linear_1.weight",
+            "readouts.1.linear_2.weight"
+          ]
+        }
+      },
+      "score": {
+        "models": 15,
+        "paths": 62,
+        "families": 42,
+        "output_sha256": {
+          "gradients": "476d9b38b1edb9a7e9d7b647eabbcd7a8a6ee1c4deb55a835582779709c64cf5",
+          "updates": "b647f3ef6aa2a9b766ce2511a4244cf204445b57922464a4e2db813450c9a959",
+          "slots": "ef156683b5b5415d40911eb4ef1ac5dfeb50fab4ff46145243122f09bce881cc",
+          "image_predictions": "6afa1f5c56ac0b2f549586d90b18559f0793932b74f4f35c9b53219085dacf5d",
+          "path_scores": "a41c2814b5a317468b60fdb6049517ec5dfec9734988b5d0c23b7a4590ff7029",
+          "contrasts": "8a8d0d601a2ffe73959951e384e2925bca8b3e30c8f708c4ae586999da3567f0"
+        }
+      }
+    },
+    {
+      "budget": 1,
+      "seed": 43,
+      "probe": {
+        "seed": 43,
+        "budget": 1,
+        "smoke": false,
+        "anchors": {
+          "early": 35,
+          "middle": 350,
+          "late": 700
+        },
+        "source_replay_sha256": "1ef0ebdb41cef068f278ac1fc30b01610d034938b116fb6064acf7bd4d9d69bf",
+        "archived_training_trace_sha256": "b6ecf4153453388e609dfd036ab3b6e89a58562aa8c600287af089efb88284d2",
+        "prefix_rows_recreated": 351,
+        "max_abs_replay_trace_difference": 0.0,
+        "parameter_groups": {
+          "network": [
+            "node_embedding.linear.weight",
+            "interactions.0.linear_up.weight",
+            "interactions.0.conv_tp_weights.layer0.weight",
+            "interactions.0.conv_tp_weights.layer1.weight",
+            "interactions.0.conv_tp_weights.layer2.weight",
+            "interactions.0.conv_tp_weights.layer3.weight",
+            "interactions.0.linear.weight",
+            "interactions.0.skip_tp.weight",
+            "interactions.1.linear_up.weight",
+            "interactions.1.conv_tp_weights.layer0.weight",
+            "interactions.1.conv_tp_weights.layer1.weight",
+            "interactions.1.conv_tp_weights.layer2.weight",
+            "interactions.1.conv_tp_weights.layer3.weight",
+            "interactions.1.linear.weight",
+            "interactions.1.skip_tp.weight",
+            "products.0.symmetric_contractions.contractions.0.weights_max",
+            "products.0.symmetric_contractions.contractions.0.weights.0",
+            "products.0.symmetric_contractions.contractions.0.weights.1",
+            "products.0.linear.weight",
+            "products.1.symmetric_contractions.contractions.0.weights_max",
+            "products.1.symmetric_contractions.contractions.0.weights.0",
+            "products.1.symmetric_contractions.contractions.0.weights.1",
+            "products.1.linear.weight",
+            "readouts.0.linear.weight",
+            "readouts.1.linear_1.weight",
+            "readouts.1.linear_2.weight"
+          ],
+          "embedding": [
+            "node_embedding.linear.weight"
+          ],
+          "interaction": [
+            "interactions.0.linear_up.weight",
+            "interactions.0.conv_tp_weights.layer0.weight",
+            "interactions.0.conv_tp_weights.layer1.weight",
+            "interactions.0.conv_tp_weights.layer2.weight",
+            "interactions.0.conv_tp_weights.layer3.weight",
+            "interactions.0.linear.weight",
+            "interactions.0.skip_tp.weight",
+            "interactions.1.linear_up.weight",
+            "interactions.1.conv_tp_weights.layer0.weight",
+            "interactions.1.conv_tp_weights.layer1.weight",
+            "interactions.1.conv_tp_weights.layer2.weight",
+            "interactions.1.conv_tp_weights.layer3.weight",
+            "interactions.1.linear.weight",
+            "interactions.1.skip_tp.weight",
+            "products.0.symmetric_contractions.contractions.0.weights_max",
+            "products.0.symmetric_contractions.contractions.0.weights.0",
+            "products.0.symmetric_contractions.contractions.0.weights.1",
+            "products.0.linear.weight",
+            "products.1.symmetric_contractions.contractions.0.weights_max",
+            "products.1.symmetric_contractions.contractions.0.weights.0",
+            "products.1.symmetric_contractions.contractions.0.weights.1",
+            "products.1.linear.weight"
+          ],
+          "readout": [
+            "readouts.0.linear.weight",
+            "readouts.1.linear_1.weight",
+            "readouts.1.linear_2.weight"
+          ]
+        }
+      },
+      "score": {
+        "models": 15,
+        "paths": 62,
+        "families": 42,
+        "output_sha256": {
+          "gradients": "f9d6fba2656a002b81cf92e4e7ded938cae72963b396c1e5db30817bda370906",
+          "updates": "a5f3f4c4d80586ec0755bc696feae5ca3023ec377c225a7a494291c86eb5397f",
+          "slots": "073f5793c62d74e1ce9b29b8ecc58f249e67531629d482e031af0ee72ffb02b9",
+          "image_predictions": "bad7d5deacdd17145687786825e6d85679512be52377b1147975ec50e4d3ed22",
+          "path_scores": "36af5c00fb7922937a67c70dd97cc994b2e664fbbac9b6f06fb73457232378e6",
+          "contrasts": "21a5ab8c37dbb11f936ea17abd5ac1fe8a7484ee58b46fa82de594321035eaba"
+        }
+      }
+    },
+    {
+      "budget": 2,
+      "seed": 29,
+      "probe": {
+        "seed": 29,
+        "budget": 2,
+        "smoke": false,
+        "anchors": {
+          "early": 35,
+          "middle": 350,
+          "late": 735
+        },
+        "source_replay_sha256": "b4ad16ee3f2ca56e099a213adfea1f699ba1cc474289536836704467b37ac82e",
+        "archived_training_trace_sha256": "8ab9d4573be87f4d8f2b6d86a03b2132572edd18a096967ef616efb19cebd11e",
+        "prefix_rows_recreated": 351,
+        "max_abs_replay_trace_difference": 0.0,
+        "parameter_groups": {
+          "network": [
+            "node_embedding.linear.weight",
+            "interactions.0.linear_up.weight",
+            "interactions.0.conv_tp_weights.layer0.weight",
+            "interactions.0.conv_tp_weights.layer1.weight",
+            "interactions.0.conv_tp_weights.layer2.weight",
+            "interactions.0.conv_tp_weights.layer3.weight",
+            "interactions.0.linear.weight",
+            "interactions.0.skip_tp.weight",
+            "interactions.1.linear_up.weight",
+            "interactions.1.conv_tp_weights.layer0.weight",
+            "interactions.1.conv_tp_weights.layer1.weight",
+            "interactions.1.conv_tp_weights.layer2.weight",
+            "interactions.1.conv_tp_weights.layer3.weight",
+            "interactions.1.linear.weight",
+            "interactions.1.skip_tp.weight",
+            "products.0.symmetric_contractions.contractions.0.weights_max",
+            "products.0.symmetric_contractions.contractions.0.weights.0",
+            "products.0.symmetric_contractions.contractions.0.weights.1",
+            "products.0.linear.weight",
+            "products.1.symmetric_contractions.contractions.0.weights_max",
+            "products.1.symmetric_contractions.contractions.0.weights.0",
+            "products.1.symmetric_contractions.contractions.0.weights.1",
+            "products.1.linear.weight",
+            "readouts.0.linear.weight",
+            "readouts.1.linear_1.weight",
+            "readouts.1.linear_2.weight"
+          ],
+          "embedding": [
+            "node_embedding.linear.weight"
+          ],
+          "interaction": [
+            "interactions.0.linear_up.weight",
+            "interactions.0.conv_tp_weights.layer0.weight",
+            "interactions.0.conv_tp_weights.layer1.weight",
+            "interactions.0.conv_tp_weights.layer2.weight",
+            "interactions.0.conv_tp_weights.layer3.weight",
+            "interactions.0.linear.weight",
+            "interactions.0.skip_tp.weight",
+            "interactions.1.linear_up.weight",
+            "interactions.1.conv_tp_weights.layer0.weight",
+            "interactions.1.conv_tp_weights.layer1.weight",
+            "interactions.1.conv_tp_weights.layer2.weight",
+            "interactions.1.conv_tp_weights.layer3.weight",
+            "interactions.1.linear.weight",
+            "interactions.1.skip_tp.weight",
+            "products.0.symmetric_contractions.contractions.0.weights_max",
+            "products.0.symmetric_contractions.contractions.0.weights.0",
+            "products.0.symmetric_contractions.contractions.0.weights.1",
+            "products.0.linear.weight",
+            "products.1.symmetric_contractions.contractions.0.weights_max",
+            "products.1.symmetric_contractions.contractions.0.weights.0",
+            "products.1.symmetric_contractions.contractions.0.weights.1",
+            "products.1.linear.weight"
+          ],
+          "readout": [
+            "readouts.0.linear.weight",
+            "readouts.1.linear_1.weight",
+            "readouts.1.linear_2.weight"
+          ]
+        }
+      },
+      "score": {
+        "models": 15,
+        "paths": 62,
+        "families": 42,
+        "output_sha256": {
+          "gradients": "8c6cca393920958bb5e0d54feb654c589aed07ecc0710a50c99a1fe1cd76c770",
+          "updates": "23e22794997e39e6609a5956870e8361547a12dea0e507cf465141de20d64a99",
+          "slots": "8e7702193fabcae3d7573183d91051826cc7acae54b35c8cef330601aaa821f6",
+          "image_predictions": "1002434a99ea5c9ab48bc9d5fe4acf88aa97455329655b65917f81bea55226f7",
+          "path_scores": "de3c0aeb8fc6ff838d5cbca1ee555fff2813e7de4133ca79eaa3a5e19fbbeaf7",
+          "contrasts": "452512b3b4c6496eb795e37b5f0d7ba3cd84eaf59fffeb3668ebf3b49cb32a58"
+        }
+      }
+    },
+    {
+      "budget": 2,
+      "seed": 43,
+      "probe": {
+        "seed": 43,
+        "budget": 2,
+        "smoke": false,
+        "anchors": {
+          "early": 35,
+          "middle": 350,
+          "late": 735
+        },
+        "source_replay_sha256": "2a1f770de210381c441e4829caa9f43a64c3043ee18404ffbfb0dbc81e4ecb1f",
+        "archived_training_trace_sha256": "949b2f435dd9b637f603f4ad6501d44ee7adaab24a49a0a92459d39f25d96e4c",
+        "prefix_rows_recreated": 351,
+        "max_abs_replay_trace_difference": 0.0,
+        "parameter_groups": {
+          "network": [
+            "node_embedding.linear.weight",
+            "interactions.0.linear_up.weight",
+            "interactions.0.conv_tp_weights.layer0.weight",
+            "interactions.0.conv_tp_weights.layer1.weight",
+            "interactions.0.conv_tp_weights.layer2.weight",
+            "interactions.0.conv_tp_weights.layer3.weight",
+            "interactions.0.linear.weight",
+            "interactions.0.skip_tp.weight",
+            "interactions.1.linear_up.weight",
+            "interactions.1.conv_tp_weights.layer0.weight",
+            "interactions.1.conv_tp_weights.layer1.weight",
+            "interactions.1.conv_tp_weights.layer2.weight",
+            "interactions.1.conv_tp_weights.layer3.weight",
+            "interactions.1.linear.weight",
+            "interactions.1.skip_tp.weight",
+            "products.0.symmetric_contractions.contractions.0.weights_max",
+            "products.0.symmetric_contractions.contractions.0.weights.0",
+            "products.0.symmetric_contractions.contractions.0.weights.1",
+            "products.0.linear.weight",
+            "products.1.symmetric_contractions.contractions.0.weights_max",
+            "products.1.symmetric_contractions.contractions.0.weights.0",
+            "products.1.symmetric_contractions.contractions.0.weights.1",
+            "products.1.linear.weight",
+            "readouts.0.linear.weight",
+            "readouts.1.linear_1.weight",
+            "readouts.1.linear_2.weight"
+          ],
+          "embedding": [
+            "node_embedding.linear.weight"
+          ],
+          "interaction": [
+            "interactions.0.linear_up.weight",
+            "interactions.0.conv_tp_weights.layer0.weight",
+            "interactions.0.conv_tp_weights.layer1.weight",
+            "interactions.0.conv_tp_weights.layer2.weight",
+            "interactions.0.conv_tp_weights.layer3.weight",
+            "interactions.0.linear.weight",
+            "interactions.0.skip_tp.weight",
+            "interactions.1.linear_up.weight",
+            "interactions.1.conv_tp_weights.layer0.weight",
+            "interactions.1.conv_tp_weights.layer1.weight",
+            "interactions.1.conv_tp_weights.layer2.weight",
+            "interactions.1.conv_tp_weights.layer3.weight",
+            "interactions.1.linear.weight",
+            "interactions.1.skip_tp.weight",
+            "products.0.symmetric_contractions.contractions.0.weights_max",
+            "products.0.symmetric_contractions.contractions.0.weights.0",
+            "products.0.symmetric_contractions.contractions.0.weights.1",
+            "products.0.linear.weight",
+            "products.1.symmetric_contractions.contractions.0.weights_max",
+            "products.1.symmetric_contractions.contractions.0.weights.0",
+            "products.1.symmetric_contractions.contractions.0.weights.1",
+            "products.1.linear.weight"
+          ],
+          "readout": [
+            "readouts.0.linear.weight",
+            "readouts.1.linear_1.weight",
+            "readouts.1.linear_2.weight"
+          ]
+        }
+      },
+      "score": {
+        "models": 15,
+        "paths": 62,
+        "families": 42,
+        "output_sha256": {
+          "gradients": "afa279dbb2a8c894a75b86d9d99d49bc5740180543278134b6dc665afbb0ba44",
+          "updates": "8d19a960a9ff5aab7f1ebeb5bf02893d38f3dfc4030771ebccdd634bad557bb9",
+          "slots": "9d497092d915755e8a0c9e734541970209768b39fc6d9ef64481821dbc0cd1b2",
+          "image_predictions": "8cedb5cfffb1428cb1b6f4a8138940339adc4daa55e99da2e84003aaacc0b3f3",
+          "path_scores": "2c41803b547d58f2f074413d2c95e78006bd56ffa54adfa81fe2907d0ea46413",
+          "contrasts": "71a488f328992d3d4ddd06067f2965b7bf78b91dfe6789f2ed9cec8d26d83613"
+        }
+      }
+    }
+  ]
+}
