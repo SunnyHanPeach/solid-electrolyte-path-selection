@@ -2,6 +2,7 @@
 
 import argparse
 from collections import defaultdict
+from copy import deepcopy
 import gzip
 from hashlib import sha256
 from io import BytesIO, StringIO
@@ -23,7 +24,7 @@ from audit_public_neb_panel import geometry_hash
 from audit_public_neb_reuse import FP_HASH, checked
 from freeze_litraj_offline_trial import encoded_json, rows_from_bytes
 from phase_h1_shortlist import write
-from run_ef import fit, make_graphs
+from run_ef import build_batch, fit, make_graphs
 from run_force_weighting import atomic_json, load_bundle
 from score_public_neb_pair import initialize_worker, score_seed
 
@@ -60,7 +61,7 @@ def training_identity(args, lock, order, torch):
                     deterministic=True, tf32=False, trainer_sha256=digest(Path(fit.__code__.co_filename)))
 
 
-def train(args):
+def train(args, *, order_override=None, added_force_factor=1.0, preflight=False, paired_runtime=None):
     os.environ.setdefault("CUBLAS_WORKSPACE_CONFIG", ":4096:8")
     os.environ.setdefault("TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD", "1")
     import torch
@@ -69,18 +70,25 @@ def train(args):
     started = perf_counter()
     plan, data, lock, extras = trial_package(args.base, args.bundle, args.receipt)
     jobs = json.loads(extras["orders.json"])[str(args.seed)]
-    order = jobs[args.arm]
+    order = jobs[args.arm] if order_override is None else order_override
     if len(order) != (710 if args.arm == "pure" else lock["trial_steps"]):
         raise ValueError("Unexpected frozen number of updates")
     configure_torch(torch, args.threads)
     identity = training_identity(args, lock, order, torch)
+    if paired_runtime is not None:
+        for field in ("hardware", "device", "threads", "dtype", "software", "trainer_sha256",
+                      "base_sha256", "deterministic", "tf32"):
+            if identity[field] != paired_runtime[field]:
+                raise ValueError(f"Training differs from the archived control in {field}")
+    if order_override is not None or added_force_factor != 1.0:
+        identity.update(added_force_factor=added_force_factor, driver_sha256=digest(Path(__file__)))
     folder = args.output / f"seed{args.seed}" / args.arm
     folder.mkdir(parents=True, exist_ok=True)
     done = folder / "done.json"
     weights = folder / "model.pt"
     checkpoint = folder / "restart.pt"
     trace_path = folder / "training.csv"
-    if done.is_file():
+    if done.is_file() and not preflight:
         record = json.loads(done.read_bytes())
         if (record["identity"] != identity or record["model_sha256"] != digest(weights)
                 or record["trace_sha256"] != digest(trace_path)):
@@ -98,7 +106,7 @@ def train(args):
         staged.replace(checkpoint)
         print(f"checkpoint {len(trace)}/{len(order)}", flush=True)
 
-    resume = torch.load(checkpoint, map_location="cpu", weights_only=True) if checkpoint.is_file() else None
+    resume = torch.load(checkpoint, map_location="cpu", weights_only=True) if checkpoint.is_file() and not preflight else None
     if resume is not None and resume["identity"] != identity:
         raise ValueError("Restart is from a different training arm, schedule, or runtime")
     headers = rows_from_bytes(data["training_frames.csv"])[:278] + rows_from_bytes(extras["added_frames.csv"])
@@ -106,8 +114,13 @@ def train(args):
     images = read(StringIO(payload.decode()), ":", format="extxyz")
     foundation = torch.load(BytesIO(data["foundation.model"]), map_location="cpu", weights_only=False)
     calc = MACECalculator(models=foundation, device=args.device, default_dtype="float32")
-    indices = sorted({i for batch in order for i in batch})
+    graph_batches = [next(batch for batch in order if max(batch) >= 278)] if preflight else order
+    indices = sorted({i for batch in graph_batches for i in batch})
     graphs = make_graphs(images, headers, indices, calc)
+    if preflight:
+        return verify_added_force_weights(graphs, graph_batches[0], args.device, torch)
+    if added_force_factor != 1.0:
+        graphs = with_added_force_factor(graphs, added_force_factor)
     print(f"start {args.arm}, seed {args.seed}, {len(graphs)} graphs, {len(order)} updates, "
           f"{len(resume['trace']) if resume else 0} already checkpointed", flush=True)
     model, trace, _, _, _, elapsed = fit(
@@ -126,6 +139,48 @@ def train(args):
                   fit_seconds_this_attempt=elapsed, wall_seconds_this_attempt=perf_counter() - started)
     atomic_json(done, record)
     print(json.dumps(record), flush=True)
+
+
+def with_added_force_factor(graphs, factor):
+    if factor not in (0.0, 0.5, 1.0):
+        raise ValueError("Unexpected added-path force coefficient")
+    weighted = dict(graphs)
+    for index, graph in graphs.items():
+        if index >= 278:
+            if graph.forces_weight.numel() != 1 or graph.forces_weight.item() != 1.0:
+                raise ValueError("Expected a unit force coefficient on each original path graph")
+            weighted[index] = deepcopy(graph)
+            weighted[index].forces_weight.mul_(factor)
+    return weighted
+
+
+def verify_added_force_weights(graphs, indices, device, torch):
+    from mace.modules.loss import mean_squared_error_forces, weighted_mean_squared_error_energy
+
+    original = build_batch(graphs, indices, device)
+    is_added = torch.tensor([i >= 278 for i in indices], device=device)
+    atom_mask = torch.repeat_interleave(is_added, original.ptr[1:] - original.ptr[:-1])
+    perturbation = torch.where(atom_mask[:, None], 2.0, 1.0).expand_as(original.forces)
+    predicted_forces = (original.forces + perturbation).detach().requires_grad_()
+    prediction = {"energy": original.energy + 1, "forces": predicted_forces}
+    expected_energy = weighted_mean_squared_error_energy(original, prediction)
+    full_gradient = torch.autograd.grad(mean_squared_error_forces(original, prediction), predicted_forces)[0]
+    receipts = {}
+    for factor in (0.0, 0.5, 1.0):
+        batch = build_batch(with_added_force_factor(graphs, factor), indices, device)
+        for key in ("energy", "forces", "weight", "energy_weight"):
+            torch.testing.assert_close(batch[key], original[key], rtol=0, atol=0)
+        scales = torch.where(atom_mask[:, None], factor, 1.0)
+        energy = weighted_mean_squared_error_energy(batch, prediction)
+        force = mean_squared_error_forces(batch, prediction)
+        gradient = torch.autograd.grad(force, predicted_forces)[0]
+        torch.testing.assert_close(energy, expected_energy, rtol=0, atol=0)
+        torch.testing.assert_close(force, ((original.forces - predicted_forces).square() * scales).mean())
+        torch.testing.assert_close(gradient, full_gradient * scales, rtol=0, atol=0)
+        receipts[str(factor)] = dict(energy_loss=float(energy), force_loss=float(force.detach()),
+                                     d0_force_gradient_norm=float(gradient[~atom_mask].norm()),
+                                     added_force_gradient_norm=float(gradient[atom_mask].norm()))
+    return dict(indices=indices, atoms_per_graph=(original.ptr[1:] - original.ptr[:-1]).tolist(), factors=receipts)
 
 
 def panel_data(panel_path, reference_path):
@@ -151,7 +206,7 @@ def panel_data(panel_path, reference_path):
     return panel, geometries, expected
 
 
-def score(args):
+def score(args, *, arm_override=None):
     _, data, lock, _ = trial_package(args.base, args.bundle, args.receipt)
     mapping = {row["method"]: row["arm"] for row in lock["assignments"]}
     arms = {"SOAP": mapping["SOAP"], "SOAP+Activation": mapping["SOAP+Activation"], "Replay": "replay"} if not args.hybrid else {
@@ -164,6 +219,8 @@ def score(args):
         arms.update(Random=mapping["Random"], BVSE=mapping["BVSE"], Pure_D0="pure")
     if args.pure_control:
         arms["Pure_D0"] = "pure"
+    if arm_override is not None:
+        arms = arm_override
     weights, identities = {}, {}
     for method, arm in arms.items():
         run = args.runs / f"seed{args.seed}" / arm
@@ -203,7 +260,7 @@ def score(args):
     values = {method: np.array([np.mean(group[f]) for f in sorted(group)]) for method, group in family_errors.items()}
     n = len(next(iter(values.values())))
     gains = {}
-    if not args.hybrid:
+    if not args.hybrid and arm_override is None:
         bootstrap = np.random.default_rng(20261128).multinomial(n, np.full(n, 1/n), size=10000)
         comparisons = [("SOAP", "SOAP+Activation"), ("Replay", "SOAP+Activation"), ("Replay", "SOAP")]
         if "Pure_D0" in values:
