@@ -1,4 +1,4 @@
-"""Run both seeds for G2 or the matched G3 extension on Windows CPU."""
+"""Run both seeds for the matched G2, G3 or G4 controls on Windows CPU."""
 
 import argparse
 import csv
@@ -48,8 +48,8 @@ def run(args):
     bundle = args.offline / "combined_budget2"
     replay = args.offline / "trial_budget2"
     outcome = args.output
-    continuation = args.g2_results is not None
-    if continuation and not (args.g2_results / "progress.log").read_text().strip().endswith("complete"):
+    crossover = args.g2_results is not None
+    if crossover and not (args.g2_results / "progress.log").read_text().strip().endswith("complete"):
         raise ValueError("G3 needs the completed local G2 reference")
     outcome.mkdir(parents=True, exist_ok=True)
     env = os.environ.copy()
@@ -72,7 +72,7 @@ def run(args):
         bootstrap = ("import json,os,runpy,sys;"
                      "sys.path.extend(json.loads(os.environ['LITRAJ_G2_APPEND_PATHS']));"
                      "sys.argv=sys.argv[1:];runpy.run_path(sys.argv[0],run_name='__main__')")
-        script = "run_litraj_g3.py" if continuation else "run_litraj_g2.py"
+        script = "run_litraj_g4.py" if args.late_window else "run_litraj_g3.py" if crossover else "run_litraj_g2.py"
         command = [sys.executable, "-u", "-c", bootstrap, str(root / "src" / script), action,
                    str(root / "results/phase_g2_litraj/frozen_batches.json"), str(args.base),
                    str(bundle / "trial_bundle.zip"), str(bundle / "smoke.json"),
@@ -82,7 +82,7 @@ def run(args):
                    "--seed", str(seed), "--threads", str(args.threads), "--portable-cpu"]
         if smoke:
             command.append("--smoke")
-        if continuation:
+        if crossover:
             command.extend(("--previous", str(args.g2_results)))
         log("smoke" if smoke else "full", action, "started", seed)
         with (destination / f"{action}.log").open("ab") as stream:
@@ -91,7 +91,7 @@ def run(args):
     success = False
     try:
         check = outcome / "smoke_comparison.json"
-        if not continuation and not check.exists():
+        if not (crossover or args.late_window) and not check.exists():
             for action in ("probe", "score"):
                 if launch(action, 29, smoke=True).wait():
                     raise RuntimeError(f"Portable {action} smoke failed")
@@ -114,5 +114,7 @@ if __name__ == "__main__":
     parser.add_argument("--threads", type=int, default=4)
     parser.add_argument("--package-path", action="append", type=Path, default=[])
     parser.add_argument("--append-package-path", action="append", type=Path, default=[])
-    parser.add_argument("--g2-results", type=Path)
+    experiment = parser.add_mutually_exclusive_group()
+    experiment.add_argument("--g2-results", type=Path)
+    experiment.add_argument("--late-window", action="store_true")
     run(parser.parse_args())
