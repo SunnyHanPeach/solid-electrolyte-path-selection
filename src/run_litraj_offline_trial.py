@@ -61,7 +61,8 @@ def training_identity(args, lock, order, torch):
                     deterministic=True, tf32=False, trainer_sha256=digest(Path(fit.__code__.co_filename)))
 
 
-def train(args, *, order_override=None, added_force_factor=1.0, preflight=False, paired_runtime=None):
+def train(args, *, order_override=None, added_force_factor=1.0, preflight=False, paired_runtime=None,
+          replay_force_steps=None):
     os.environ.setdefault("CUBLAS_WORKSPACE_CONFIG", ":4096:8")
     os.environ.setdefault("TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD", "1")
     import torch
@@ -82,6 +83,10 @@ def train(args, *, order_override=None, added_force_factor=1.0, preflight=False,
                 raise ValueError(f"Training differs from the archived control in {field}")
     if order_override is not None or added_force_factor != 1.0:
         identity.update(added_force_factor=added_force_factor, driver_sha256=digest(Path(__file__)))
+    if replay_force_steps is not None:
+        if args.arm != "replay" or len(replay_force_steps) != len(order) - 710:
+            raise ValueError("Force-masked Replay must change exactly the inserted updates")
+        identity["replay_force_steps"] = replay_force_steps
     folder = args.output / f"seed{args.seed}" / args.arm
     folder.mkdir(parents=True, exist_ok=True)
     done = folder / "done.json"
@@ -114,17 +119,33 @@ def train(args, *, order_override=None, added_force_factor=1.0, preflight=False,
     images = read(StringIO(payload.decode()), ":", format="extxyz")
     foundation = torch.load(BytesIO(data["foundation.model"]), map_location="cpu", weights_only=False)
     calc = MACECalculator(models=foundation, device=args.device, default_dtype="float32")
-    graph_batches = [next(batch for batch in order if max(batch) >= 278)] if preflight else order
+    if preflight:
+        graph_batches = [order[replay_force_steps[0] - 1]] if replay_force_steps is not None else [
+            next(batch for batch in order if max(batch) >= 278)]
+    else:
+        graph_batches = order
     indices = sorted({i for batch in graph_batches for i in batch})
     graphs = make_graphs(images, headers, indices, calc)
+    added_start, graph_count = 278, len(headers)
+    if replay_force_steps is not None:
+        steps = [replay_force_steps[0] - 1] if preflight else [step - 1 for step in replay_force_steps]
+        # Only the added occurrence receives the mask. The same frame remains unchanged in D0.
+        lookup = {frame: len(headers) + i for i, frame in enumerate(sorted({order[i][1] for i in steps}))}
+        graphs.update({clone: graphs[source] for source, clone in lookup.items()})
+        added_start, graph_count = len(headers), len(headers) + len(lookup)
+        order = [batch.copy() for batch in order]
+        for i in steps:
+            order[i][1] = lookup[order[i][1]]
+        if preflight:
+            graph_batches = [order[steps[0]]]
     if preflight:
-        return verify_added_force_weights(graphs, graph_batches[0], args.device, torch)
+        return verify_added_force_weights(graphs, graph_batches[0], args.device, torch, added_start)
     if added_force_factor != 1.0:
-        graphs = with_added_force_factor(graphs, added_force_factor)
+        graphs = with_added_force_factor(graphs, added_force_factor, added_start)
     print(f"start {args.arm}, seed {args.seed}, {len(graphs)} graphs, {len(order)} updates, "
           f"{len(resume['trace']) if resume else 0} already checkpointed", flush=True)
     model, trace, _, _, _, elapsed = fit(
-        calc.models[0], graphs, range(len(headers)), order, plan["training"], args.seed,
+        calc.models[0], graphs, range(graph_count), order, plan["training"], args.seed,
         args.device, False, resume=resume, save_progress=save_progress,
     )
     staged = weights.with_suffix(".partial")
@@ -141,12 +162,12 @@ def train(args, *, order_override=None, added_force_factor=1.0, preflight=False,
     print(json.dumps(record), flush=True)
 
 
-def with_added_force_factor(graphs, factor):
+def with_added_force_factor(graphs, factor, added_start=278):
     if factor not in (0.0, 0.5, 1.0):
         raise ValueError("Unexpected added-path force coefficient")
     weighted = dict(graphs)
     for index, graph in graphs.items():
-        if index >= 278:
+        if index >= added_start:
             if graph.forces_weight.numel() != 1 or graph.forces_weight.item() != 1.0:
                 raise ValueError("Expected a unit force coefficient on each original path graph")
             weighted[index] = deepcopy(graph)
@@ -154,11 +175,11 @@ def with_added_force_factor(graphs, factor):
     return weighted
 
 
-def verify_added_force_weights(graphs, indices, device, torch):
+def verify_added_force_weights(graphs, indices, device, torch, added_start=278):
     from mace.modules.loss import mean_squared_error_forces, weighted_mean_squared_error_energy
 
     original = build_batch(graphs, indices, device)
-    is_added = torch.tensor([i >= 278 for i in indices], device=device)
+    is_added = torch.tensor([i >= added_start for i in indices], device=device)
     atom_mask = torch.repeat_interleave(is_added, original.ptr[1:] - original.ptr[:-1])
     perturbation = torch.where(atom_mask[:, None], 2.0, 1.0).expand_as(original.forces)
     predicted_forces = (original.forces + perturbation).detach().requires_grad_()
@@ -167,7 +188,11 @@ def verify_added_force_weights(graphs, indices, device, torch):
     full_gradient = torch.autograd.grad(mean_squared_error_forces(original, prediction), predicted_forces)[0]
     receipts = {}
     for factor in (0.0, 0.5, 1.0):
-        batch = build_batch(with_added_force_factor(graphs, factor), indices, device)
+        weighted = with_added_force_factor(graphs, factor, added_start)
+        for i in indices:
+            if i < added_start:
+                torch.testing.assert_close(weighted[i].forces_weight, graphs[i].forces_weight, rtol=0, atol=0)
+        batch = build_batch(weighted, indices, device)
         for key in ("energy", "forces", "weight", "energy_weight"):
             torch.testing.assert_close(batch[key], original[key], rtol=0, atol=0)
         scales = torch.where(atom_mask[:, None], factor, 1.0)

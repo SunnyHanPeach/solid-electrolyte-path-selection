@@ -1,0 +1,983 @@
+{
+  "h4_models": [
+    {
+      "budget": 1,
+      "seed": 29,
+      "method": "D0-Continuation",
+      "receipt": {
+        "identity": {
+          "arm": "continuation",
+          "seed": 29,
+          "device": "cpu",
+          "hardware": "x86_64",
+          "threads": 2,
+          "dtype": "float32",
+          "steps": 735,
+          "trial_sha256": "9afb4698bad2a5efbc03b51d939682dcdfee6e8e405c5f423b7c4e1cabf67e0d",
+          "base_sha256": "6bfd1a816609771b8a5124b6e3000262eb5258969b6756243997b8d632126862",
+          "schedule_sha256": "e1b601a2f800e80901cd8023eea6d2cc0eaa332d34b72759aab4e070a3c40369",
+          "software": {
+            "torch": "2.12.1+cu130",
+            "mace-torch": "0.3.14",
+            "ase": "3.29.0",
+            "numpy": "2.4.4",
+            "matscipy": "1.2.0"
+          },
+          "deterministic": true,
+          "tf32": false,
+          "trainer_sha256": "df9198d52900d6d57d42aed11235670bb14731b5d3d9466ad2b4e128c9188800",
+          "added_force_factor": 1.0,
+          "driver_sha256": "a7817fa0e1b7c442f2a14326564d55bfdacec3080ee5c072e721877b9ffb9147"
+        },
+        "model_sha256": "37108a1355181ff1abc2e6df38ba9048707b71be5d8cdd63c3bd04aa13b2c025",
+        "trace_sha256": "df2a41856bf6fb176e83fa819a4aebc5cbbe9b14b323c2d47534611095c7e8e4",
+        "fit_seconds_this_attempt": 3178.403770353645,
+        "wall_seconds_this_attempt": 3182.3138527059928
+      },
+      "scoring_receipt": {
+        "seed": 29,
+        "models": {
+          "D0-Continuation": "continuation"
+        },
+        "paths": 62,
+        "families": 42,
+        "reference_sha256": "e211dc4a88fe5739218d6b1e47404624225c5a0d787f4dcce3ef61a5574087c4",
+        "panel_sha256": "533d2ce16c7c51ccb19b5c9fa45661b4deeb421a33306899dfc496d16d551936",
+        "inference_precision": "float64",
+        "mae_meV": {
+          "D0-Continuation": 122.17439674193864
+        },
+        "gains": {},
+        "inference_scope": "Fixed archived DFT geometry. Family bootstrap conditional on this seed."
+      }
+    },
+    {
+      "budget": 1,
+      "seed": 43,
+      "method": "D0-Continuation",
+      "receipt": {
+        "identity": {
+          "arm": "continuation",
+          "seed": 43,
+          "device": "cpu",
+          "hardware": "x86_64",
+          "threads": 2,
+          "dtype": "float32",
+          "steps": 735,
+          "trial_sha256": "9afb4698bad2a5efbc03b51d939682dcdfee6e8e405c5f423b7c4e1cabf67e0d",
+          "base_sha256": "6bfd1a816609771b8a5124b6e3000262eb5258969b6756243997b8d632126862",
+          "schedule_sha256": "1bb8c4971a993a39dac635b3dd0c7fd4c72fffbf24d76ef5026e6a2e4fe9d85e",
+          "software": {
+            "torch": "2.12.1+cu130",
+            "mace-torch": "0.3.14",
+            "ase": "3.29.0",
+            "numpy": "2.4.4",
+            "matscipy": "1.2.0"
+          },
+          "deterministic": true,
+          "tf32": false,
+          "trainer_sha256": "df9198d52900d6d57d42aed11235670bb14731b5d3d9466ad2b4e128c9188800",
+          "added_force_factor": 1.0,
+          "driver_sha256": "a7817fa0e1b7c442f2a14326564d55bfdacec3080ee5c072e721877b9ffb9147"
+        },
+        "model_sha256": "5f16acf5712051e6579ba6d28b1499d0ebdaaa8b1166ee98f194031ebd97936c",
+        "trace_sha256": "7a6dc8830cc8bcde34924921d21bf0cf107f46fc390f3ca60037e9916a123469",
+        "fit_seconds_this_attempt": 3400.897554965224,
+        "wall_seconds_this_attempt": 3404.8011543280445
+      },
+      "scoring_receipt": {
+        "seed": 43,
+        "models": {
+          "D0-Continuation": "continuation"
+        },
+        "paths": 62,
+        "families": 42,
+        "reference_sha256": "e211dc4a88fe5739218d6b1e47404624225c5a0d787f4dcce3ef61a5574087c4",
+        "panel_sha256": "533d2ce16c7c51ccb19b5c9fa45661b4deeb421a33306899dfc496d16d551936",
+        "inference_precision": "float64",
+        "mae_meV": {
+          "D0-Continuation": 121.91794550397927
+        },
+        "gains": {},
+        "inference_scope": "Fixed archived DFT geometry. Family bootstrap conditional on this seed."
+      }
+    },
+    {
+      "budget": 2,
+      "seed": 29,
+      "method": "D0-Continuation",
+      "receipt": {
+        "identity": {
+          "arm": "continuation",
+          "seed": 29,
+          "device": "cpu",
+          "hardware": "x86_64",
+          "threads": 2,
+          "dtype": "float32",
+          "steps": 760,
+          "trial_sha256": "ed9565d9fd383859e7bd2625f0bb6a04360e770d36c347e1a29059dd5693ff73",
+          "base_sha256": "6bfd1a816609771b8a5124b6e3000262eb5258969b6756243997b8d632126862",
+          "schedule_sha256": "77864d2efc080f558c42340afe048b33077775432f2c57a6fc35291888bcd57e",
+          "software": {
+            "torch": "2.12.1+cu130",
+            "mace-torch": "0.3.14",
+            "ase": "3.29.0",
+            "numpy": "2.4.4",
+            "matscipy": "1.2.0"
+          },
+          "deterministic": true,
+          "tf32": false,
+          "trainer_sha256": "df9198d52900d6d57d42aed11235670bb14731b5d3d9466ad2b4e128c9188800",
+          "added_force_factor": 1.0,
+          "driver_sha256": "a7817fa0e1b7c442f2a14326564d55bfdacec3080ee5c072e721877b9ffb9147"
+        },
+        "model_sha256": "babc72f258651bbda8bf11bfa0f6e6e973119d35671e7d1cfdc2f10431548a10",
+        "trace_sha256": "ecf5a750c4b54fdbee4c0f4b05db6a5a1e517603cdd3d86844e9b227b16058ae",
+        "fit_seconds_this_attempt": 3450.476355162915,
+        "wall_seconds_this_attempt": 3454.354316970799
+      },
+      "scoring_receipt": {
+        "seed": 29,
+        "models": {
+          "D0-Continuation": "continuation"
+        },
+        "paths": 62,
+        "families": 42,
+        "reference_sha256": "e211dc4a88fe5739218d6b1e47404624225c5a0d787f4dcce3ef61a5574087c4",
+        "panel_sha256": "533d2ce16c7c51ccb19b5c9fa45661b4deeb421a33306899dfc496d16d551936",
+        "inference_precision": "float64",
+        "mae_meV": {
+          "D0-Continuation": 123.1798725790935
+        },
+        "gains": {},
+        "inference_scope": "Fixed archived DFT geometry. Family bootstrap conditional on this seed."
+      }
+    },
+    {
+      "budget": 2,
+      "seed": 29,
+      "method": "Path-Downweight",
+      "receipt": {
+        "identity": {
+          "arm": "path1",
+          "seed": 29,
+          "device": "cpu",
+          "hardware": "x86_64",
+          "threads": 2,
+          "dtype": "float32",
+          "steps": 760,
+          "trial_sha256": "a8869e964d6f9076c92070355759a9bcc441ce46fa00a8685e826c70b840dd08",
+          "base_sha256": "6bfd1a816609771b8a5124b6e3000262eb5258969b6756243997b8d632126862",
+          "schedule_sha256": "652cb468a118f7b22f98bd58bfeec9f46a7edee6553327a632c093d08c066e44",
+          "software": {
+            "torch": "2.12.1+cu130",
+            "mace-torch": "0.3.14",
+            "ase": "3.29.0",
+            "numpy": "2.4.4",
+            "matscipy": "1.2.0"
+          },
+          "deterministic": true,
+          "tf32": false,
+          "trainer_sha256": "df9198d52900d6d57d42aed11235670bb14731b5d3d9466ad2b4e128c9188800",
+          "added_force_factor": 0.5,
+          "driver_sha256": "a7817fa0e1b7c442f2a14326564d55bfdacec3080ee5c072e721877b9ffb9147"
+        },
+        "model_sha256": "f243c85acb7ec98c38f6a8a4f7469c07d3a8b3246ec1f6882cd30aab66956105",
+        "trace_sha256": "0aa2b6d1e8bf7205e82c98ecb71205aa469c81a69fe97adc7160890dfa660f8b",
+        "fit_seconds_this_attempt": 3421.703172191046,
+        "wall_seconds_this_attempt": 3425.782519184053
+      },
+      "scoring_receipt": {
+        "seed": 29,
+        "models": {
+          "Path-Downweight": "path1"
+        },
+        "paths": 62,
+        "families": 42,
+        "reference_sha256": "e211dc4a88fe5739218d6b1e47404624225c5a0d787f4dcce3ef61a5574087c4",
+        "panel_sha256": "533d2ce16c7c51ccb19b5c9fa45661b4deeb421a33306899dfc496d16d551936",
+        "inference_precision": "float64",
+        "mae_meV": {
+          "Path-Downweight": 123.65179593557862
+        },
+        "gains": {},
+        "inference_scope": "Fixed archived DFT geometry. Family bootstrap conditional on this seed."
+      }
+    },
+    {
+      "budget": 2,
+      "seed": 29,
+      "method": "Path-Energy",
+      "receipt": {
+        "identity": {
+          "arm": "path1",
+          "seed": 29,
+          "device": "cpu",
+          "hardware": "x86_64",
+          "threads": 2,
+          "dtype": "float32",
+          "steps": 760,
+          "trial_sha256": "a8869e964d6f9076c92070355759a9bcc441ce46fa00a8685e826c70b840dd08",
+          "base_sha256": "6bfd1a816609771b8a5124b6e3000262eb5258969b6756243997b8d632126862",
+          "schedule_sha256": "652cb468a118f7b22f98bd58bfeec9f46a7edee6553327a632c093d08c066e44",
+          "software": {
+            "torch": "2.12.1+cu130",
+            "mace-torch": "0.3.14",
+            "ase": "3.29.0",
+            "numpy": "2.4.4",
+            "matscipy": "1.2.0"
+          },
+          "deterministic": true,
+          "tf32": false,
+          "trainer_sha256": "df9198d52900d6d57d42aed11235670bb14731b5d3d9466ad2b4e128c9188800",
+          "added_force_factor": 0.0,
+          "driver_sha256": "a7817fa0e1b7c442f2a14326564d55bfdacec3080ee5c072e721877b9ffb9147"
+        },
+        "model_sha256": "43f2f863fe34e7ed9c6ee7afac17fba5796f8353796dd02a832356c0a79cbfa4",
+        "trace_sha256": "157bd92c3a0f8421ef61c73343368ebd441f1888811f9df5c29ad15fc72b6ff6",
+        "fit_seconds_this_attempt": 3441.5358269838616,
+        "wall_seconds_this_attempt": 3445.5031002578326
+      },
+      "scoring_receipt": {
+        "seed": 29,
+        "models": {
+          "Path-Energy": "path1"
+        },
+        "paths": 62,
+        "families": 42,
+        "reference_sha256": "e211dc4a88fe5739218d6b1e47404624225c5a0d787f4dcce3ef61a5574087c4",
+        "panel_sha256": "533d2ce16c7c51ccb19b5c9fa45661b4deeb421a33306899dfc496d16d551936",
+        "inference_precision": "float64",
+        "mae_meV": {
+          "Path-Energy": 122.71364036956224
+        },
+        "gains": {},
+        "inference_scope": "Fixed archived DFT geometry. Family bootstrap conditional on this seed."
+      }
+    },
+    {
+      "budget": 2,
+      "seed": 43,
+      "method": "D0-Continuation",
+      "receipt": {
+        "identity": {
+          "arm": "continuation",
+          "seed": 43,
+          "device": "cpu",
+          "hardware": "x86_64",
+          "threads": 2,
+          "dtype": "float32",
+          "steps": 760,
+          "trial_sha256": "ed9565d9fd383859e7bd2625f0bb6a04360e770d36c347e1a29059dd5693ff73",
+          "base_sha256": "6bfd1a816609771b8a5124b6e3000262eb5258969b6756243997b8d632126862",
+          "schedule_sha256": "ca386c1b01f81bd16049a992f1c1949f4df4db1fb45b17c8be1e425f711fa983",
+          "software": {
+            "torch": "2.12.1+cu130",
+            "mace-torch": "0.3.14",
+            "ase": "3.29.0",
+            "numpy": "2.4.4",
+            "matscipy": "1.2.0"
+          },
+          "deterministic": true,
+          "tf32": false,
+          "trainer_sha256": "df9198d52900d6d57d42aed11235670bb14731b5d3d9466ad2b4e128c9188800",
+          "added_force_factor": 1.0,
+          "driver_sha256": "a7817fa0e1b7c442f2a14326564d55bfdacec3080ee5c072e721877b9ffb9147"
+        },
+        "model_sha256": "6e62826d35ba0e12106116005e046ed1541fe5a491619cfcadc1409ce48de99f",
+        "trace_sha256": "06f9fd34964d8927a648dffe1ed6304fb834b142cc422b928d29ba2341ca73d2",
+        "fit_seconds_this_attempt": 3516.1589194498956,
+        "wall_seconds_this_attempt": 3519.943485296797
+      },
+      "scoring_receipt": {
+        "seed": 43,
+        "models": {
+          "D0-Continuation": "continuation"
+        },
+        "paths": 62,
+        "families": 42,
+        "reference_sha256": "e211dc4a88fe5739218d6b1e47404624225c5a0d787f4dcce3ef61a5574087c4",
+        "panel_sha256": "533d2ce16c7c51ccb19b5c9fa45661b4deeb421a33306899dfc496d16d551936",
+        "inference_precision": "float64",
+        "mae_meV": {
+          "D0-Continuation": 122.20749453341965
+        },
+        "gains": {},
+        "inference_scope": "Fixed archived DFT geometry. Family bootstrap conditional on this seed."
+      }
+    },
+    {
+      "budget": 2,
+      "seed": 43,
+      "method": "Path-Downweight",
+      "receipt": {
+        "identity": {
+          "arm": "path1",
+          "seed": 43,
+          "device": "cpu",
+          "hardware": "x86_64",
+          "threads": 2,
+          "dtype": "float32",
+          "steps": 760,
+          "trial_sha256": "a8869e964d6f9076c92070355759a9bcc441ce46fa00a8685e826c70b840dd08",
+          "base_sha256": "6bfd1a816609771b8a5124b6e3000262eb5258969b6756243997b8d632126862",
+          "schedule_sha256": "e923b2b83d95ccd46e31ce41dafff4921c8549bd1be7486461b1e79116c80174",
+          "software": {
+            "torch": "2.12.1+cu130",
+            "mace-torch": "0.3.14",
+            "ase": "3.29.0",
+            "numpy": "2.4.4",
+            "matscipy": "1.2.0"
+          },
+          "deterministic": true,
+          "tf32": false,
+          "trainer_sha256": "df9198d52900d6d57d42aed11235670bb14731b5d3d9466ad2b4e128c9188800",
+          "added_force_factor": 0.5,
+          "driver_sha256": "a7817fa0e1b7c442f2a14326564d55bfdacec3080ee5c072e721877b9ffb9147"
+        },
+        "model_sha256": "45ac7109ad3763330c4a5cc04245d053615bcbb6e1244fa8b1dc91d6eb272227",
+        "trace_sha256": "e57553a6dffc4733f7a7ab59da1f863f53b77de04ef1691449079b3fa608e7a0",
+        "fit_seconds_this_attempt": 3468.4643018990755,
+        "wall_seconds_this_attempt": 3472.365667041857
+      },
+      "scoring_receipt": {
+        "seed": 43,
+        "models": {
+          "Path-Downweight": "path1"
+        },
+        "paths": 62,
+        "families": 42,
+        "reference_sha256": "e211dc4a88fe5739218d6b1e47404624225c5a0d787f4dcce3ef61a5574087c4",
+        "panel_sha256": "533d2ce16c7c51ccb19b5c9fa45661b4deeb421a33306899dfc496d16d551936",
+        "inference_precision": "float64",
+        "mae_meV": {
+          "Path-Downweight": 123.0853396824223
+        },
+        "gains": {},
+        "inference_scope": "Fixed archived DFT geometry. Family bootstrap conditional on this seed."
+      }
+    },
+    {
+      "budget": 2,
+      "seed": 43,
+      "method": "Path-Energy",
+      "receipt": {
+        "identity": {
+          "arm": "path1",
+          "seed": 43,
+          "device": "cpu",
+          "hardware": "x86_64",
+          "threads": 2,
+          "dtype": "float32",
+          "steps": 760,
+          "trial_sha256": "a8869e964d6f9076c92070355759a9bcc441ce46fa00a8685e826c70b840dd08",
+          "base_sha256": "6bfd1a816609771b8a5124b6e3000262eb5258969b6756243997b8d632126862",
+          "schedule_sha256": "e923b2b83d95ccd46e31ce41dafff4921c8549bd1be7486461b1e79116c80174",
+          "software": {
+            "torch": "2.12.1+cu130",
+            "mace-torch": "0.3.14",
+            "ase": "3.29.0",
+            "numpy": "2.4.4",
+            "matscipy": "1.2.0"
+          },
+          "deterministic": true,
+          "tf32": false,
+          "trainer_sha256": "df9198d52900d6d57d42aed11235670bb14731b5d3d9466ad2b4e128c9188800",
+          "added_force_factor": 0.0,
+          "driver_sha256": "a7817fa0e1b7c442f2a14326564d55bfdacec3080ee5c072e721877b9ffb9147"
+        },
+        "model_sha256": "fa3c5fad236721e41b98af34565111286f3c323ec4ff1b35657c430f05eea2cb",
+        "trace_sha256": "4b829f032b1754fdf8acf82e402407536078965d1fd6adc287e75da6d527d40a",
+        "fit_seconds_this_attempt": 3507.038833623752,
+        "wall_seconds_this_attempt": 3510.992651890032
+      },
+      "scoring_receipt": {
+        "seed": 43,
+        "models": {
+          "Path-Energy": "path1"
+        },
+        "paths": 62,
+        "families": 42,
+        "reference_sha256": "e211dc4a88fe5739218d6b1e47404624225c5a0d787f4dcce3ef61a5574087c4",
+        "panel_sha256": "533d2ce16c7c51ccb19b5c9fa45661b4deeb421a33306899dfc496d16d551936",
+        "inference_precision": "float64",
+        "mae_meV": {
+          "Path-Energy": 121.99624443822943
+        },
+        "gains": {},
+        "inference_scope": "Fixed archived DFT geometry. Family bootstrap conditional on this seed."
+      }
+    }
+  ],
+  "force_control_models": [
+    {
+      "budget": 1,
+      "seed": 29,
+      "method": "Path-Downweight",
+      "receipt": {
+        "identity": {
+          "arm": "path4",
+          "seed": 29,
+          "device": "cpu",
+          "hardware": "x86_64",
+          "threads": 2,
+          "dtype": "float32",
+          "steps": 735,
+          "trial_sha256": "9afb4698bad2a5efbc03b51d939682dcdfee6e8e405c5f423b7c4e1cabf67e0d",
+          "base_sha256": "6bfd1a816609771b8a5124b6e3000262eb5258969b6756243997b8d632126862",
+          "schedule_sha256": "193f33ddad20b6c7bba595b9f7fe965c8ab17683b4e0d8e60bdfa8f239926703",
+          "software": {
+            "torch": "2.12.1+cu130",
+            "mace-torch": "0.3.14",
+            "ase": "3.29.0",
+            "numpy": "2.4.4",
+            "matscipy": "1.2.0"
+          },
+          "deterministic": true,
+          "tf32": false,
+          "trainer_sha256": "df9198d52900d6d57d42aed11235670bb14731b5d3d9466ad2b4e128c9188800",
+          "added_force_factor": 0.5,
+          "driver_sha256": "527ba52a565063746df4a1aef32f49431667b23cdf44a4631a491e1ec6291994"
+        },
+        "model_sha256": "445917fb69e3b461afdfc168ce6facbde10f5286b1ca1544516ad97f76c05c62",
+        "trace_sha256": "04cf032e014dbc492a763f067be67d8237e25916389b15a8e8ec35c96c928fcf",
+        "fit_seconds_this_attempt": 3193.670909676235,
+        "wall_seconds_this_attempt": 3197.5370546546765
+      },
+      "scoring_receipt": {
+        "seed": 29,
+        "models": {
+          "Path-Downweight": "path4"
+        },
+        "paths": 62,
+        "families": 42,
+        "reference_sha256": "e211dc4a88fe5739218d6b1e47404624225c5a0d787f4dcce3ef61a5574087c4",
+        "panel_sha256": "533d2ce16c7c51ccb19b5c9fa45661b4deeb421a33306899dfc496d16d551936",
+        "inference_precision": "float64",
+        "mae_meV": {
+          "Path-Downweight": 122.19428339359968
+        },
+        "gains": {},
+        "inference_scope": "Fixed archived DFT geometry. Family bootstrap conditional on this seed."
+      }
+    },
+    {
+      "budget": 1,
+      "seed": 29,
+      "method": "Path-Energy",
+      "receipt": {
+        "identity": {
+          "arm": "path4",
+          "seed": 29,
+          "device": "cpu",
+          "hardware": "x86_64",
+          "threads": 2,
+          "dtype": "float32",
+          "steps": 735,
+          "trial_sha256": "9afb4698bad2a5efbc03b51d939682dcdfee6e8e405c5f423b7c4e1cabf67e0d",
+          "base_sha256": "6bfd1a816609771b8a5124b6e3000262eb5258969b6756243997b8d632126862",
+          "schedule_sha256": "193f33ddad20b6c7bba595b9f7fe965c8ab17683b4e0d8e60bdfa8f239926703",
+          "software": {
+            "torch": "2.12.1+cu130",
+            "mace-torch": "0.3.14",
+            "ase": "3.29.0",
+            "numpy": "2.4.4",
+            "matscipy": "1.2.0"
+          },
+          "deterministic": true,
+          "tf32": false,
+          "trainer_sha256": "df9198d52900d6d57d42aed11235670bb14731b5d3d9466ad2b4e128c9188800",
+          "added_force_factor": 0.0,
+          "driver_sha256": "527ba52a565063746df4a1aef32f49431667b23cdf44a4631a491e1ec6291994"
+        },
+        "model_sha256": "edb2c623f03dcaaf928e7c591a437bb5a8431c1f5b5f742c156480c81950a22e",
+        "trace_sha256": "f6d7db78ee68a3b7ef4ae60e4a9317390efa99c23342f65c19c5238078bdb544",
+        "fit_seconds_this_attempt": 3005.844751191791,
+        "wall_seconds_this_attempt": 3009.719651686959
+      },
+      "scoring_receipt": {
+        "seed": 29,
+        "models": {
+          "Path-Energy": "path4"
+        },
+        "paths": 62,
+        "families": 42,
+        "reference_sha256": "e211dc4a88fe5739218d6b1e47404624225c5a0d787f4dcce3ef61a5574087c4",
+        "panel_sha256": "533d2ce16c7c51ccb19b5c9fa45661b4deeb421a33306899dfc496d16d551936",
+        "inference_precision": "float64",
+        "mae_meV": {
+          "Path-Energy": 122.23505570738676
+        },
+        "gains": {},
+        "inference_scope": "Fixed archived DFT geometry. Family bootstrap conditional on this seed."
+      }
+    },
+    {
+      "budget": 1,
+      "seed": 29,
+      "method": "Replay-Energy",
+      "receipt": {
+        "identity": {
+          "arm": "replay",
+          "seed": 29,
+          "device": "cpu",
+          "hardware": "x86_64",
+          "threads": 2,
+          "dtype": "float32",
+          "steps": 735,
+          "trial_sha256": "9afb4698bad2a5efbc03b51d939682dcdfee6e8e405c5f423b7c4e1cabf67e0d",
+          "base_sha256": "6bfd1a816609771b8a5124b6e3000262eb5258969b6756243997b8d632126862",
+          "schedule_sha256": "442d1be6b3c0d382e2128f5c265cd9185bd304c5c58cfd2b36c86e1132162a64",
+          "software": {
+            "torch": "2.12.1+cu130",
+            "mace-torch": "0.3.14",
+            "ase": "3.29.0",
+            "numpy": "2.4.4",
+            "matscipy": "1.2.0"
+          },
+          "deterministic": true,
+          "tf32": false,
+          "trainer_sha256": "df9198d52900d6d57d42aed11235670bb14731b5d3d9466ad2b4e128c9188800",
+          "added_force_factor": 0.0,
+          "driver_sha256": "527ba52a565063746df4a1aef32f49431667b23cdf44a4631a491e1ec6291994",
+          "replay_force_steps": [
+            15,
+            44,
+            74,
+            103,
+            132,
+            162,
+            191,
+            221,
+            250,
+            279,
+            309,
+            338,
+            368,
+            397,
+            426,
+            456,
+            485,
+            515,
+            544,
+            573,
+            603,
+            632,
+            662,
+            691,
+            720
+          ]
+        },
+        "model_sha256": "097c169a939aad7082e1c4e828f584228e19640518534bd805ef2634e7d6db09",
+        "trace_sha256": "705af94274a8546305d203d9756831c19bdd3c9772a14bbb0b3bb2e125c3ca41",
+        "fit_seconds_this_attempt": 3023.381111869123,
+        "wall_seconds_this_attempt": 3027.25677143503
+      },
+      "scoring_receipt": {
+        "seed": 29,
+        "models": {
+          "Replay-Energy": "replay"
+        },
+        "paths": 62,
+        "families": 42,
+        "reference_sha256": "e211dc4a88fe5739218d6b1e47404624225c5a0d787f4dcce3ef61a5574087c4",
+        "panel_sha256": "533d2ce16c7c51ccb19b5c9fa45661b4deeb421a33306899dfc496d16d551936",
+        "inference_precision": "float64",
+        "mae_meV": {
+          "Replay-Energy": 122.21464966112208
+        },
+        "gains": {},
+        "inference_scope": "Fixed archived DFT geometry. Family bootstrap conditional on this seed."
+      }
+    },
+    {
+      "budget": 1,
+      "seed": 43,
+      "method": "Path-Downweight",
+      "receipt": {
+        "identity": {
+          "arm": "path4",
+          "seed": 43,
+          "device": "cpu",
+          "hardware": "x86_64",
+          "threads": 2,
+          "dtype": "float32",
+          "steps": 735,
+          "trial_sha256": "9afb4698bad2a5efbc03b51d939682dcdfee6e8e405c5f423b7c4e1cabf67e0d",
+          "base_sha256": "6bfd1a816609771b8a5124b6e3000262eb5258969b6756243997b8d632126862",
+          "schedule_sha256": "7e9ea0013efa29325e2a932cb346f5053f0185955c9e7206ac5913d18a71c03b",
+          "software": {
+            "torch": "2.12.1+cu130",
+            "mace-torch": "0.3.14",
+            "ase": "3.29.0",
+            "numpy": "2.4.4",
+            "matscipy": "1.2.0"
+          },
+          "deterministic": true,
+          "tf32": false,
+          "trainer_sha256": "df9198d52900d6d57d42aed11235670bb14731b5d3d9466ad2b4e128c9188800",
+          "added_force_factor": 0.5,
+          "driver_sha256": "527ba52a565063746df4a1aef32f49431667b23cdf44a4631a491e1ec6291994"
+        },
+        "model_sha256": "0f385d950dcdae981d02f6981deed6afda4c541246ff5f49c20b907a4f62bb5a",
+        "trace_sha256": "947963c5b4ea3a4afc96f543a5955c4a7de4156f138af5626724db00534cdbfd",
+        "fit_seconds_this_attempt": 3140.443043436855,
+        "wall_seconds_this_attempt": 3144.309435839765
+      },
+      "scoring_receipt": {
+        "seed": 43,
+        "models": {
+          "Path-Downweight": "path4"
+        },
+        "paths": 62,
+        "families": 42,
+        "reference_sha256": "e211dc4a88fe5739218d6b1e47404624225c5a0d787f4dcce3ef61a5574087c4",
+        "panel_sha256": "533d2ce16c7c51ccb19b5c9fa45661b4deeb421a33306899dfc496d16d551936",
+        "inference_precision": "float64",
+        "mae_meV": {
+          "Path-Downweight": 121.8569693101111
+        },
+        "gains": {},
+        "inference_scope": "Fixed archived DFT geometry. Family bootstrap conditional on this seed."
+      }
+    },
+    {
+      "budget": 1,
+      "seed": 43,
+      "method": "Path-Energy",
+      "receipt": {
+        "identity": {
+          "arm": "path4",
+          "seed": 43,
+          "device": "cpu",
+          "hardware": "x86_64",
+          "threads": 2,
+          "dtype": "float32",
+          "steps": 735,
+          "trial_sha256": "9afb4698bad2a5efbc03b51d939682dcdfee6e8e405c5f423b7c4e1cabf67e0d",
+          "base_sha256": "6bfd1a816609771b8a5124b6e3000262eb5258969b6756243997b8d632126862",
+          "schedule_sha256": "7e9ea0013efa29325e2a932cb346f5053f0185955c9e7206ac5913d18a71c03b",
+          "software": {
+            "torch": "2.12.1+cu130",
+            "mace-torch": "0.3.14",
+            "ase": "3.29.0",
+            "numpy": "2.4.4",
+            "matscipy": "1.2.0"
+          },
+          "deterministic": true,
+          "tf32": false,
+          "trainer_sha256": "df9198d52900d6d57d42aed11235670bb14731b5d3d9466ad2b4e128c9188800",
+          "added_force_factor": 0.0,
+          "driver_sha256": "527ba52a565063746df4a1aef32f49431667b23cdf44a4631a491e1ec6291994"
+        },
+        "model_sha256": "af2366cc20ad33c1280b2688c19517ae6cb24c22f0b107b5751410ad70d676b4",
+        "trace_sha256": "3adf8e6276657b9066b9c0024fc31e6b9f099ff99711bb7466cf79c671d4380d",
+        "fit_seconds_this_attempt": 3142.529532195069,
+        "wall_seconds_this_attempt": 3146.4359159315936
+      },
+      "scoring_receipt": {
+        "seed": 43,
+        "models": {
+          "Path-Energy": "path4"
+        },
+        "paths": 62,
+        "families": 42,
+        "reference_sha256": "e211dc4a88fe5739218d6b1e47404624225c5a0d787f4dcce3ef61a5574087c4",
+        "panel_sha256": "533d2ce16c7c51ccb19b5c9fa45661b4deeb421a33306899dfc496d16d551936",
+        "inference_precision": "float64",
+        "mae_meV": {
+          "Path-Energy": 121.84067780658832
+        },
+        "gains": {},
+        "inference_scope": "Fixed archived DFT geometry. Family bootstrap conditional on this seed."
+      }
+    },
+    {
+      "budget": 1,
+      "seed": 43,
+      "method": "Replay-Energy",
+      "receipt": {
+        "identity": {
+          "arm": "replay",
+          "seed": 43,
+          "device": "cpu",
+          "hardware": "x86_64",
+          "threads": 2,
+          "dtype": "float32",
+          "steps": 735,
+          "trial_sha256": "9afb4698bad2a5efbc03b51d939682dcdfee6e8e405c5f423b7c4e1cabf67e0d",
+          "base_sha256": "6bfd1a816609771b8a5124b6e3000262eb5258969b6756243997b8d632126862",
+          "schedule_sha256": "00a9a47a78941170cb5f1516194ce8b8530f3fa1df4a83049c1bd326a2fa6c1e",
+          "software": {
+            "torch": "2.12.1+cu130",
+            "mace-torch": "0.3.14",
+            "ase": "3.29.0",
+            "numpy": "2.4.4",
+            "matscipy": "1.2.0"
+          },
+          "deterministic": true,
+          "tf32": false,
+          "trainer_sha256": "df9198d52900d6d57d42aed11235670bb14731b5d3d9466ad2b4e128c9188800",
+          "added_force_factor": 0.0,
+          "driver_sha256": "527ba52a565063746df4a1aef32f49431667b23cdf44a4631a491e1ec6291994",
+          "replay_force_steps": [
+            15,
+            44,
+            74,
+            103,
+            132,
+            162,
+            191,
+            221,
+            250,
+            279,
+            309,
+            338,
+            368,
+            397,
+            426,
+            456,
+            485,
+            515,
+            544,
+            573,
+            603,
+            632,
+            662,
+            691,
+            720
+          ]
+        },
+        "model_sha256": "4052ad517761330cb9e0e602da458e11c675353b4ccf128dac8ac2c1e53854ba",
+        "trace_sha256": "9cfbf7dd281dad7b2ecb7122e6a304a337a53c72809c4154aeaa6a3dc5216373",
+        "fit_seconds_this_attempt": 3248.5351658989675,
+        "wall_seconds_this_attempt": 3252.4303329461254
+      },
+      "scoring_receipt": {
+        "seed": 43,
+        "models": {
+          "Replay-Energy": "replay"
+        },
+        "paths": 62,
+        "families": 42,
+        "reference_sha256": "e211dc4a88fe5739218d6b1e47404624225c5a0d787f4dcce3ef61a5574087c4",
+        "panel_sha256": "533d2ce16c7c51ccb19b5c9fa45661b4deeb421a33306899dfc496d16d551936",
+        "inference_precision": "float64",
+        "mae_meV": {
+          "Replay-Energy": 121.81556146316332
+        },
+        "gains": {},
+        "inference_scope": "Fixed archived DFT geometry. Family bootstrap conditional on this seed."
+      }
+    },
+    {
+      "budget": 2,
+      "seed": 29,
+      "method": "Replay-Energy",
+      "receipt": {
+        "identity": {
+          "arm": "replay",
+          "seed": 29,
+          "device": "cpu",
+          "hardware": "x86_64",
+          "threads": 2,
+          "dtype": "float32",
+          "steps": 760,
+          "trial_sha256": "ed9565d9fd383859e7bd2625f0bb6a04360e770d36c347e1a29059dd5693ff73",
+          "base_sha256": "6bfd1a816609771b8a5124b6e3000262eb5258969b6756243997b8d632126862",
+          "schedule_sha256": "663e7299f8f071595b697733dcb96e085c46b2dcf0364f9c4661f7b78bc557dc",
+          "software": {
+            "torch": "2.12.1+cu130",
+            "mace-torch": "0.3.14",
+            "ase": "3.29.0",
+            "numpy": "2.4.4",
+            "matscipy": "1.2.0"
+          },
+          "deterministic": true,
+          "tf32": false,
+          "trainer_sha256": "df9198d52900d6d57d42aed11235670bb14731b5d3d9466ad2b4e128c9188800",
+          "added_force_factor": 0.0,
+          "driver_sha256": "527ba52a565063746df4a1aef32f49431667b23cdf44a4631a491e1ec6291994",
+          "replay_force_steps": [
+            8,
+            23,
+            38,
+            53,
+            68,
+            84,
+            99,
+            114,
+            129,
+            144,
+            160,
+            175,
+            190,
+            205,
+            220,
+            236,
+            251,
+            266,
+            281,
+            296,
+            312,
+            327,
+            342,
+            357,
+            372,
+            388,
+            403,
+            418,
+            433,
+            448,
+            464,
+            479,
+            494,
+            509,
+            524,
+            540,
+            555,
+            570,
+            585,
+            600,
+            616,
+            631,
+            646,
+            661,
+            676,
+            692,
+            707,
+            722,
+            737,
+            752
+          ]
+        },
+        "model_sha256": "096b9d21150ea340e900eb03626417e9240c45e49f3b90f93876c6869a05ff9c",
+        "trace_sha256": "fc773a53851dfccc42057beaa6e263bd358778045211aa6e9775b37c23b40923",
+        "fit_seconds_this_attempt": 3410.6190461013466,
+        "wall_seconds_this_attempt": 3414.5945640043356
+      },
+      "scoring_receipt": {
+        "seed": 29,
+        "models": {
+          "Replay-Energy": "replay"
+        },
+        "paths": 62,
+        "families": 42,
+        "reference_sha256": "e211dc4a88fe5739218d6b1e47404624225c5a0d787f4dcce3ef61a5574087c4",
+        "panel_sha256": "533d2ce16c7c51ccb19b5c9fa45661b4deeb421a33306899dfc496d16d551936",
+        "inference_precision": "float64",
+        "mae_meV": {
+          "Replay-Energy": 122.84171548079034
+        },
+        "gains": {},
+        "inference_scope": "Fixed archived DFT geometry. Family bootstrap conditional on this seed."
+      }
+    },
+    {
+      "budget": 2,
+      "seed": 43,
+      "method": "Replay-Energy",
+      "receipt": {
+        "identity": {
+          "arm": "replay",
+          "seed": 43,
+          "device": "cpu",
+          "hardware": "x86_64",
+          "threads": 2,
+          "dtype": "float32",
+          "steps": 760,
+          "trial_sha256": "ed9565d9fd383859e7bd2625f0bb6a04360e770d36c347e1a29059dd5693ff73",
+          "base_sha256": "6bfd1a816609771b8a5124b6e3000262eb5258969b6756243997b8d632126862",
+          "schedule_sha256": "20ba11f4045349dd3f4abcdcaa08450de8d5e47f209b3818566881431cc49f75",
+          "software": {
+            "torch": "2.12.1+cu130",
+            "mace-torch": "0.3.14",
+            "ase": "3.29.0",
+            "numpy": "2.4.4",
+            "matscipy": "1.2.0"
+          },
+          "deterministic": true,
+          "tf32": false,
+          "trainer_sha256": "df9198d52900d6d57d42aed11235670bb14731b5d3d9466ad2b4e128c9188800",
+          "added_force_factor": 0.0,
+          "driver_sha256": "527ba52a565063746df4a1aef32f49431667b23cdf44a4631a491e1ec6291994",
+          "replay_force_steps": [
+            8,
+            23,
+            38,
+            53,
+            68,
+            84,
+            99,
+            114,
+            129,
+            144,
+            160,
+            175,
+            190,
+            205,
+            220,
+            236,
+            251,
+            266,
+            281,
+            296,
+            312,
+            327,
+            342,
+            357,
+            372,
+            388,
+            403,
+            418,
+            433,
+            448,
+            464,
+            479,
+            494,
+            509,
+            524,
+            540,
+            555,
+            570,
+            585,
+            600,
+            616,
+            631,
+            646,
+            661,
+            676,
+            692,
+            707,
+            722,
+            737,
+            752
+          ]
+        },
+        "model_sha256": "a17cc74a4b876226aa02ba7a7a25679cfb6aa35fcf57067989be44b91cec5712",
+        "trace_sha256": "6ef47904b258b68cd09492c1fc27ca7b2cacf5ddd6f73c38dc52177b867903b0",
+        "fit_seconds_this_attempt": 3404.0379487290047,
+        "wall_seconds_this_attempt": 3407.917324840091
+      },
+      "scoring_receipt": {
+        "seed": 43,
+        "models": {
+          "Replay-Energy": "replay"
+        },
+        "paths": 62,
+        "families": 42,
+        "reference_sha256": "e211dc4a88fe5739218d6b1e47404624225c5a0d787f4dcce3ef61a5574087c4",
+        "panel_sha256": "533d2ce16c7c51ccb19b5c9fa45661b4deeb421a33306899dfc496d16d551936",
+        "inference_precision": "float64",
+        "mae_meV": {
+          "Replay-Energy": 122.13869529709102
+        },
+        "gains": {},
+        "inference_scope": "Fixed archived DFT geometry. Family bootstrap conditional on this seed."
+      }
+    }
+  ],
+  "image_scores_recomputed": 6944,
+  "h4_contrasts_rechecked": 32,
+  "reference_sha256": "e211dc4a88fe5739218d6b1e47404624225c5a0d787f4dcce3ef61a5574087c4"
+}

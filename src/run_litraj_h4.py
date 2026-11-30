@@ -89,25 +89,47 @@ def run(args):
         raise ValueError("Base training bundle differs from H4 protocol")
     order = None
     coefficient = 1.0
-    if args.method == "D0-Continuation":
+    replay_force_steps = None
+    if args.method in ("D0-Continuation", "Replay-Energy"):
         if digest(args.bundle) != protocol["bundles_sha256"][str(args.budget)]:
             raise ValueError("Continuation is paired with the wrong Replay bundle")
         case = protocol["continuation"][f"{args.budget}:{args.seed}"]
         with ZipFile(args.bundle) as archive:
-            order = json.loads(archive.read("orders.json"))[str(args.seed)]["replay"]
-        for step, frame in zip(case["expected_insertion_steps"], case["continuation_second_frames"], strict=True):
-            order[step-1][1] = frame
-        if sha256(encoded(order)).hexdigest() != case["continuation_schedule_sha256"]:
-            raise ValueError("Continuation order changed")
-        args.arm = "continuation"
+            schedules = json.loads(archive.read("orders.json"))[str(args.seed)]
+        order = schedules["replay"]
+        if args.method == "Replay-Energy":
+            replay_force_steps = case["expected_insertion_steps"]
+            steps = set(replay_force_steps)
+            if (len(steps) != 25 * args.budget or sorted(steps) != replay_force_steps
+                    or not all(1 <= i <= len(order) and len(order[i-1]) == 2 for i in steps)
+                    or [batch for i, batch in enumerate(order, 1) if i not in steps] != schedules["pure"]):
+                raise ValueError("Replay force-mask slots do not restore the original D0 schedule")
+            coefficient = 0.0
+            args.arm = "replay"
+        else:
+            for step, frame in zip(case["expected_insertion_steps"], case["continuation_second_frames"], strict=True):
+                order[step-1][1] = frame
+            if sha256(encoded(order)).hexdigest() != case["continuation_schedule_sha256"]:
+                raise ValueError("Continuation order changed")
+            args.arm = "continuation"
     else:
-        if args.budget != 2 or digest(args.bundle) != args.hybrid_sha256:
-            raise ValueError("The force contrast requires the archived two-path Hybrid bundle")
-        args.arm = "path1"
+        if args.budget == 2:
+            if digest(args.bundle) != args.hybrid_sha256:
+                raise ValueError("The two-path force contrast requires the archived Hybrid bundle")
+            args.arm = "path1"
+        else:
+            if digest(args.bundle) != protocol["bundles_sha256"]["1"]:
+                raise ValueError("The single-path force contrast requires the archived single-path bundle")
+            with ZipFile(args.bundle) as archive:
+                assignments = json.loads(archive.read("plan.json"))["assignments"]
+            row = next(row for row in assignments if row["method"] == "BVSE")
+            if row["path_ids"] != "mp-27417_0_1_0_0_0":
+                raise ValueError("The single-path control uses the frozen BVSE candidate")
+            args.arm = row["arm"]
         coefficient = protocol["force_factors"].get(args.method, 1.0)
         if protocol["force_factors"] != FORCE_FACTORS:
             raise ValueError("The force coefficients differ from the protocol")
-    args.hybrid = args.method != "D0-Continuation"
+    args.hybrid = args.method not in ("D0-Continuation", "Replay-Energy")
     args.include_baselines = args.pure_control = False
     args.device = "cpu"
     if args.action == "score":
@@ -115,7 +137,8 @@ def run(args):
     else:
         benchmark = json.loads(args.matched_done.read_bytes())["identity"]
         result = train(args, order_override=order, added_force_factor=coefficient,
-                       preflight=args.action == "preflight", paired_runtime=benchmark)
+                       preflight=args.action == "preflight", paired_runtime=benchmark,
+                       replay_force_steps=replay_force_steps)
         if result:
             print(json.dumps(result), flush=True)
 
@@ -195,7 +218,8 @@ def main():
         for name in ("protocol", "base", "bundle", "receipt", "output"):
             cmd.add_argument(name, type=Path)
         cmd.add_argument("--seed", required=True, type=int, choices=SEEDS)
-        cmd.add_argument("--method", required=True, choices=("D0-Continuation", "Path-Full", *FORCE_FACTORS))
+        cmd.add_argument("--method", required=True,
+                         choices=("D0-Continuation", "Path-Full", "Replay-Energy", *FORCE_FACTORS))
         cmd.add_argument("--budget", required=True, type=int, choices=(1, 2))
         cmd.add_argument("--threads", default=2, type=int)
         cmd.add_argument("--hybrid-sha256", default="a8869e964d6f9076c92070355759a9bcc441ce46fa00a8685e826c70b840dd08")
