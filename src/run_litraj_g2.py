@@ -19,7 +19,21 @@ from run_litraj_g1 import (
 )
 
 
-def prepare(args):
+def update_once(model, graphs, size, replay, config, seed, checkpoint, companion, frame, kind):
+    order = [companion, frame]
+    if kind == "Energy":
+        graphs = dict(graphs)
+        graphs[size] = deepcopy(graphs[frame])
+        graphs[size].forces_weight.zero_()
+        order = [companion, size]
+        size += 1
+    step = len(checkpoint["trace"])
+    updated, trace, *_ = fit(model, graphs, range(size), replay[:step] + [order], config,
+                             seed, "cpu", False, resume=deepcopy(checkpoint))
+    return updated, float(trace[-1]["gradient_norm"])
+
+
+def prepare(args, *, cross=None):
     os.environ.setdefault("TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD", "1")
     import torch
     from mace.calculators import MACECalculator
@@ -42,7 +56,7 @@ def prepare(args):
     images = {row["frame"]: row["index"] for row in protocol["images"]}
     if sorted(images) != list(range(1, 6)) or any(region[i]["path"] != protocol["path_id"] for i in images.values()):
         raise ValueError("Wrong fixed path image roster")
-    selected = {fixed["frame"]: fixed["path_frame"]} if args.smoke else images
+    selected = {fixed["frame"]: fixed["path_frame"]} if args.smoke or cross is not None else images
     anchors = {"late": late}
     early = protocol["anchors"]["early"]
 
@@ -68,6 +82,8 @@ def prepare(args):
         tolerance = dict(atol=1e-6, rtol=1e-4) if args.portable_cpu else {}
         replay_difference = verify_trace(recreated, history, **tolerance)
     args.output.mkdir(parents=True, exist_ok=True)
+    if cross is not None:
+        return cross(args, model, graphs, len(records), replay, config, anchors, fixed, replay_difference, torch)
     updates = []
     model_index = {}
     for stage, checkpoint in sorted(anchors.items()):
@@ -78,22 +94,12 @@ def prepare(args):
         for label, frame in arms:
             for kind in ("Full", "Energy"):
                 arm = f"{label}-{kind}"
-                order = [companion, frame]
-                batches = graphs
-                size = len(records)
-                if kind == "Energy":
-                    batches = dict(graphs)
-                    batches[size] = deepcopy(graphs[frame])
-                    batches[size].forces_weight.zero_()
-                    order = [companion, size]
-                    size += 1
-                updated, trace, *_ = fit(model, batches, range(size), replay[:step] + [order], config,
-                                         args.seed, "cpu", False, resume=deepcopy(checkpoint))
+                updated, norm = update_once(model, graphs, len(records), replay, config, args.seed, checkpoint,
+                                            companion, frame, kind)
                 trained = updated.state_dict()
                 torch.save(trained, args.output / f"{stage}_{arm}.pt")
                 displacement_sq = sum(float((p.detach().double()-checkpoint["model"][n].double()).square().sum())
                                       for n, p in updated.named_parameters())
-                norm = float(trace[-1]["gradient_norm"])
                 updates.append(dict(seed=args.seed, stage=stage, anchor_step=step, arm=arm, companion=companion,
                                     inserted_frame=frame, preclip_gradient_norm=norm,
                                     clip_coefficient=min(1.0, config["clip_norm"]/(norm+1e-6)),

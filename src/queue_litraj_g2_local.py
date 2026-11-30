@@ -1,4 +1,4 @@
-"""Validate a Windows CPU handoff and run both G2 seeds in parallel."""
+"""Run both seeds for G2 or the matched G3 extension on Windows CPU."""
 
 import argparse
 import csv
@@ -48,6 +48,9 @@ def run(args):
     bundle = args.offline / "combined_budget2"
     replay = args.offline / "trial_budget2"
     outcome = args.output
+    continuation = args.g2_results is not None
+    if continuation and not (args.g2_results / "progress.log").read_text().strip().endswith("complete"):
+        raise ValueError("G3 needs the completed local G2 reference")
     outcome.mkdir(parents=True, exist_ok=True)
     env = os.environ.copy()
     package_paths = [str(path) for path in (root / "src", *args.package_path)]
@@ -69,7 +72,8 @@ def run(args):
         bootstrap = ("import json,os,runpy,sys;"
                      "sys.path.extend(json.loads(os.environ['LITRAJ_G2_APPEND_PATHS']));"
                      "sys.argv=sys.argv[1:];runpy.run_path(sys.argv[0],run_name='__main__')")
-        command = [sys.executable, "-u", "-c", bootstrap, str(root / "src/run_litraj_g2.py"), action,
+        script = "run_litraj_g3.py" if continuation else "run_litraj_g2.py"
+        command = [sys.executable, "-u", "-c", bootstrap, str(root / "src" / script), action,
                    str(root / "results/phase_g2_litraj/frozen_batches.json"), str(args.base),
                    str(bundle / "trial_bundle.zip"), str(bundle / "smoke.json"),
                    str(replay / "trial_bundle.zip"), str(replay / "smoke.json"),
@@ -78,6 +82,8 @@ def run(args):
                    "--seed", str(seed), "--threads", str(args.threads), "--portable-cpu"]
         if smoke:
             command.append("--smoke")
+        if continuation:
+            command.extend(("--previous", str(args.g2_results)))
         log("smoke" if smoke else "full", action, "started", seed)
         with (destination / f"{action}.log").open("ab") as stream:
             return subprocess.Popen(command, cwd=root, env=env, stdout=stream, stderr=subprocess.STDOUT)
@@ -85,7 +91,7 @@ def run(args):
     success = False
     try:
         check = outcome / "smoke_comparison.json"
-        if not check.exists():
+        if not continuation and not check.exists():
             for action in ("probe", "score"):
                 if launch(action, 29, smoke=True).wait():
                     raise RuntimeError(f"Portable {action} smoke failed")
@@ -94,7 +100,7 @@ def run(args):
         for action in ("probe", "score"):
             children = [launch(action, seed) for seed in (29, 43)]
             if any([child.wait() for child in children]):
-                raise RuntimeError(f"G2 full {action} failed")
+                raise RuntimeError(f"Full {action} failed")
             log("full", action, "done for both seeds")
         success = True
     finally:
@@ -108,4 +114,5 @@ if __name__ == "__main__":
     parser.add_argument("--threads", type=int, default=4)
     parser.add_argument("--package-path", action="append", type=Path, default=[])
     parser.add_argument("--append-package-path", action="append", type=Path, default=[])
+    parser.add_argument("--g2-results", type=Path)
     run(parser.parse_args())
