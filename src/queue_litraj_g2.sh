@@ -34,6 +34,9 @@ flock -n 9
 trap 'rc=$?; printf "%s %s\n" "$(date -u +%FT%TZ)" "$rc" > "$here/final.status"; exit "$rc"' EXIT
 case "$mode" in
 smoke)
+    if [[ -s "$here/preflight.passed" && -s "$here/smoke/contrasts.csv" ]]; then
+        exit 0
+    fi
     probe probe 29 smoke
     probe score 29 smoke
     date -u +%FT%TZ > "$here/preflight.passed"
