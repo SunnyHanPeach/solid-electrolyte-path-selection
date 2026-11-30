@@ -1,0 +1,65 @@
+{
+  "seed": 43,
+  "models": {
+    "SOAP": "path3",
+    "SOAP+Activation": "path4",
+    "Replay": "replay",
+    "Pure_D0": "pure"
+  },
+  "paths": 62,
+  "families": 42,
+  "reference_sha256": "e211dc4a88fe5739218d6b1e47404624225c5a0d787f4dcce3ef61a5574087c4",
+  "panel_sha256": "533d2ce16c7c51ccb19b5c9fa45661b4deeb421a33306899dfc496d16d551936",
+  "inference_precision": "float64",
+  "mae_meV": {
+    "SOAP": 122.53766892655173,
+    "SOAP+Activation": 122.42678272283179,
+    "Replay": 122.73946842348971,
+    "Pure_D0": 121.74311896433773
+  },
+  "gains": {
+    "SOAP+Activation versus SOAP": {
+      "mean_meV": 0.11088620371994058,
+      "interval95_meV": [
+        -0.6915614359737026,
+        0.9355445731001768
+      ]
+    },
+    "SOAP+Activation versus Replay": {
+      "mean_meV": 0.31268570065792456,
+      "interval95_meV": [
+        -1.3579618145802348,
+        2.320403972996191
+      ]
+    },
+    "SOAP versus Replay": {
+      "mean_meV": 0.201799496937984,
+      "interval95_meV": [
+        -1.200539430031347,
+        1.9860550132588968
+      ]
+    },
+    "SOAP versus Pure_D0": {
+      "mean_meV": -0.7945499622139882,
+      "interval95_meV": [
+        -1.9982300850474504,
+        0.48773297705271107
+      ]
+    },
+    "SOAP+Activation versus Pure_D0": {
+      "mean_meV": -0.6836637584940477,
+      "interval95_meV": [
+        -2.0634158269869975,
+        0.7885729705592249
+      ]
+    },
+    "Replay versus Pure_D0": {
+      "mean_meV": -0.9963494591519723,
+      "interval95_meV": [
+        -1.723414624253751,
+        -0.4136355267139881
+      ]
+    }
+  },
+  "inference_scope": "Fixed archived DFT geometry. Family bootstrap conditional on this seed."
+}

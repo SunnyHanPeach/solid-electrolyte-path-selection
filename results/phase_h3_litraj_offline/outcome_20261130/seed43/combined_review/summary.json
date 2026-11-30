@@ -1,0 +1,77 @@
+{
+  "seeds": [
+    17,
+    29,
+    43
+  ],
+  "paths": 62,
+  "families": 42,
+  "predeclared_margin_meV": 0.25,
+  "paired_gains": {
+    "SOAP+Activation versus SOAP": {
+      "mean_meV": 0.02665837208142123,
+      "interval95_meV": [
+        -0.7495568912358864,
+        0.8326884363422288
+      ],
+      "by_seed_meV": {
+        "17": -0.05273683284725939,
+        "29": 0.021825745371582377,
+        "43": 0.11088620371994058
+      },
+      "passes_improvement_gate": false
+    },
+    "SOAP+Activation versus Replay": {
+      "mean_meV": 0.19231530092553042,
+      "interval95_meV": [
+        -1.3865132834440106,
+        2.0807870997900664
+      ],
+      "by_seed_meV": {
+        "17": 0.021777888974557277,
+        "29": 0.24248231314410906,
+        "43": 0.31268570065792456
+      },
+      "passes_improvement_gate": false
+    },
+    "SOAP versus Replay": {
+      "mean_meV": 0.16565692884410907,
+      "interval95_meV": [
+        -1.1616009728035013,
+        1.843130791517586
+      ],
+      "by_seed_meV": {
+        "17": 0.07451472182181666,
+        "29": 0.22065656777252668,
+        "43": 0.201799496937984
+      },
+      "passes_improvement_gate": false
+    }
+  },
+  "absolute_gains_seed43": {
+    "SOAP versus Pure_D0": {
+      "mean_meV": -0.7945499622139882,
+      "interval95_meV": [
+        -1.9982300850474504,
+        0.48773297705271107
+      ]
+    },
+    "SOAP+Activation versus Pure_D0": {
+      "mean_meV": -0.6836637584940477,
+      "interval95_meV": [
+        -2.0634158269869975,
+        0.7885729705592249
+      ]
+    },
+    "Replay versus Pure_D0": {
+      "mean_meV": -0.9963494591519723,
+      "interval95_meV": [
+        -1.723414624253751,
+        -0.4136355267139881
+      ]
+    }
+  },
+  "groups": "Family bootstrap conditional on three fixed paired seeds.",
+  "provenance": "Seed 17 changed CPU environments for all arms at the common step 455. Seeds 29 and 43 are cloud CPU.",
+  "scope": "Public same-size path budget and fixed DFT reference geometries."
+}

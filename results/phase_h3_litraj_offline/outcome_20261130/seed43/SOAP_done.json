@@ -1,0 +1,28 @@
+{
+  "identity": {
+    "arm": "path3",
+    "seed": 43,
+    "device": "cpu",
+    "hardware": "x86_64",
+    "threads": 2,
+    "dtype": "float32",
+    "steps": 760,
+    "trial_sha256": "ed9565d9fd383859e7bd2625f0bb6a04360e770d36c347e1a29059dd5693ff73",
+    "base_sha256": "6bfd1a816609771b8a5124b6e3000262eb5258969b6756243997b8d632126862",
+    "schedule_sha256": "589551083b2ffacfcf43c0346486fabbb557e10060f0cc8b845ee79b7835aea5",
+    "software": {
+      "torch": "2.12.1+cu130",
+      "mace-torch": "0.3.14",
+      "ase": "3.29.0",
+      "numpy": "2.4.4",
+      "matscipy": "1.2.0"
+    },
+    "deterministic": true,
+    "tf32": false,
+    "trainer_sha256": "df9198d52900d6d57d42aed11235670bb14731b5d3d9466ad2b4e128c9188800"
+  },
+  "model_sha256": "8404f92037ee309acb217832266cc3a6e8b6726e69fedf4b453addc6906af592",
+  "trace_sha256": "b36d23d00f83cb37a32b4739d6007ca47231facaffbb050262dd1d88860c647d",
+  "fit_seconds_this_attempt": 3162.2396824867465,
+  "wall_seconds_this_attempt": 3166.0992957428098
+}
