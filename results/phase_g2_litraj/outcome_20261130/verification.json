@@ -1,0 +1,21 @@
+{
+  "protocol_sha256": "eeee78271e25d6d14d401a6a95afb343f8e051d32776cbc6dcc81a278843004a",
+  "seeds": [
+    {
+      "seed": 29,
+      "image_predictions": 11284,
+      "barriers": 1612,
+      "contrasts": 19,
+      "g1_late_difference_meV": -1.3991516975564444e-07,
+      "replay_trace_max_abs_difference": 4.38690185546875e-05
+    },
+    {
+      "seed": 43,
+      "image_predictions": 11284,
+      "barriers": 1612,
+      "contrasts": 19,
+      "g1_late_difference_meV": 2.3420486677805386e-07,
+      "replay_trace_max_abs_difference": 4.57763671875e-05
+    }
+  ]
+}

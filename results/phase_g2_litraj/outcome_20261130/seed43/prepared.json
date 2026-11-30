@@ -1,0 +1,55 @@
+{
+  "seed": 43,
+  "model_index": {
+    "early": [
+      "Base",
+      "Replay-Full",
+      "Replay-Energy",
+      "Path-1-Full",
+      "Path-1-Energy",
+      "Path-2-Full",
+      "Path-2-Energy",
+      "Path-3-Full",
+      "Path-3-Energy",
+      "Path-4-Full",
+      "Path-4-Energy",
+      "Path-5-Full",
+      "Path-5-Energy"
+    ],
+    "late": [
+      "Base",
+      "Replay-Full",
+      "Replay-Energy",
+      "Path-1-Full",
+      "Path-1-Energy",
+      "Path-2-Full",
+      "Path-2-Energy",
+      "Path-3-Full",
+      "Path-3-Energy",
+      "Path-4-Full",
+      "Path-4-Energy",
+      "Path-5-Full",
+      "Path-5-Energy"
+    ]
+  },
+  "checkpoint_sha256": "2a1f770de210381c441e4829caa9f43a64c3043ee18404ffbfb0dbc81e4ecb1f",
+  "max_abs_replayed_trace_difference": 4.57763671875e-05,
+  "protocol_sha256": "eeee78271e25d6d14d401a6a95afb343f8e051d32776cbc6dcc81a278843004a",
+  "source_environment": {
+    "torch": "2.12.1+cu130",
+    "mace-torch": "0.3.14",
+    "ase": "3.29.0",
+    "numpy": "2.4.4",
+    "matscipy": "1.2.0"
+  },
+  "portable_cpu": true,
+  "target_environment": {
+    "torch": "2.12.1",
+    "mace-torch": "0.3.14",
+    "ase": "3.29.0",
+    "numpy": "2.3.5",
+    "matscipy": "1.2.0"
+  },
+  "target_platform": "Windows-11-10.0.26200-SP0",
+  "threads": 4
+}

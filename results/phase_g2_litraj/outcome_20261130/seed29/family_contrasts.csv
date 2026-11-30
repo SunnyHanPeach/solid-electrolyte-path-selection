@@ -1,0 +1,799 @@
+seed,effect,stage,frame,family,delta_meV
+29,Path-by-force interaction,early,1,113767|17,0.014791003593472851
+29,Path-by-force interaction,early,1,113925|14,0.2366817564052326
+29,Path-by-force interaction,early,1,118160|25,0.03767010986166497
+29,Path-by-force interaction,early,1,124297|12,0.018215927563346668
+29,Path-by-force interaction,early,1,127400|28,-0.007023066601163919
+29,Path-by-force interaction,early,1,130426|4,-0.045783840619151306
+29,Path-by-force interaction,early,1,144313|126,0.0
+29,Path-by-force interaction,early,1,146652|1,-0.02201513643740327
+29,Path-by-force interaction,early,1,148058|2,0.027100907971089327
+29,Path-by-force interaction,early,1,202115|55,0.025649575036368333
+29,Path-by-force interaction,early,1,202778|1,-0.30479328131605143
+29,Path-by-force interaction,early,1,235199|4,-0.012750226119351282
+29,Path-by-force interaction,early,1,239000|20,-0.03497941406749305
+29,Path-by-force interaction,early,1,243529|7,-0.1795736638996459
+29,Path-by-force interaction,early,1,245978|5,-0.018354373253259837
+29,Path-by-force interaction,early,1,245989|27,0.004671577720216646
+29,Path-by-force interaction,early,1,251656|7,-0.00537310958748094
+29,Path-by-force interaction,early,1,252226|94,0.009307712844019989
+29,Path-by-force interaction,early,1,253057|1,-0.048177719463652124
+29,Path-by-force interaction,early,1,253894|11,0.0016445954997834633
+29,Path-by-force interaction,early,1,261256|17,0.02543742829175244
+29,Path-by-force interaction,early,1,26992|1,-0.07724789861640602
+29,Path-by-force interaction,early,1,280992|1,-0.09136178437074705
+29,Path-by-force interaction,early,1,291512|2,-0.07622211160196457
+29,Path-by-force interaction,early,1,29966|8,-0.019337088303927885
+29,Path-by-force interaction,early,1,32326|103,0.040869718986868975
+29,Path-by-force interaction,early,1,35732|7,-0.1310334855020301
+29,Path-by-force interaction,early,1,380104|12,0.001032564270531111
+29,Path-by-force interaction,early,1,39761|14,-0.282047275959485
+29,Path-by-force interaction,early,1,402398|1,0.018097674171713152
+29,Path-by-force interaction,early,1,40265|1,-0.0717041492066528
+29,Path-by-force interaction,early,1,414241|13,0.0025136826877769636
+29,Path-by-force interaction,early,1,415120|5,0.0008633276138425572
+29,Path-by-force interaction,early,1,415135|3,-0.04109808162411355
+29,Path-by-force interaction,early,1,47065|3,-0.09214128715484549
+29,Path-by-force interaction,early,1,49564|17,-0.0015408462559207692
+29,Path-by-force interaction,early,1,642303|7,-0.0028048831097748916
+29,Path-by-force interaction,early,1,67233|1,0.07856303864173242
+29,Path-by-force interaction,early,1,71471|3,-0.052494456497242936
+29,Path-by-force interaction,early,1,72|4,-0.07969223213422083
+29,Path-by-force interaction,early,1,73159|13,-0.08388864193875634
+29,Path-by-force interaction,early,1,80398|13,0.032390341175414505
+29,Path-by-force interaction,early,2,113767|17,0.014948854442309312
+29,Path-by-force interaction,early,2,113925|14,0.24356789612056673
+29,Path-by-force interaction,early,2,118160|25,0.03809668652365872
+29,Path-by-force interaction,early,2,124297|12,0.01726611776575737
+29,Path-by-force interaction,early,2,127400|28,-0.008153847488756583
+29,Path-by-force interaction,early,2,130426|4,-0.047462836505474115
+29,Path-by-force interaction,early,2,144313|126,0.0
+29,Path-by-force interaction,early,2,146652|1,-0.020803137772418268
+29,Path-by-force interaction,early,2,148058|2,0.02749326336015656
+29,Path-by-force interaction,early,2,202115|55,0.023821647346267127
+29,Path-by-force interaction,early,2,202778|1,-0.31060808441907284
+29,Path-by-force interaction,early,2,235199|4,-0.01406010903792776
+29,Path-by-force interaction,early,2,239000|20,-0.036682712163838005
+29,Path-by-force interaction,early,2,243529|7,-0.1895288269224693
+29,Path-by-force interaction,early,2,245978|5,-0.018708296494196475
+29,Path-by-force interaction,early,2,245989|27,0.0044543214059444836
+29,Path-by-force interaction,early,2,251656|7,-0.007039556379595524
+29,Path-by-force interaction,early,2,252226|94,0.009533372349324054
+29,Path-by-force interaction,early,2,253057|1,-0.048959427203968175
+29,Path-by-force interaction,early,2,253894|11,0.0008385693490708945
+29,Path-by-force interaction,early,2,261256|17,0.025739266618529655
+29,Path-by-force interaction,early,2,26992|1,-0.07657356832169171
+29,Path-by-force interaction,early,2,280992|1,-0.09464971344641526
+29,Path-by-force interaction,early,2,291512|2,-0.07741741296740656
+29,Path-by-force interaction,early,2,29966|8,-0.018827643998520216
+29,Path-by-force interaction,early,2,32326|103,0.047073411508335994
+29,Path-by-force interaction,early,2,35732|7,-0.1319265971915229
+29,Path-by-force interaction,early,2,380104|12,0.0009333071488981659
+29,Path-by-force interaction,early,2,39761|14,-0.2852811974207725
+29,Path-by-force interaction,early,2,402398|1,0.017661472526242505
+29,Path-by-force interaction,early,2,40265|1,-0.0694598812174263
+29,Path-by-force interaction,early,2,414241|13,0.0017357104269422052
+29,Path-by-force interaction,early,2,415120|5,-0.0003957446210733906
+29,Path-by-force interaction,early,2,415135|3,-0.042756834886858996
+29,Path-by-force interaction,early,2,47065|3,-0.09306252422902617
+29,Path-by-force interaction,early,2,49564|17,-0.0008114884622045793
+29,Path-by-force interaction,early,2,642303|7,-0.0043451479712075525
+29,Path-by-force interaction,early,2,67233|1,0.07949320831812656
+29,Path-by-force interaction,early,2,71471|3,-0.04306045968860417
+29,Path-by-force interaction,early,2,72|4,-0.08229751568933352
+29,Path-by-force interaction,early,2,73159|13,-0.08607404856775247
+29,Path-by-force interaction,early,2,80398|13,0.03379631777988834
+29,Path-by-force interaction,early,3,113767|17,0.014269869893723808
+29,Path-by-force interaction,early,3,113925|14,0.23425988456438063
+29,Path-by-force interaction,early,3,118160|25,0.03612583310541595
+29,Path-by-force interaction,early,3,124297|12,0.014770073145569995
+29,Path-by-force interaction,early,3,127400|28,-0.007597704495765356
+29,Path-by-force interaction,early,3,130426|4,-0.04336411609529023
+29,Path-by-force interaction,early,3,144313|126,0.0
+29,Path-by-force interaction,early,3,146652|1,-0.020517320081125945
+29,Path-by-force interaction,early,3,148058|2,0.026390589539460052
+29,Path-by-force interaction,early,3,202115|55,0.02203600627126434
+29,Path-by-force interaction,early,3,202778|1,-0.31022591929286136
+29,Path-by-force interaction,early,3,235199|4,-0.014256504186960228
+29,Path-by-force interaction,early,3,239000|20,-0.038156809296197025
+29,Path-by-force interaction,early,3,243529|7,-0.16657700348332583
+29,Path-by-force interaction,early,3,245978|5,-0.018408102079092714
+29,Path-by-force interaction,early,3,245989|27,0.0041525909324491295
+29,Path-by-force interaction,early,3,251656|7,-0.00633326766319442
+29,Path-by-force interaction,early,3,252226|94,0.005321920980350114
+29,Path-by-force interaction,early,3,253057|1,-0.046650723864644306
+29,Path-by-force interaction,early,3,253894|11,0.001298344557199016
+29,Path-by-force interaction,early,3,261256|17,0.02438408114358026
+29,Path-by-force interaction,early,3,26992|1,-0.07956583806389972
+29,Path-by-force interaction,early,3,280992|1,-0.08654413363728963
+29,Path-by-force interaction,early,3,291512|2,-0.0824587430088286
+29,Path-by-force interaction,early,3,29966|8,-0.018445930123789367
+29,Path-by-force interaction,early,3,32326|103,0.036550600214013684
+29,Path-by-force interaction,early,3,35732|7,-0.12898038005459966
+29,Path-by-force interaction,early,3,380104|12,0.00018915450539225276
+29,Path-by-force interaction,early,3,39761|14,-0.27825650272461644
+29,Path-by-force interaction,early,3,402398|1,0.017351474639326625
+29,Path-by-force interaction,early,3,40265|1,-0.07094080422120896
+29,Path-by-force interaction,early,3,414241|13,0.0024629331463188464
+29,Path-by-force interaction,early,3,415120|5,0.00039529305695396033
+29,Path-by-force interaction,early,3,415135|3,-0.04353821233848976
+29,Path-by-force interaction,early,3,47065|3,-0.09631490274841781
+29,Path-by-force interaction,early,3,49564|17,-0.0009513815939499182
+29,Path-by-force interaction,early,3,642303|7,-0.003384111579407545
+29,Path-by-force interaction,early,3,67233|1,0.07526402589519421
+29,Path-by-force interaction,early,3,71471|3,-0.05634032976331582
+29,Path-by-force interaction,early,3,72|4,-0.07709501312547218
+29,Path-by-force interaction,early,3,73159|13,-0.08598625277045358
+29,Path-by-force interaction,early,3,80398|13,0.02915941399805888
+29,Path-by-force interaction,early,4,113767|17,0.013028755148525306
+29,Path-by-force interaction,early,4,113925|14,0.20576012940409782
+29,Path-by-force interaction,early,4,118160|25,0.03200583535090118
+29,Path-by-force interaction,early,4,124297|12,0.015841870094817523
+29,Path-by-force interaction,early,4,127400|28,-0.005363185564988271
+29,Path-by-force interaction,early,4,130426|4,-0.03932069137135841
+29,Path-by-force interaction,early,4,144313|126,0.0
+29,Path-by-force interaction,early,4,146652|1,-0.019842247297674476
+29,Path-by-force interaction,early,4,148058|2,0.02294283990522672
+29,Path-by-force interaction,early,4,202115|55,0.023041935037326766
+29,Path-by-force interaction,early,4,202778|1,-0.25816771506015357
+29,Path-by-force interaction,early,4,235199|4,-0.012129273045502487
+29,Path-by-force interaction,early,4,239000|20,-0.03320425588526632
+29,Path-by-force interaction,early,4,243529|7,-0.14581277548586513
+29,Path-by-force interaction,early,4,245978|5,-0.017163497830097185
+29,Path-by-force interaction,early,4,245989|27,0.004513092505931127
+29,Path-by-force interaction,early,4,251656|7,-0.00399194647116019
+29,Path-by-force interaction,early,4,252226|94,0.00469837664240913
+29,Path-by-force interaction,early,4,253057|1,-0.039972985746331346
+29,Path-by-force interaction,early,4,253894|11,0.0028869099537587317
+29,Path-by-force interaction,early,4,261256|17,0.025342728690702643
+29,Path-by-force interaction,early,4,26992|1,-0.06205296244843339
+29,Path-by-force interaction,early,4,280992|1,-0.07688237894853955
+29,Path-by-force interaction,early,4,291512|2,-0.07251814122355427
+29,Path-by-force interaction,early,4,29966|8,-0.015444647374351916
+29,Path-by-force interaction,early,4,32326|103,0.027885857718956686
+29,Path-by-force interaction,early,4,35732|7,-0.1134486491878306
+29,Path-by-force interaction,early,4,380104|12,-0.00047114082235566457
+29,Path-by-force interaction,early,4,39761|14,-0.2408936506981263
+29,Path-by-force interaction,early,4,402398|1,0.014963256518285561
+29,Path-by-force interaction,early,4,40265|1,-0.059829852489201585
+29,Path-by-force interaction,early,4,414241|13,0.0013068666788740302
+29,Path-by-force interaction,early,4,415120|5,0.0008626365683994663
+29,Path-by-force interaction,early,4,415135|3,-0.035868732339849885
+29,Path-by-force interaction,early,4,47065|3,-0.0833830813462555
+29,Path-by-force interaction,early,4,49564|17,-0.0013442028148347163
+29,Path-by-force interaction,early,4,642303|7,-0.0010319952252757503
+29,Path-by-force interaction,early,4,67233|1,0.06709934564241848
+29,Path-by-force interaction,early,4,71471|3,-0.06625772948609665
+29,Path-by-force interaction,early,4,72|4,-0.06920876995764047
+29,Path-by-force interaction,early,4,73159|13,-0.07502258000613438
+29,Path-by-force interaction,early,4,80398|13,0.02519976999337814
+29,Path-by-force interaction,early,5,113767|17,0.016502093501458148
+29,Path-by-force interaction,early,5,113925|14,0.2651242127740261
+29,Path-by-force interaction,early,5,118160|25,0.04211188138469879
+29,Path-by-force interaction,early,5,124297|12,0.016899333672853345
+29,Path-by-force interaction,early,5,127400|28,-0.008846474230495005
+29,Path-by-force interaction,early,5,130426|4,-0.05054963833117654
+29,Path-by-force interaction,early,5,144313|126,0.0
+29,Path-by-force interaction,early,5,146652|1,-0.022834360265733267
+29,Path-by-force interaction,early,5,148058|2,0.0309563293399151
+29,Path-by-force interaction,early,5,202115|55,0.024928433390414284
+29,Path-by-force interaction,early,5,202778|1,-0.3393781476006552
+29,Path-by-force interaction,early,5,235199|4,-0.015049351532070432
+29,Path-by-force interaction,early,5,239000|20,-0.040602887395380094
+29,Path-by-force interaction,early,5,243529|7,-0.19828278129807586
+29,Path-by-force interaction,early,5,245978|5,-0.020737305419515906
+29,Path-by-force interaction,early,5,245989|27,0.004721835672683028
+29,Path-by-force interaction,early,5,251656|7,-0.007131858723141704
+29,Path-by-force interaction,early,5,252226|94,0.0077766362664988264
+29,Path-by-force interaction,early,5,253057|1,-0.05506804643574981
+29,Path-by-force interaction,early,5,253894|11,0.0014241030612538452
+29,Path-by-force interaction,early,5,261256|17,0.02778653060886427
+29,Path-by-force interaction,early,5,26992|1,-0.07269009176980035
+29,Path-by-force interaction,early,5,280992|1,-0.10547924375714501
+29,Path-by-force interaction,early,5,291512|2,-0.08854197790242324
+29,Path-by-force interaction,early,5,29966|8,-0.021515683471307057
+29,Path-by-force interaction,early,5,32326|103,0.04610555140516226
+29,Path-by-force interaction,early,5,35732|7,-0.1452735895099977
+29,Path-by-force interaction,early,5,380104|12,0.0014274421147320027
+29,Path-by-force interaction,early,5,39761|14,-0.3052278173072409
+29,Path-by-force interaction,early,5,402398|1,0.020369803536368636
+29,Path-by-force interaction,early,5,40265|1,-0.07767026551164236
+29,Path-by-force interaction,early,5,414241|13,0.0029400601064821785
+29,Path-by-force interaction,early,5,415120|5,-0.00010255115512336488
+29,Path-by-force interaction,early,5,415135|3,-0.05004847568557125
+29,Path-by-force interaction,early,5,47065|3,-0.09918554201249208
+29,Path-by-force interaction,early,5,49564|17,-0.0024136299430210784
+29,Path-by-force interaction,early,5,642303|7,-0.004785304156484926
+29,Path-by-force interaction,early,5,67233|1,0.08829611192595621
+29,Path-by-force interaction,early,5,71471|3,-0.0370568957919204
+29,Path-by-force interaction,early,5,72|4,-0.09265762219001772
+29,Path-by-force interaction,early,5,73159|13,-0.0954245351181271
+29,Path-by-force interaction,early,5,80398|13,0.03369142109477252
+29,Path-by-force interaction,late,1,113767|17,0.0025328559161152953
+29,Path-by-force interaction,late,1,113925|14,-0.36278271414857954
+29,Path-by-force interaction,late,1,118160|25,0.48844617583654326
+29,Path-by-force interaction,late,1,124297|12,0.27261338595963025
+29,Path-by-force interaction,late,1,127400|28,0.1532435789357578
+29,Path-by-force interaction,late,1,130426|4,-0.059702979342546314
+29,Path-by-force interaction,late,1,144313|126,0.0
+29,Path-by-force interaction,late,1,146652|1,-0.0906896224250886
+29,Path-by-force interaction,late,1,148058|2,-0.05524697309056137
+29,Path-by-force interaction,late,1,202115|55,0.27795270102615177
+29,Path-by-force interaction,late,1,202778|1,2.2921019727846215
+29,Path-by-force interaction,late,1,235199|4,0.07155041987516597
+29,Path-by-force interaction,late,1,239000|20,0.25093257175967665
+29,Path-by-force interaction,late,1,243529|7,0.6207580112231881
+29,Path-by-force interaction,late,1,245978|5,0.02861399687503763
+29,Path-by-force interaction,late,1,245989|27,-0.008575660139342745
+29,Path-by-force interaction,late,1,251656|7,0.18405362271778358
+29,Path-by-force interaction,late,1,252226|94,0.14964174124543206
+29,Path-by-force interaction,late,1,253057|1,0.16644033170602768
+29,Path-by-force interaction,late,1,253894|11,0.15446796271589847
+29,Path-by-force interaction,late,1,261256|17,0.32864551752709303
+29,Path-by-force interaction,late,1,26992|1,0.4566714850398057
+29,Path-by-force interaction,late,1,280992|1,-0.009772746352609829
+29,Path-by-force interaction,late,1,291512|2,0.6626759789014613
+29,Path-by-force interaction,late,1,29966|8,-0.08374861593551941
+29,Path-by-force interaction,late,1,32326|103,0.08463184417450975
+29,Path-by-force interaction,late,1,35732|7,0.43180147162047433
+29,Path-by-force interaction,late,1,380104|12,-0.043305939428250895
+29,Path-by-force interaction,late,1,39761|14,0.9771253305643768
+29,Path-by-force interaction,late,1,402398|1,-0.05475259035847557
+29,Path-by-force interaction,late,1,40265|1,0.7638035808668064
+29,Path-by-force interaction,late,1,414241|13,-0.06906724073019177
+29,Path-by-force interaction,late,1,415120|5,0.09652356004608009
+29,Path-by-force interaction,late,1,415135|3,0.35524307770629093
+29,Path-by-force interaction,late,1,47065|3,0.8520468862798225
+29,Path-by-force interaction,late,1,49564|17,0.022398314229121752
+29,Path-by-force interaction,late,1,642303|7,0.17534294229903935
+29,Path-by-force interaction,late,1,67233|1,0.10780710715607711
+29,Path-by-force interaction,late,1,71471|3,0.12233178296128244
+29,Path-by-force interaction,late,1,72|4,0.11024880575405405
+29,Path-by-force interaction,late,1,73159|13,0.3022816550810603
+29,Path-by-force interaction,late,1,80398|13,0.11214653443403222
+29,Path-by-force interaction,late,2,113767|17,0.006261612554681051
+29,Path-by-force interaction,late,2,113925|14,-0.3509001135739709
+29,Path-by-force interaction,late,2,118160|25,0.4795363894345428
+29,Path-by-force interaction,late,2,124297|12,0.26585761713704414
+29,Path-by-force interaction,late,2,127400|28,0.1486938429593465
+29,Path-by-force interaction,late,2,130426|4,-0.05885091763957462
+29,Path-by-force interaction,late,2,144313|126,0.0
+29,Path-by-force interaction,late,2,146652|1,-0.08995556584068254
+29,Path-by-force interaction,late,2,148058|2,-0.053086429716131533
+29,Path-by-force interaction,late,2,202115|55,0.2705751039684401
+29,Path-by-force interaction,late,2,202778|1,2.2592569990820266
+29,Path-by-force interaction,late,2,235199|4,0.06682814409941784
+29,Path-by-force interaction,late,2,239000|20,0.23366831169369107
+29,Path-by-force interaction,late,2,243529|7,0.6291678286061142
+29,Path-by-force interaction,late,2,245978|5,0.03329687660880154
+29,Path-by-force interaction,late,2,245989|27,-0.005736806429013086
+29,Path-by-force interaction,late,2,251656|7,0.18334929228558394
+29,Path-by-force interaction,late,2,252226|94,0.13829823660671536
+29,Path-by-force interaction,late,2,253057|1,0.16358355871186347
+29,Path-by-force interaction,late,2,253894|11,0.15398972379898623
+29,Path-by-force interaction,late,2,261256|17,0.3196936577865017
+29,Path-by-force interaction,late,2,26992|1,0.4549365958155249
+29,Path-by-force interaction,late,2,280992|1,-0.012942481475874956
+29,Path-by-force interaction,late,2,291512|2,0.6448156748319889
+29,Path-by-force interaction,late,2,29966|8,-0.08076534268752766
+29,Path-by-force interaction,late,2,32326|103,0.07701668579329635
+29,Path-by-force interaction,late,2,35732|7,0.40168857998423846
+29,Path-by-force interaction,late,2,380104|12,-0.043323684153051545
+29,Path-by-force interaction,late,2,39761|14,0.9717938316953223
+29,Path-by-force interaction,late,2,402398|1,-0.051623790142230064
+29,Path-by-force interaction,late,2,40265|1,0.7620715464327077
+29,Path-by-force interaction,late,2,414241|13,-0.07583824835677433
+29,Path-by-force interaction,late,2,415120|5,0.09701547458007553
+29,Path-by-force interaction,late,2,415135|3,0.3363118799200038
+29,Path-by-force interaction,late,2,47065|3,0.832998053283518
+29,Path-by-force interaction,late,2,49564|17,0.020334634314167488
+29,Path-by-force interaction,late,2,642303|7,0.17528894767337988
+29,Path-by-force interaction,late,2,67233|1,0.10604100407363148
+29,Path-by-force interaction,late,2,71471|3,0.10667447111245565
+29,Path-by-force interaction,late,2,72|4,0.1051073822395665
+29,Path-by-force interaction,late,2,73159|13,0.2814023847008684
+29,Path-by-force interaction,late,2,80398|13,0.0921517729466359
+29,Path-by-force interaction,late,3,113767|17,0.00736321607064383
+29,Path-by-force interaction,late,3,113925|14,-0.35351673295735964
+29,Path-by-force interaction,late,3,118160|25,0.49101601558732
+29,Path-by-force interaction,late,3,124297|12,0.27304474724587635
+29,Path-by-force interaction,late,3,127400|28,0.15600178946328924
+29,Path-by-force interaction,late,3,130426|4,-0.060796692878284375
+29,Path-by-force interaction,late,3,144313|126,0.0
+29,Path-by-force interaction,late,3,146652|1,-0.10151059802865348
+29,Path-by-force interaction,late,3,148058|2,-0.0563312893859802
+29,Path-by-force interaction,late,3,202115|55,0.2845638875896839
+29,Path-by-force interaction,late,3,202778|1,2.3538969207947957
+29,Path-by-force interaction,late,3,235199|4,0.06521075636101159
+29,Path-by-force interaction,late,3,239000|20,0.2369676511762009
+29,Path-by-force interaction,late,3,243529|7,0.6111602972396213
+29,Path-by-force interaction,late,3,245978|5,0.03466845038246902
+29,Path-by-force interaction,late,3,245989|27,-0.010788905569825147
+29,Path-by-force interaction,late,3,251656|7,0.1895575204571287
+29,Path-by-force interaction,late,3,252226|94,0.1389890885548084
+29,Path-by-force interaction,late,3,253057|1,0.16405102182186226
+29,Path-by-force interaction,late,3,253894|11,0.16044010351379256
+29,Path-by-force interaction,late,3,261256|17,0.3505723397552174
+29,Path-by-force interaction,late,3,26992|1,0.4803113469051823
+29,Path-by-force interaction,late,3,280992|1,-0.015632184044989117
+29,Path-by-force interaction,late,3,291512|2,0.6517283986795519
+29,Path-by-force interaction,late,3,29966|8,-0.08566742943116878
+29,Path-by-force interaction,late,3,32326|103,0.07013423601165414
+29,Path-by-force interaction,late,3,35732|7,0.42625663309081574
+29,Path-by-force interaction,late,3,380104|12,-0.04534345309537002
+29,Path-by-force interaction,late,3,39761|14,1.0003468319155218
+29,Path-by-force interaction,late,3,402398|1,-0.05618839372800721
+29,Path-by-force interaction,late,3,40265|1,0.7986825032730849
+29,Path-by-force interaction,late,3,414241|13,-0.07391100682241358
+29,Path-by-force interaction,late,3,415120|5,0.09555188285048644
+29,Path-by-force interaction,late,3,415135|3,0.3493375184859815
+29,Path-by-force interaction,late,3,47065|3,0.8434722661831984
+29,Path-by-force interaction,late,3,49564|17,0.02336539421321504
+29,Path-by-force interaction,late,3,642303|7,0.1821944096889183
+29,Path-by-force interaction,late,3,67233|1,0.11064006730521214
+29,Path-by-force interaction,late,3,71471|3,0.10206778756582935
+29,Path-by-force interaction,late,3,72|4,0.11067331297454075
+29,Path-by-force interaction,late,3,73159|13,0.2801778538241706
+29,Path-by-force interaction,late,3,80398|13,0.0930886184278279
+29,Path-by-force interaction,late,4,113767|17,0.007915070426633974
+29,Path-by-force interaction,late,4,113925|14,-0.420414005816383
+29,Path-by-force interaction,late,4,118160|25,0.5770098209154639
+29,Path-by-force interaction,late,4,124297|12,0.3078681261664826
+29,Path-by-force interaction,late,4,127400|28,0.1802668922863404
+29,Path-by-force interaction,late,4,130426|4,-0.07549689564712025
+29,Path-by-force interaction,late,4,144313|126,0.0
+29,Path-by-force interaction,late,4,146652|1,-0.1157844390036189
+29,Path-by-force interaction,late,4,148058|2,-0.06567833895587682
+29,Path-by-force interaction,late,4,202115|55,0.34874596406098135
+29,Path-by-force interaction,late,4,202778|1,2.7700244482957714
+29,Path-by-force interaction,late,4,235199|4,0.08108447332233482
+29,Path-by-force interaction,late,4,239000|20,0.2853437362659861
+29,Path-by-force interaction,late,4,243529|7,0.7231091390167421
+29,Path-by-force interaction,late,4,245978|5,0.03798744981509117
+29,Path-by-force interaction,late,4,245989|27,-0.010397839844245027
+29,Path-by-force interaction,late,4,251656|7,0.22050931897865667
+29,Path-by-force interaction,late,4,252226|94,0.17788931268114538
+29,Path-by-force interaction,late,4,253057|1,0.18856125116901978
+29,Path-by-force interaction,late,4,253894|11,0.17976257595364586
+29,Path-by-force interaction,late,4,261256|17,0.41335549354926115
+29,Path-by-force interaction,late,4,26992|1,0.6267524861414131
+29,Path-by-force interaction,late,4,280992|1,-0.01350109755549056
+29,Path-by-force interaction,late,4,291512|2,0.7591999130909244
+29,Path-by-force interaction,late,4,29966|8,-0.08793951931806987
+29,Path-by-force interaction,late,4,32326|103,0.08276642307691873
+29,Path-by-force interaction,late,4,35732|7,0.48154247849652165
+29,Path-by-force interaction,late,4,380104|12,-0.0496482967804468
+29,Path-by-force interaction,late,4,39761|14,1.177528664811689
+29,Path-by-force interaction,late,4,402398|1,-0.0514890298006776
+29,Path-by-force interaction,late,4,40265|1,0.960879874753573
+29,Path-by-force interaction,late,4,414241|13,-0.08338808827801358
+29,Path-by-force interaction,late,4,415120|5,0.10178711761454906
+29,Path-by-force interaction,late,4,415135|3,0.4173958954822865
+29,Path-by-force interaction,late,4,47065|3,1.0115893658166897
+29,Path-by-force interaction,late,4,49564|17,0.023854879486862046
+29,Path-by-force interaction,late,4,642303|7,0.2069892592828637
+29,Path-by-force interaction,late,4,67233|1,0.1262672828943323
+29,Path-by-force interaction,late,4,71471|3,0.13787392214226202
+29,Path-by-force interaction,late,4,72|4,0.12008773552452112
+29,Path-by-force interaction,late,4,73159|13,0.31688392977002877
+29,Path-by-force interaction,late,4,80398|13,0.11798835521403817
+29,Path-by-force interaction,late,5,113767|17,0.009281234326863341
+29,Path-by-force interaction,late,5,113925|14,-0.31857650174060836
+29,Path-by-force interaction,late,5,118160|25,0.44686152500617027
+29,Path-by-force interaction,late,5,124297|12,0.2603243912820403
+29,Path-by-force interaction,late,5,127400|28,0.14145608378157704
+29,Path-by-force interaction,late,5,130426|4,-0.061057381572027225
+29,Path-by-force interaction,late,5,144313|126,0.0
+29,Path-by-force interaction,late,5,146652|1,-0.08986627710783068
+29,Path-by-force interaction,late,5,148058|2,-0.042268811341727996
+29,Path-by-force interaction,late,5,202115|55,0.258467473940982
+29,Path-by-force interaction,late,5,202778|1,2.1205259172347724
+29,Path-by-force interaction,late,5,235199|4,0.06432407974443777
+29,Path-by-force interaction,late,5,239000|20,0.2316487871780737
+29,Path-by-force interaction,late,5,243529|7,0.5842192991849515
+29,Path-by-force interaction,late,5,245978|5,0.03615812244106564
+29,Path-by-force interaction,late,5,245989|27,-0.0048405451664734755
+29,Path-by-force interaction,late,5,251656|7,0.1736358413211292
+29,Path-by-force interaction,late,5,252226|94,0.14023144399288867
+29,Path-by-force interaction,late,5,253057|1,0.15314961081003275
+29,Path-by-force interaction,late,5,253894|11,0.15026448926391822
+29,Path-by-force interaction,late,5,261256|17,0.308690200881756
+29,Path-by-force interaction,late,5,26992|1,0.4589003625596888
+29,Path-by-force interaction,late,5,280992|1,-0.01963838133178797
+29,Path-by-force interaction,late,5,291512|2,0.6222096842520841
+29,Path-by-force interaction,late,5,29966|8,-0.07320752789041762
+29,Path-by-force interaction,late,5,32326|103,0.09873215674360836
+29,Path-by-force interaction,late,5,35732|7,0.38487570958523065
+29,Path-by-force interaction,late,5,380104|12,-0.039827578220297255
+29,Path-by-force interaction,late,5,39761|14,0.9331964490684186
+29,Path-by-force interaction,late,5,402398|1,-0.04788409833622609
+29,Path-by-force interaction,late,5,40265|1,0.7211454446860444
+29,Path-by-force interaction,late,5,414241|13,-0.06603158646356633
+29,Path-by-force interaction,late,5,415120|5,0.09594001363666393
+29,Path-by-force interaction,late,5,415135|3,0.3198716550230074
+29,Path-by-force interaction,late,5,47065|3,0.8044301165455181
+29,Path-by-force interaction,late,5,49564|17,0.014977003047533799
+29,Path-by-force interaction,late,5,642303|7,0.1680954141249913
+29,Path-by-force interaction,late,5,67233|1,0.09235457878276065
+29,Path-by-force interaction,late,5,71471|3,0.10756983709825363
+29,Path-by-force interaction,late,5,72|4,0.09584643271409732
+29,Path-by-force interaction,late,5,73159|13,0.2857823474755605
+29,Path-by-force interaction,late,5,80398|13,0.09437890162189433
+29,Late minus early for same image,paired,1,113767|17,-0.012258147677357556
+29,Late minus early for same image,paired,1,113925|14,-0.5994644705538121
+29,Late minus early for same image,paired,1,118160|25,0.4507760659748783
+29,Late minus early for same image,paired,1,124297|12,0.2543974583962836
+29,Late minus early for same image,paired,1,127400|28,0.16026664553692171
+29,Late minus early for same image,paired,1,130426|4,-0.013919138723395008
+29,Late minus early for same image,paired,1,144313|126,0.0
+29,Late minus early for same image,paired,1,146652|1,-0.06867448598768533
+29,Late minus early for same image,paired,1,148058|2,-0.0823478810616507
+29,Late minus early for same image,paired,1,202115|55,0.25230312598978344
+29,Late minus early for same image,paired,1,202778|1,2.596895254100673
+29,Late minus early for same image,paired,1,235199|4,0.08430064599451725
+29,Late minus early for same image,paired,1,239000|20,0.2859119858271697
+29,Late minus early for same image,paired,1,243529|7,0.800331675122834
+29,Late minus early for same image,paired,1,245978|5,0.046968370128297465
+29,Late minus early for same image,paired,1,245989|27,-0.013247237859559391
+29,Late minus early for same image,paired,1,251656|7,0.18942673230526452
+29,Late minus early for same image,paired,1,252226|94,0.14033402840141207
+29,Late minus early for same image,paired,1,253057|1,0.2146180511696798
+29,Late minus early for same image,paired,1,253894|11,0.152823367216115
+29,Late minus early for same image,paired,1,261256|17,0.3032080892353406
+29,Late minus early for same image,paired,1,26992|1,0.5339193836562117
+29,Late minus early for same image,paired,1,280992|1,0.08158903801813722
+29,Late minus early for same image,paired,1,291512|2,0.7388980905034259
+29,Late minus early for same image,paired,1,29966|8,-0.06441152763159153
+29,Late minus early for same image,paired,1,32326|103,0.04376212518764078
+29,Late minus early for same image,paired,1,35732|7,0.5628349571225044
+29,Late minus early for same image,paired,1,380104|12,-0.044338503698782006
+29,Late minus early for same image,paired,1,39761|14,1.2591726065238618
+29,Late minus early for same image,paired,1,402398|1,-0.07285026453018872
+29,Late minus early for same image,paired,1,40265|1,0.8355077300734592
+29,Late minus early for same image,paired,1,414241|13,-0.07158092341796873
+29,Late minus early for same image,paired,1,415120|5,0.09566023243223754
+29,Late minus early for same image,paired,1,415135|3,0.3963411593304045
+29,Late minus early for same image,paired,1,47065|3,0.944188173434668
+29,Late minus early for same image,paired,1,49564|17,0.02393916048504252
+29,Late minus early for same image,paired,1,642303|7,0.17814782540881424
+29,Late minus early for same image,paired,1,67233|1,0.02924406851434469
+29,Late minus early for same image,paired,1,71471|3,0.17482623945852538
+29,Late minus early for same image,paired,1,72|4,0.18994103788827488
+29,Late minus early for same image,paired,1,73159|13,0.38617029701981664
+29,Late minus early for same image,paired,1,80398|13,0.07975619325861771
+29,Late minus early for same image,paired,2,113767|17,-0.008687241887628261
+29,Late minus early for same image,paired,2,113925|14,-0.5944680096945376
+29,Late minus early for same image,paired,2,118160|25,0.4414397029108841
+29,Late minus early for same image,paired,2,124297|12,0.24859149937128677
+29,Late minus early for same image,paired,2,127400|28,0.1568476904481031
+29,Late minus early for same image,paired,2,130426|4,-0.011388081134100503
+29,Late minus early for same image,paired,2,144313|126,0.0
+29,Late minus early for same image,paired,2,146652|1,-0.06915242806826427
+29,Late minus early for same image,paired,2,148058|2,-0.0805796930762881
+29,Late minus early for same image,paired,2,202115|55,0.24675345662217296
+29,Late minus early for same image,paired,2,202778|1,2.5698650835010994
+29,Late minus early for same image,paired,2,235199|4,0.0808882531373456
+29,Late minus early for same image,paired,2,239000|20,0.27035102385752907
+29,Late minus early for same image,paired,2,243529|7,0.8186966555285835
+29,Late minus early for same image,paired,2,245978|5,0.052005173102998015
+29,Late minus early for same image,paired,2,245989|27,-0.01019112783495757
+29,Late minus early for same image,paired,2,251656|7,0.19038884866517947
+29,Late minus early for same image,paired,2,252226|94,0.1287648642573913
+29,Late minus early for same image,paired,2,253057|1,0.21254298591583165
+29,Late minus early for same image,paired,2,253894|11,0.15315115444991534
+29,Late minus early for same image,paired,2,261256|17,0.29395439116797206
+29,Late minus early for same image,paired,2,26992|1,0.5315101641372166
+29,Late minus early for same image,paired,2,280992|1,0.0817072319705403
+29,Late minus early for same image,paired,2,291512|2,0.7222330877993954
+29,Late minus early for same image,paired,2,29966|8,-0.06193769868900745
+29,Late minus early for same image,paired,2,32326|103,0.029943274284960353
+29,Late minus early for same image,paired,2,35732|7,0.5336151771757613
+29,Late minus early for same image,paired,2,380104|12,-0.04425699130194971
+29,Late minus early for same image,paired,2,39761|14,1.2570750291160948
+29,Late minus early for same image,paired,2,402398|1,-0.06928526266847257
+29,Late minus early for same image,paired,2,40265|1,0.831531427650134
+29,Late minus early for same image,paired,2,414241|13,-0.07757395878371653
+29,Late minus early for same image,paired,2,415120|5,0.09741121920114892
+29,Late minus early for same image,paired,2,415135|3,0.37906871480686277
+29,Late minus early for same image,paired,2,47065|3,0.9260605775125441
+29,Late minus early for same image,paired,2,49564|17,0.021146122776372067
+29,Late minus early for same image,paired,2,642303|7,0.17963409564458743
+29,Late minus early for same image,paired,2,67233|1,0.02654779575550492
+29,Late minus early for same image,paired,2,71471|3,0.14973493080105982
+29,Late minus early for same image,paired,2,72|4,0.18740489792890003
+29,Late minus early for same image,paired,2,73159|13,0.3674764332686209
+29,Late minus early for same image,paired,2,80398|13,0.05835545516674756
+29,Late minus early for same image,paired,3,113767|17,-0.006906653823079978
+29,Late minus early for same image,paired,3,113925|14,-0.5877766175217403
+29,Late minus early for same image,paired,3,118160|25,0.45489018248190405
+29,Late minus early for same image,paired,3,124297|12,0.25827467410030636
+29,Late minus early for same image,paired,3,127400|28,0.1635994939590546
+29,Late minus early for same image,paired,3,130426|4,-0.017432576782994147
+29,Late minus early for same image,paired,3,144313|126,0.0
+29,Late minus early for same image,paired,3,146652|1,-0.08099327794752753
+29,Late minus early for same image,paired,3,148058|2,-0.08272187892544025
+29,Late minus early for same image,paired,3,202115|55,0.26252788131841953
+29,Late minus early for same image,paired,3,202778|1,2.664122840087657
+29,Late minus early for same image,paired,3,235199|4,0.07946726054797182
+29,Late minus early for same image,paired,3,239000|20,0.2751244604723979
+29,Late minus early for same image,paired,3,243529|7,0.7777373007229471
+29,Late minus early for same image,paired,3,245978|5,0.05307655246156173
+29,Late minus early for same image,paired,3,245989|27,-0.014941496502274276
+29,Late minus early for same image,paired,3,251656|7,0.19589078812032312
+29,Late minus early for same image,paired,3,252226|94,0.1336671675744583
+29,Late minus early for same image,paired,3,253057|1,0.21070174568650657
+29,Late minus early for same image,paired,3,253894|11,0.15914175895659355
+29,Late minus early for same image,paired,3,261256|17,0.32618825861163714
+29,Late minus early for same image,paired,3,26992|1,0.559877184969082
+29,Late minus early for same image,paired,3,280992|1,0.07091194959230052
+29,Late minus early for same image,paired,3,291512|2,0.7341871416883805
+29,Late minus early for same image,paired,3,29966|8,-0.06722149930737942
+29,Late minus early for same image,paired,3,32326|103,0.033583635797640454
+29,Late minus early for same image,paired,3,35732|7,0.5552370131454154
+29,Late minus early for same image,paired,3,380104|12,-0.045532607600762276
+29,Late minus early for same image,paired,3,39761|14,1.2786033346401382
+29,Late minus early for same image,paired,3,402398|1,-0.07353986836733384
+29,Late minus early for same image,paired,3,40265|1,0.8696233074942938
+29,Late minus early for same image,paired,3,414241|13,-0.07637393996873243
+29,Late minus early for same image,paired,3,415120|5,0.09515658979353248
+29,Late minus early for same image,paired,3,415135|3,0.39287573082447125
+29,Late minus early for same image,paired,3,47065|3,0.9397871689316162
+29,Late minus early for same image,paired,3,49564|17,0.02431677580716496
+29,Late minus early for same image,paired,3,642303|7,0.18557852126832586
+29,Late minus early for same image,paired,3,67233|1,0.03537604141001793
+29,Late minus early for same image,paired,3,71471|3,0.15840811732914517
+29,Late minus early for same image,paired,3,72|4,0.18776832610001293
+29,Late minus early for same image,paired,3,73159|13,0.3661641065946242
+29,Late minus early for same image,paired,3,80398|13,0.06392920442976902
+29,Late minus early for same image,paired,4,113767|17,-0.005113684721891332
+29,Late minus early for same image,paired,4,113925|14,-0.6261741352204808
+29,Late minus early for same image,paired,4,118160|25,0.5450039855645628
+29,Late minus early for same image,paired,4,124297|12,0.2920262560716651
+29,Late minus early for same image,paired,4,127400|28,0.18563007785132868
+29,Late minus early for same image,paired,4,130426|4,-0.03617620427576185
+29,Late minus early for same image,paired,4,144313|126,0.0
+29,Late minus early for same image,paired,4,146652|1,-0.09594219170594442
+29,Late minus early for same image,paired,4,148058|2,-0.08862117886110354
+29,Late minus early for same image,paired,4,202115|55,0.3257040290236546
+29,Late minus early for same image,paired,4,202778|1,3.028192163355925
+29,Late minus early for same image,paired,4,235199|4,0.0932137463678373
+29,Late minus early for same image,paired,4,239000|20,0.3185479921512524
+29,Late minus early for same image,paired,4,243529|7,0.8689219145026073
+29,Late minus early for same image,paired,4,245978|5,0.05515094764518835
+29,Late minus early for same image,paired,4,245989|27,-0.014910932350176154
+29,Late minus early for same image,paired,4,251656|7,0.22450126544981686
+29,Late minus early for same image,paired,4,252226|94,0.17319093603873625
+29,Late minus early for same image,paired,4,253057|1,0.22853423691535113
+29,Late minus early for same image,paired,4,253894|11,0.17687566599988713
+29,Late minus early for same image,paired,4,261256|17,0.3880127648585585
+29,Late minus early for same image,paired,4,26992|1,0.6888054485898465
+29,Late minus early for same image,paired,4,280992|1,0.063381281393049
+29,Late minus early for same image,paired,4,291512|2,0.8317180543144786
+29,Late minus early for same image,paired,4,29966|8,-0.07249487194371795
+29,Late minus early for same image,paired,4,32326|103,0.05488056535796204
+29,Late minus early for same image,paired,4,35732|7,0.5949911276843523
+29,Late minus early for same image,paired,4,380104|12,-0.049177155958091134
+29,Late minus early for same image,paired,4,39761|14,1.4184223155098152
+29,Late minus early for same image,paired,4,402398|1,-0.06645228631896316
+29,Late minus early for same image,paired,4,40265|1,1.0207097272427745
+29,Late minus early for same image,paired,4,414241|13,-0.08469495495688761
+29,Late minus early for same image,paired,4,415120|5,0.1009244810461496
+29,Late minus early for same image,paired,4,415135|3,0.4532646278221364
+29,Late minus early for same image,paired,4,47065|3,1.0949724471629452
+29,Late minus early for same image,paired,4,49564|17,0.025199082301696762
+29,Late minus early for same image,paired,4,642303|7,0.20802125450813946
+29,Late minus early for same image,paired,4,67233|1,0.05916793725191383
+29,Late minus early for same image,paired,4,71471|3,0.20413165162835867
+29,Late minus early for same image,paired,4,72|4,0.1892965054821616
+29,Late minus early for same image,paired,4,73159|13,0.39190650977616315
+29,Late minus early for same image,paired,4,80398|13,0.09278858522066002
+29,Late minus early for same image,paired,5,113767|17,-0.007220859174594807
+29,Late minus early for same image,paired,5,113925|14,-0.5837007145146345
+29,Late minus early for same image,paired,5,118160|25,0.4047496436214715
+29,Late minus early for same image,paired,5,124297|12,0.24342505760918698
+29,Late minus early for same image,paired,5,127400|28,0.15030255801207204
+29,Late minus early for same image,paired,5,130426|4,-0.010507743240850687
+29,Late minus early for same image,paired,5,144313|126,0.0
+29,Late minus early for same image,paired,5,146652|1,-0.06703191684209742
+29,Late minus early for same image,paired,5,148058|2,-0.0732251406816431
+29,Late minus early for same image,paired,5,202115|55,0.23353904055056773
+29,Late minus early for same image,paired,5,202778|1,2.4599040648354276
+29,Late minus early for same image,paired,5,235199|4,0.0793734312765082
+29,Late minus early for same image,paired,5,239000|20,0.2722516745734538
+29,Late minus early for same image,paired,5,243529|7,0.7825020804830274
+29,Late minus early for same image,paired,5,245978|5,0.05689542786058155
+29,Late minus early for same image,paired,5,245989|27,-0.009562380839156503
+29,Late minus early for same image,paired,5,251656|7,0.1807677000442709
+29,Late minus early for same image,paired,5,252226|94,0.13245480772638984
+29,Late minus early for same image,paired,5,253057|1,0.20821765724578256
+29,Late minus early for same image,paired,5,253894|11,0.14884038620266438
+29,Late minus early for same image,paired,5,261256|17,0.28090367027289176
+29,Late minus early for same image,paired,5,26992|1,0.5315904543294891
+29,Late minus early for same image,paired,5,280992|1,0.08584086242535705
+29,Late minus early for same image,paired,5,291512|2,0.7107516621545074
+29,Late minus early for same image,paired,5,29966|8,-0.051691844419110566
+29,Late minus early for same image,paired,5,32326|103,0.0526266053384461
+29,Late minus early for same image,paired,5,35732|7,0.5301492990952283
+29,Late minus early for same image,paired,5,380104|12,-0.04125502033502926
+29,Late minus early for same image,paired,5,39761|14,1.2384242663756595
+29,Late minus early for same image,paired,5,402398|1,-0.06825390187259472
+29,Late minus early for same image,paired,5,40265|1,0.7988157101976867
+29,Late minus early for same image,paired,5,414241|13,-0.0689716465700485
+29,Late minus early for same image,paired,5,415120|5,0.0960425647917873
+29,Late minus early for same image,paired,5,415135|3,0.36992013070857865
+29,Late minus early for same image,paired,5,47065|3,0.9036156585580102
+29,Late minus early for same image,paired,5,49564|17,0.017390632990554877
+29,Late minus early for same image,paired,5,642303|7,0.17288071828147622
+29,Late minus early for same image,paired,5,67233|1,0.0040584668568044435
+29,Late minus early for same image,paired,5,71471|3,0.14462673289017403
+29,Late minus early for same image,paired,5,72|4,0.18850405490411504
+29,Late minus early for same image,paired,5,73159|13,0.3812068825936876
+29,Late minus early for same image,paired,5,80398|13,0.060687480527121807
+29,Endpoints minus high,early,endpoints,113767|17,0.001376678653741692
+29,Endpoints minus high,early,endpoints,113925|14,0.016643100025248714
+29,Endpoints minus high,early,endpoints,118160|25,0.00376516251776593
+29,Endpoints minus high,early,endpoints,124297|12,0.002787557472530011
+29,Endpoints minus high,early,endpoints,127400|28,-0.00033706592006410574
+29,Endpoints minus high,early,endpoints,130426|4,-0.004802623379873694
+29,Endpoints minus high,early,endpoints,144313|126,0.0
+29,Endpoints minus high,early,endpoints,146652|1,-0.001907428270442324
+29,Endpoints minus high,early,endpoints,148058|2,0.002638029116042162
+29,Endpoints minus high,early,endpoints,202115|55,0.0032529979421269672
+29,Endpoints minus high,early,endpoints,202778|1,-0.01185979516549196
+29,Endpoints minus high,early,endpoints,235199|4,0.0003567153612493712
+29,Endpoints minus high,early,endpoints,239000|20,0.00036565856476045155
+29,Endpoints minus high,early,endpoints,243529|7,-0.02235121911553506
+29,Endpoints minus high,early,endpoints,245978|5,-0.0011377372572951572
+29,Endpoints minus high,early,endpoints,245989|27,0.0005441157640007077
+29,Endpoints minus high,early,endpoints,251656|7,8.078350788309763e-05
+29,Endpoints minus high,early,endpoints,252226|94,0.003220253574909293
+29,Endpoints minus high,early,endpoints,253057|1,-0.00497215908505666
+29,Endpoints minus high,early,endpoints,253894|11,0.0002360047233196383
+29,Endpoints minus high,early,endpoints,261256|17,0.0022278983067280933
+29,Endpoints minus high,early,endpoints,26992|1,0.004596842870796536
+29,Endpoints minus high,early,endpoints,280992|1,-0.011876380426656397
+29,Endpoints minus high,early,endpoints,291512|2,7.669825663469965e-05
+29,Endpoints minus high,early,endpoints,29966|8,-0.001980455763828104
+29,Endpoints minus high,early,endpoints,32326|103,0.006937034982001933
+29,Endpoints minus high,early,endpoints,35732|7,-0.009173157451414227
+29,Endpoints minus high,early,endpoints,380104|12,0.0010408486872393041
+29,Endpoints minus high,early,endpoints,39761|14,-0.015381043908746506
+29,Endpoints minus high,early,endpoints,402398|1,0.0018822642147142687
+29,Endpoints minus high,early,endpoints,40265|1,-0.0037464031379386142
+29,Endpoints minus high,early,endpoints,414241|13,0.00026393825081072464
+29,Endpoints minus high,early,endpoints,415120|5,-1.4904827594364178e-05
+29,Endpoints minus high,early,endpoints,415135|3,-0.0020350663163526406
+29,Endpoints minus high,early,endpoints,47065|3,0.0006514881647490256
+29,Endpoints minus high,early,endpoints,49564|17,-0.0010258565055210056
+29,Endpoints minus high,early,endpoints,642303|7,-0.00041098205372236407
+29,Endpoints minus high,early,endpoints,67233|1,0.008165549388650106
+29,Endpoints minus high,early,endpoints,71471|3,0.011564653618734155
+29,Endpoints minus high,early,endpoints,72|4,-0.009079914036647097
+29,Endpoints minus high,early,endpoints,73159|13,-0.0036703357579881413
+29,Endpoints minus high,early,endpoints,80398|13,0.003881467137034633
+29,Endpoints minus internal,early,endpoints,113767|17,0.0016577437520481908
+29,Endpoints minus internal,early,endpoints,113925|14,0.026238971827297064
+29,Endpoints minus internal,early,endpoints,118160|25,0.004839734685901931
+29,Endpoints minus internal,early,endpoints,124297|12,0.001003636687812559
+29,Endpoints minus internal,early,endpoints,127400|28,-0.001176253888957035
+29,Endpoints minus internal,early,endpoints,130426|4,-0.004774975536747661
+29,Endpoints minus internal,early,endpoints,144313|126,0.0
+29,Endpoints minus internal,early,endpoints,146652|1,-0.002102055816521897
+29,Endpoints minus internal,early,endpoints,148058|2,0.0038105670228105737
+29,Endpoints minus internal,early,endpoints,202115|55,0.0018572130215943616
+29,Endpoints minus internal,early,endpoints,202778|1,-0.03769781471874012
+29,Endpoints minus internal,early,endpoints,235199|4,-0.0008050977839957341
+29,Endpoints minus internal,early,endpoints,239000|20,-0.002847666706884411
+29,Endpoints minus internal,early,endpoints,243529|7,-0.021257421394693665
+29,Endpoints minus internal,early,endpoints,245978|5,-0.0016099421742410414
+29,Endpoints minus internal,early,endpoints,245989|27,0.00021299974051203208
+29,Endpoints minus internal,early,endpoints,251656|7,-0.0007367327299334647
+29,Endpoints minus internal,early,endpoints,252226|94,0.0014263000593928155
+29,Endpoints minus internal,early,endpoints,253057|1,-0.007156676474551205
+29,Endpoints minus internal,early,endpoints,253894|11,-0.00032839037089615886
+29,Endpoints minus internal,early,endpoints,261256|17,0.0010709817956922052
+29,Endpoints minus internal,early,endpoints,26992|1,-0.005655729808040633
+29,Endpoints minus internal,early,endpoints,280992|1,-0.012654467866468622
+29,Endpoints minus internal,early,endpoints,291512|2,-0.007414267656713491
+29,Endpoints minus internal,early,endpoints,29966|8,-0.0032902402011814047
+29,Endpoints minus internal,early,endpoints,32326|103,0.006008000582369277
+29,Endpoints minus internal,early,endpoints,35732|7,-0.015465914316337148
+29,Endpoints minus internal,early,endpoints,380104|12,0.0009989200293603062
+29,Endpoints minus internal,early,endpoints,39761|14,-0.03055012257391354
+29,Endpoints minus internal,early,endpoints,402398|1,0.0029213743317768603
+29,Endpoints minus internal,early,endpoints,40265|1,-0.010042340505833636
+29,Endpoints minus internal,early,endpoints,414241|13,0.0012055828442214533
+29,Endpoints minus internal,early,endpoints,415120|5,0.00014694225569655828
+29,Endpoints minus internal,early,endpoints,415135|3,-0.006260495041487957
+29,Endpoints minus internal,early,endpoints,47065|3,-0.007440611796027952
+29,Endpoints minus internal,early,endpoints,49564|17,-0.000899392460951276
+29,Endpoints minus internal,early,endpoints,642303|7,-0.0011065220348882576
+29,Endpoints minus internal,early,endpoints,67233|1,0.010133298303571792
+29,Endpoints minus internal,early,endpoints,71471|3,0.009883418442768743
+29,Endpoints minus internal,early,endpoints,72|4,-0.010421784338632278
+29,Endpoints minus internal,early,endpoints,73159|13,-0.009108274241498293
+29,Endpoints minus internal,early,endpoints,80398|13,0.0035428372484602733
+29,Endpoints minus high,late,endpoints,113767|17,-0.0014561709491545116
+29,Endpoints minus high,late,endpoints,113925|14,0.012837125012765682
+29,Endpoints minus high,late,endpoints,118160|25,-0.023362165165963233
+29,Endpoints minus high,late,endpoints,124297|12,-0.0065758586250410644
+29,Endpoints minus high,late,endpoints,127400|28,-0.008651958104621826
+29,Endpoints minus high,late,endpoints,130426|4,0.00041651242099760566
+29,Endpoints minus high,late,endpoints,144313|126,0.0
+29,Endpoints minus high,late,endpoints,146652|1,0.011232648262193834
+29,Endpoints minus high,late,endpoints,148058|2,0.007573397169835516
+29,Endpoints minus high,late,endpoints,202115|55,-0.016353800106116978
+29,Endpoints minus high,late,endpoints,202778|1,-0.14758297578509882
+29,Endpoints minus high,late,endpoints,235199|4,0.0027264934487902792
+29,Endpoints minus high,late,endpoints,239000|20,0.00432302829267428
+29,Endpoints minus high,late,endpoints,243529|7,-0.008671642035551486
+29,Endpoints minus high,late,endpoints,245978|5,-0.0022823907244173824
+29,Endpoints minus high,late,endpoints,245989|27,0.004080802916917037
+29,Endpoints minus high,late,endpoints,251656|7,-0.010712788437672316
+29,Endpoints minus high,late,endpoints,252226|94,0.0059475040643519606
+29,Endpoints minus high,late,endpoints,253057|1,-0.004256050563832048
+29,Endpoints minus high,late,endpoints,253894|11,-0.00807387752388422
+29,Endpoints minus high,late,endpoints,261256|17,-0.03190448055079287
+29,Endpoints minus high,late,endpoints,26992|1,-0.02252542310543504
+29,Endpoints minus high,late,endpoints,280992|1,0.0009266202027902182
+29,Endpoints minus high,late,endpoints,291512|2,-0.009285567102779169
+29,Endpoints minus high,late,endpoints,29966|8,0.007189357518200268
+29,Endpoints minus high,late,endpoints,32326|103,0.021547764447404916
+29,Endpoints minus high,late,endpoints,35732|7,-0.01791804248796325
+29,Endpoints minus high,late,endpoints,380104|12,0.0037766942710959484
+29,Endpoints minus high,late,endpoints,39761|14,-0.04518594209912408
+29,Endpoints minus high,late,endpoints,402398|1,0.004870049380656383
+29,Endpoints minus high,late,endpoints,40265|1,-0.05620799049665948
+29,Endpoints minus high,late,endpoints,414241|13,0.006361593225534534
+29,Endpoints minus high,late,endpoints,415120|5,0.0006799039908855775
+29,Endpoints minus high,late,endpoints,415135|3,-0.011780152121332321
+29,Endpoints minus high,late,endpoints,47065|3,-0.015233764770528069
+29,Endpoints minus high,late,endpoints,49564|17,-0.004677735574887265
+29,Endpoints minus high,late,endpoints,642303|7,-0.01047523147690299
+29,Endpoints minus high,late,endpoints,67233|1,-0.01055922433579326
+29,Endpoints minus high,late,endpoints,71471|3,0.012883022463938687
+29,Endpoints minus high,late,endpoints,72|4,-0.007625693740465067
+29,Endpoints minus high,late,endpoints,73159|13,0.01385414745413982
+29,Endpoints minus high,late,endpoints,80398|13,0.010174099600135378
+29,Endpoints minus internal,late,endpoints,113767|17,-0.0011812963691681944
+29,Endpoints minus internal,late,endpoints,113925|14,0.044977451750582986
+29,Endpoints minus internal,late,endpoints,118160|25,-0.0606192547536466
+29,Endpoints minus internal,late,endpoints,124297|12,-0.020393983030928098
+29,Endpoints minus internal,late,endpoints,127400|28,-0.017130536264176044
+29,Endpoints minus internal,late,endpoints,130426|4,0.006793726186060667
+29,Endpoints minus internal,late,endpoints,144313|126,0.0
+29,Endpoints minus internal,late,endpoints,146652|1,0.012592052655691077
+29,Endpoints minus internal,late,endpoints,148058|2,0.010624492119859497
+29,Endpoints minus internal,late,endpoints,202115|55,-0.041450446531143825
+29,Endpoints minus internal,late,endpoints,202778|1,-0.3083267786792021
+29,Endpoints minus internal,late,endpoints,235199|4,-0.006019058901074459
+29,Endpoints minus internal,late,endpoints,239000|20,-0.018215344510963405
+29,Endpoints minus internal,late,endpoints,243529|7,-0.07364982860735836
+29,Endpoints minus internal,late,endpoints,245978|5,-0.003256103553894718
+29,Endpoints minus internal,late,endpoints,245989|27,0.0013592204837209465
+29,Endpoints minus internal,late,endpoints,251656|7,-0.023084573612663917
+29,Endpoints minus internal,late,endpoints,252226|94,-0.013157182024770009
+29,Endpoints minus internal,late,endpoints,253057|1,-0.016277433682411413
+29,Endpoints minus internal,late,endpoints,253894|11,-0.014509923886407705
+29,Endpoints minus internal,late,endpoints,261256|17,-0.047856716463456905
+29,Endpoints minus internal,late,endpoints,26992|1,-0.08305861717872176
+29,Endpoints minus internal,late,endpoints,280992|1,-0.0014837743265161407
+29,Endpoints minus internal,late,endpoints,291512|2,-0.059564962384683895
+29,Endpoints minus internal,late,endpoints,29966|8,0.00587435908983025
+29,Endpoints minus internal,late,endpoints,32326|103,0.011790446023951517
+29,Endpoints minus internal,late,endpoints,35732|7,-0.033276938637527564
+29,Endpoints minus internal,late,endpoints,380104|12,0.004919231642475097
+29,Endpoints minus internal,late,endpoints,39761|14,-0.11950035843710793
+29,Endpoints minus internal,late,endpoints,402398|1,0.00023806562410300103
+29,Endpoints minus internal,late,endpoints,40265|1,-0.11900119781671492
+29,Endpoints minus internal,late,endpoints,414241|13,0.012063754720514908
+29,Endpoints minus internal,late,endpoints,415120|5,-0.0031695092559402838
+29,Endpoints minus internal,late,endpoints,415135|3,-0.03929652133649597
+29,Endpoints minus internal,late,endpoints,47065|3,-0.09405520813743351
+29,Endpoints minus internal,late,endpoints,49564|17,-0.0034070982621869916
+29,Endpoints minus internal,late,endpoints,642303|7,-0.019419925266106475
+29,Endpoints minus internal,late,endpoints,67233|1,-0.016073300514563016
+29,Endpoints minus internal,late,endpoints,71471|3,-0.0073233865975907975
+29,Endpoints minus internal,late,endpoints,72|4,-0.009549939647968131
+29,Endpoints minus internal,late,endpoints,73159|13,-0.00511115595713818
+29,Endpoints minus internal,late,endpoints,80398|13,-0.0018073460523737594
