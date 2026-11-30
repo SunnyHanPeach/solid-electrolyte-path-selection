@@ -1,0 +1,71 @@
+{
+  "path_id": "mp-1277622_2_1_1_-1_0",
+  "frozen_path_bundle_sha256": "a8869e964d6f9076c92070355759a9bcc441ce46fa00a8685e826c70b840dd08",
+  "anchors": {
+    "early": 35,
+    "late": 735
+  },
+  "images": [
+    {
+      "frame": 1,
+      "index": 278,
+      "energy_eV": -765.75229723,
+      "region": "endpoint",
+      "relative_energy_eV": 0.0
+    },
+    {
+      "frame": 2,
+      "index": 279,
+      "energy_eV": -765.70737679,
+      "region": "internal",
+      "relative_energy_eV": 0.044920439999941664
+    },
+    {
+      "frame": 3,
+      "index": 280,
+      "energy_eV": -765.56614444,
+      "region": "high",
+      "relative_energy_eV": 0.18615278999993734
+    },
+    {
+      "frame": 4,
+      "index": 281,
+      "energy_eV": -765.72810706,
+      "region": "internal",
+      "relative_energy_eV": 0.024190169999997124
+    },
+    {
+      "frame": 5,
+      "index": 282,
+      "energy_eV": -765.75508504,
+      "region": "endpoint",
+      "relative_energy_eV": -0.0027878100000862105
+    }
+  ],
+  "seeds": {
+    "29": {
+      "g1_late": {
+        "source_step": 737,
+        "companion": 105,
+        "path_frame": 282,
+        "replay_frame": 163,
+        "frame": 5
+      },
+      "g1_slots_sha256": "8e7702193fabcae3d7573183d91051826cc7acae54b35c8cef330601aaa821f6",
+      "replay_checkpoint_sha256": "b4ad16ee3f2ca56e099a213adfea1f699ba1cc474289536836704467b37ac82e",
+      "replay_trace_sha256": "8ab9d4573be87f4d8f2b6d86a03b2132572edd18a096967ef616efb19cebd11e"
+    },
+    "43": {
+      "g1_late": {
+        "source_step": 737,
+        "companion": 143,
+        "path_frame": 278,
+        "replay_frame": 163,
+        "frame": 1
+      },
+      "g1_slots_sha256": "9d497092d915755e8a0c9e734541970209768b39fc6d9ef64481821dbc0cd1b2",
+      "replay_checkpoint_sha256": "2a1f770de210381c441e4829caa9f43a64c3043ee18404ffbfb0dbc81e4ecb1f",
+      "replay_trace_sha256": "949b2f435dd9b637f603f4ad6501d44ee7adaab24a49a0a92459d39f25d96e4c"
+    }
+  }
+}
